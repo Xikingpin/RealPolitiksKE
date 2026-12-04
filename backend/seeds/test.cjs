@@ -3,7 +3,7 @@ require('dotenv').config();
 
 async function test() {
   console.log('Testing database connection...');
-  console.log('DATABASE_URL:', process.env.DATABASE_URL);
+  console.log('Target:', (() => { try { const u = new URL(process.env.DATABASE_URL); return `${u.hostname}:${u.port}${u.pathname}`; } catch { return '(DATABASE_URL missing or invalid)'; } })());
   
   const client = new Client({
     connectionString: process.env.DATABASE_URL,

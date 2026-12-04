@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import pg from 'pg';
+import { assertResetAllowed, describeTarget, findForeignSchemas } from '../src/config/dbSafety.js';
 
 const { Client } = pg;
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -590,22 +591,23 @@ async function verifyOnly() {
 
 async function main() {
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is missing. Configure backend/.env.');
-  if (process.env.ALLOW_DATABASE_RESET !== 'YES') throw new Error('This seed rebuilds the target database. Set ALLOW_DATABASE_RESET=YES only for a disposable local/test database.');
+  // Approved decision A1: all guards must pass (flag, local host, *_dev/_test name, exact confirmation, verified backup).
+  assertResetAllowed({ env: process.env, argv: process.argv, databaseUrl: process.env.DATABASE_URL });
   const databaseName=getDatabaseName(process.env.DATABASE_URL);
-  if (!databaseName || /(^postgres$|prod|production|live)/i.test(databaseName)) throw new Error(`Refusing to reset database '${databaseName}'. Use a separate disposable development database.`);
   console.log('KENYA FISCAL COMMAND · FY2013/14 + FY2014/15 BUILD');
-  console.log(`Target database: ${databaseName}`);
+  console.log(`Target database: ${describeTarget(process.env.DATABASE_URL)}`);
   const validated=validateBundle();
-  console.log('\nWARNING: this command drops and recreates the public schema and historical staging schemas.');
   const reset=new Client({connectionString:process.env.DATABASE_URL});
   await reset.connect();
   try {
+    // Never drop schemas this repository does not own (source, raw_ingest, finance, oversight, qa).
+    const foreign=await findForeignSchemas(reset);
+    if (foreign.length) throw new Error(`Reset aborted: schemas not owned by this repo exist (${foreign.join(', ')}). They are never dropped. Inspect with 'npm run db:inspect'.`);
+    console.log('\nWARNING: dropping and recreating the public schema of the verified-backup target.');
     await reset.query(`
       DROP EXTENSION IF EXISTS postgis CASCADE;
       DROP EXTENSION IF EXISTS pg_trgm CASCADE;
       DROP SCHEMA IF EXISTS public CASCADE; CREATE SCHEMA public;
-      DROP SCHEMA IF EXISTS source CASCADE; DROP SCHEMA IF EXISTS raw_ingest CASCADE;
-      DROP SCHEMA IF EXISTS finance CASCADE; DROP SCHEMA IF EXISTS oversight CASCADE; DROP SCHEMA IF EXISTS qa CASCADE;
       GRANT ALL ON SCHEMA public TO CURRENT_USER;
     `);
   } finally { await reset.end(); }
