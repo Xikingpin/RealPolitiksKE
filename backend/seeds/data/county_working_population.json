@@ -1,0 +1,284 @@
+{
+  "001": {
+    "county": "Mombasa",
+    "male": 283541,
+    "female": 232098,
+    "total": 515639
+  },
+  "025": {
+    "county": "Samburu",
+    "male": 29277,
+    "female": 14151,
+    "total": 43428
+  },
+  "002": {
+    "county": "Kwale",
+    "male": 156379,
+    "female": 128160,
+    "total": 284539
+  },
+  "026": {
+    "county": "Trans Nzoia",
+    "male": 147549,
+    "female": 104038,
+    "total": 251586
+  },
+  "003": {
+    "county": "Kilifi",
+    "male": 313875,
+    "female": 243933,
+    "total": 557808
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "male": 255916,
+    "female": 212689,
+    "total": 468604
+  },
+  "029": {
+    "county": "Nandi",
+    "male": 209713,
+    "female": 199008,
+    "total": 408721
+  },
+  "006": {
+    "county": "Taita/Taveta",
+    "male": 90204,
+    "female": 64036,
+    "total": 154241
+  },
+  "030": {
+    "county": "Baringo",
+    "male": 166605,
+    "female": 131241,
+    "total": 297847
+  },
+  "007": {
+    "county": "Garissa",
+    "male": 102529,
+    "female": 45797,
+    "total": 148326
+  },
+  "031": {
+    "county": "Laikipia",
+    "male": 116864,
+    "female": 131443,
+    "total": 248307
+  },
+  "008": {
+    "county": "Wajir",
+    "male": 113053,
+    "female": 29874,
+    "total": 142928
+  },
+  "032": {
+    "county": "Nakuru",
+    "male": 495216,
+    "female": 452410,
+    "total": 947626
+  },
+  "009": {
+    "county": "Mandera",
+    "male": 86450,
+    "female": 21952,
+    "total": 108402
+  },
+  "033": {
+    "county": "Narok",
+    "male": 229048,
+    "female": 200839,
+    "total": 429887
+  },
+  "010": {
+    "county": "Marsabit",
+    "male": 71490,
+    "female": 26720,
+    "total": 98210
+  },
+  "034": {
+    "county": "Kajiado",
+    "male": 312461,
+    "female": 251024,
+    "total": 563485
+  },
+  "011": {
+    "county": "Isiolo",
+    "male": 32805,
+    "female": 15487,
+    "total": 48293
+  },
+  "035": {
+    "county": "Kericho",
+    "male": 196205,
+    "female": 182406,
+    "total": 378611
+  },
+  "012": {
+    "county": "Meru",
+    "male": 355215,
+    "female": 416355,
+    "total": 771570
+  },
+  "036": {
+    "county": "Bomet",
+    "male": 193308,
+    "female": 195789,
+    "total": 389097
+  },
+  "013": {
+    "county": "Tharaka-Nithi",
+    "male": 117853,
+    "female": 114207,
+    "total": 232060
+  },
+  "037": {
+    "county": "Kakamega",
+    "male": 357256,
+    "female": 370464,
+    "total": 727720
+  },
+  "014": {
+    "county": "Embu",
+    "male": 182755,
+    "female": 164617,
+    "total": 347371
+  },
+  "038": {
+    "county": "Vihiga",
+    "male": 130702,
+    "female": 127048,
+    "total": 257750
+  },
+  "015": {
+    "county": "Kitui",
+    "male": 197092,
+    "female": 190838,
+    "total": 387930
+  },
+  "039": {
+    "county": "Bungoma",
+    "male": 318371,
+    "female": 264866,
+    "total": 583237
+  },
+  "016": {
+    "county": "Machakos",
+    "male": 376074,
+    "female": 267463,
+    "total": 643537
+  },
+  "040": {
+    "county": "Busia",
+    "male": 191012,
+    "female": 205694,
+    "total": 396706
+  },
+  "017": {
+    "county": "Makueni",
+    "male": 226992,
+    "female": 250885,
+    "total": 477878
+  },
+  "041": {
+    "county": "Siaya",
+    "male": 194232,
+    "female": 217996,
+    "total": 412228
+  },
+  "018": {
+    "county": "Nyandarua",
+    "male": 166028,
+    "female": 177726,
+    "total": 343754
+  },
+  "042": {
+    "county": "Kisumu",
+    "male": 263392,
+    "female": 254167,
+    "total": 517559
+  },
+  "019": {
+    "county": "Nyeri",
+    "male": 216189,
+    "female": 240104,
+    "total": 456293
+  },
+  "043": {
+    "county": "Homa Bay",
+    "male": 217617,
+    "female": 238397,
+    "total": 456014
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "male": 165133,
+    "female": 193400,
+    "total": 358533
+  },
+  "044": {
+    "county": "Migori",
+    "male": 236532,
+    "female": 248366,
+    "total": 484898
+  },
+  "022": {
+    "county": "Kiambu",
+    "male": 674125,
+    "female": 611026,
+    "total": 1285151
+  },
+  "046": {
+    "county": "Nyamira",
+    "male": 120676,
+    "female": 138988,
+    "total": 259664
+  },
+  "023": {
+    "county": "Turkana",
+    "male": 89546,
+    "female": 88663,
+    "total": 178209
+  },
+  "047": {
+    "county": "Nairobi City",
+    "male": 1215840,
+    "female": 976073,
+    "total": 2191913
+  },
+  "024": {
+    "county": "West Pokot",
+    "male": 106108,
+    "female": 105011,
+    "total": 211119
+  },
+  "004": {
+    "county": "Tana River",
+    "male": 56010,
+    "female": 16508,
+    "total": 72518
+  },
+  "028": {
+    "county": "Elgeyo/Marakwet",
+    "male": 95522,
+    "female": 102320,
+    "total": 197842
+  },
+  "005": {
+    "county": "Lamu",
+    "male": 27099,
+    "female": 17827,
+    "total": 44926
+  },
+  "021": {
+    "county": "Murang'a",
+    "male": 311710,
+    "female": 308630,
+    "total": 620340
+  },
+  "045": {
+    "county": "Kisii",
+    "male": 272076,
+    "female": 325006,
+    "total": 597082
+  }
+}

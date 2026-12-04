@@ -1,0 +1,5 @@
+source_document,stage,budget_type,pdf_pages,extracted_numeric_code_rows,unparsed_code_chunks_without_numeric_values,pages_without_recognised_schema
+FY-2013-14-Recurrent-Budget-Supplementary-I.txt,supplementary_1,recurrent,365,4091,0,3
+FY-2013-14-Development-Budget-Supplementary-I.txt,supplementary_1,development,212,1564,43,2
+FY-2013-14-Recurrent-Budget-Supplementary-II.txt,supplementary_2,recurrent,297,2151,219,102
+FY-2013-14-Development-Budget-Supplementary-II.txt,supplementary_2,development,192,1212,23,4

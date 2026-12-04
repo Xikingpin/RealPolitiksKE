@@ -1,0 +1,707 @@
+{
+  "030": {
+    "county": "Baringo",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 168.69,
+      "fif": 67.37,
+      "other_revenue": 0.0,
+      "total": 236.06
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 169.18,
+      "fif": 61.35,
+      "other_revenue": 0.0,
+      "total": 230.53
+    }
+  },
+  "036": {
+    "county": "Bomet",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 511.82,
+      "fif": 21.58,
+      "other_revenue": 0.0,
+      "total": 533.4
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 164.56,
+      "fif": 32.64,
+      "other_revenue": 0.0,
+      "total": 197.19
+    }
+  },
+  "039": {
+    "county": "Bungoma",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 93.42,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 93.42
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 286.82,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 286.82
+    }
+  },
+  "040": {
+    "county": "Busia",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 20.45,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 20.45
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 20.45,
+      "fif": 107.41,
+      "other_revenue": 0.0,
+      "total": 127.86
+    }
+  },
+  "007": {
+    "county": "Garissa",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 78.26,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 78.26
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 193.52,
+      "other_revenue": 0.0,
+      "total": 193.52
+    }
+  },
+  "043": {
+    "county": "Homa Bay",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 0.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 1.04,
+      "fif": 722.24,
+      "other_revenue": 0.0,
+      "total": 723.28
+    }
+  },
+  "011": {
+    "county": "Isiolo",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 49.78,
+      "other_revenue": 0.0,
+      "total": 49.78
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 21.3,
+      "other_revenue": 0.0,
+      "total": 21.3
+    }
+  },
+  "034": {
+    "county": "Kajiado",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 11976.93,
+      "fif": 306.38,
+      "other_revenue": 0.0,
+      "total": 12283.31
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 11955.65,
+      "fif": 129.91,
+      "other_revenue": 0.0,
+      "total": 12085.55
+    }
+  },
+  "037": {
+    "county": "Kakamega",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 2435.5,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 2435.5
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 2435.5,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 2435.5
+    }
+  },
+  "035": {
+    "county": "Kericho",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 0.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 0.0
+    }
+  },
+  "022": {
+    "county": "Kiambu",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 5329.38,
+      "fif": 295.84,
+      "other_revenue": 0.0,
+      "total": 5625.22
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 5476.37,
+      "fif": 425.0,
+      "other_revenue": 0.0,
+      "total": 5901.37
+    }
+  },
+  "003": {
+    "county": "Kilifi",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 542.79,
+      "other_revenue": 0.0,
+      "total": 542.79
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 374.97,
+      "other_revenue": 0.0,
+      "total": 374.97
+    }
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 180.67,
+      "other_revenue": 0.0,
+      "total": 180.67
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 49.2,
+      "other_revenue": 0.0,
+      "total": 49.2
+    }
+  },
+  "045": {
+    "county": "Kisii",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 546.13,
+      "fif": 61.27,
+      "other_revenue": 288.3,
+      "total": 895.7
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 620.5,
+      "fif": 76.49,
+      "other_revenue": 330.28,
+      "total": 1027.28
+    }
+  },
+  "042": {
+    "county": "Kisumu",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 0.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 670.42,
+      "other_revenue": 0.0,
+      "total": 670.42
+    }
+  },
+  "015": {
+    "county": "Kitui",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 1098.13,
+      "fif": 337.66,
+      "other_revenue": 0.0,
+      "total": 1435.79
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 1282.53,
+      "fif": 337.66,
+      "other_revenue": 0.0,
+      "total": 1620.2
+    }
+  },
+  "002": {
+    "county": "Kwale",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 17.72,
+      "fif": 44.94,
+      "other_revenue": 0.0,
+      "total": 62.66
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 34.79,
+      "fif": 124.67,
+      "other_revenue": 0.0,
+      "total": 159.46
+    }
+  },
+  "031": {
+    "county": "Laikipia",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 940.42,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 940.42
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 1036.91,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 1036.91
+    }
+  },
+  "005": {
+    "county": "Lamu",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 225.77,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 225.77
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 228.53,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 228.53
+    }
+  },
+  "016": {
+    "county": "Machakos",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 13.78,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 13.78
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 13.78,
+      "fif": 458.25,
+      "other_revenue": 0.0,
+      "total": 472.02
+    }
+  },
+  "017": {
+    "county": "Makueni",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 485.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 485.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 628.91,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 628.91
+    }
+  },
+  "009": {
+    "county": "Mandera",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 303.51,
+      "other_revenue": 0.0,
+      "total": 303.51
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 159.72,
+      "other_revenue": 0.0,
+      "total": 159.72
+    }
+  },
+  "010": {
+    "county": "Marsabit",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 9.93,
+      "other_revenue": 0.0,
+      "total": 9.93
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 30.24,
+      "other_revenue": 0.0,
+      "total": 30.24
+    }
+  },
+  "012": {
+    "county": "Meru",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 545.52,
+      "other_revenue": 0.0,
+      "total": 545.52
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 313.97,
+      "other_revenue": 0.0,
+      "total": 313.97
+    }
+  },
+  "044": {
+    "county": "Migori",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 0.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 212.28,
+      "other_revenue": 0.0,
+      "total": 212.28
+    }
+  },
+  "001": {
+    "county": "Mombasa",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 15668.38,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 15668.38
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 12418.83,
+      "fif": 1326.33,
+      "other_revenue": 0.0,
+      "total": 13745.17
+    }
+  },
+  "047": {
+    "county": "Nairobi",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 1513788.15,
+      "fif": 937.39,
+      "other_revenue": 0.0,
+      "total": 1514725.54
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 62277.46,
+      "fif": 1238.93,
+      "other_revenue": 0.0,
+      "total": 63516.39
+    }
+  },
+  "032": {
+    "county": "Nakuru",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 10291.43,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 10291.43
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 11291.92,
+      "fif": 1298.8,
+      "other_revenue": 0.0,
+      "total": 12590.72
+    }
+  },
+  "029": {
+    "county": "Nandi",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 216.1,
+      "other_revenue": 0.0,
+      "total": 216.1
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 77.54,
+      "other_revenue": 0.0,
+      "total": 77.54
+    }
+  },
+  "033": {
+    "county": "Narok",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 77.71,
+      "other_revenue": 0.0,
+      "total": 77.71
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 288.62,
+      "fif": 3.81,
+      "other_revenue": 0.0,
+      "total": 292.43
+    }
+  },
+  "046": {
+    "county": "Nyamira",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 808.0,
+      "other_revenue": 0.0,
+      "total": 808.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 255.0,
+      "other_revenue": 0.0,
+      "total": 255.0
+    }
+  },
+  "018": {
+    "county": "Nyandarua",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 486.24,
+      "fif": 78.0,
+      "other_revenue": 0.0,
+      "total": 564.24
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 487.98,
+      "fif": 78.0,
+      "other_revenue": 0.0,
+      "total": 565.98
+    }
+  },
+  "019": {
+    "county": "Nyeri",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 322.96,
+      "fif": 193.77,
+      "other_revenue": 0.0,
+      "total": 516.73
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 378.69,
+      "fif": 613.26,
+      "other_revenue": 0.0,
+      "total": 991.95
+    }
+  },
+  "025": {
+    "county": "Samburu",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 4.23,
+      "other_revenue": 0.0,
+      "total": 4.23
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 4.23,
+      "other_revenue": 0.0,
+      "total": 4.23
+    }
+  },
+  "041": {
+    "county": "Siaya",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 363.98,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 363.98
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 290.19,
+      "fif": 376.96,
+      "other_revenue": 0.0,
+      "total": 667.16
+    }
+  },
+  "006": {
+    "county": "Taita-Taveta",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 160.04,
+      "other_revenue": 0.0,
+      "total": 160.04
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 66.33,
+      "other_revenue": 0.0,
+      "total": 66.33
+    }
+  },
+  "004": {
+    "county": "Tana River",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 56.4,
+      "other_revenue": 0.0,
+      "total": 56.4
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 12.93,
+      "other_revenue": 0.0,
+      "total": 12.93
+    }
+  },
+  "013": {
+    "county": "Tharaka-Nithi",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 91.97,
+      "fif": 23.69,
+      "other_revenue": 0.0,
+      "total": 115.66
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 60.06,
+      "fif": 22.13,
+      "other_revenue": 1.01,
+      "total": 83.2
+    }
+  },
+  "026": {
+    "county": "Trans Nzoia",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 146.0,
+      "other_revenue": 0.0,
+      "total": 146.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 172.54,
+      "other_revenue": 0.0,
+      "total": 172.54
+    }
+  },
+  "023": {
+    "county": "Turkana",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 11.16,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 11.16
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 12.37,
+      "fif": 26.98,
+      "other_revenue": 0.0,
+      "total": 39.36
+    }
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 146.84,
+      "other_revenue": 0.0,
+      "total": 146.84
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 13.05,
+      "other_revenue": 0.0,
+      "total": 13.05
+    }
+  },
+  "038": {
+    "county": "Vihiga",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 23.75,
+      "fif": 25.1,
+      "other_revenue": 0.0,
+      "total": 48.86
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 49.15,
+      "fif": 58.14,
+      "other_revenue": 0.0,
+      "total": 107.28
+    }
+  },
+  "008": {
+    "county": "Wajir",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 172.17,
+      "other_revenue": 0.0,
+      "total": 172.17
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 39.23,
+      "other_revenue": 0.0,
+      "total": 39.23
+    }
+  },
+  "024": {
+    "county": "West Pokot",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 53.54,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 53.54
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 62.5,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 62.5
+    }
+  },
+  "028": {
+    "county": "Elgeyo/Marakwet",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 165.95,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 165.95
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 173.12,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 173.12
+    }
+  },
+  "014": {
+    "county": "Embu",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 378.26,
+      "other_revenue": 0.0,
+      "total": 378.26
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 183.22,
+      "other_revenue": 0.0,
+      "total": 183.22
+    }
+  },
+  "021": {
+    "county": "Murang'a",
+    "arrears_open_2024_07_01": {
+      "ordinary_osr": 0.0,
+      "fif": 0.0,
+      "other_revenue": 0.0,
+      "total": 0.0
+    },
+    "arrears_close_2025_06_30": {
+      "ordinary_osr": 0.0,
+      "fif": 154.59,
+      "other_revenue": 0.0,
+      "total": 154.59
+    }
+  }
+}

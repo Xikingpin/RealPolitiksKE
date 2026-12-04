@@ -1,0 +1,6 @@
+indicator,period,period_basis,value,unit,status
+Rural Electrification Programme customers connected,July 2014,point_in_time,528552,customers,as_published
+Rural Electrification Programme customers connected,July 2015,point_in_time,703190,customers,as_published
+Public primary schools financed for electricity supply,2015,calendar_year,21487,schools,as_published
+Public primary schools connected on grid,2015,calendar_year,17809,schools,as_published
+Public primary schools connected using solar,2015,calendar_year,3678,schools,as_published

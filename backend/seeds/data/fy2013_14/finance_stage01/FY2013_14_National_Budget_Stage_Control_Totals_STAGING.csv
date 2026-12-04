@@ -1,0 +1,7 @@
+budget_type,stage,net_estimates_kes,appropriations_in_aid_kes,source_document,pdf_page,control_location
+recurrent,original,557416482660,53168784353,FY-2013-14-Recurrent-Budget.pdf,1,Revised expenditure summary / printed estimates
+recurrent,supplementary_1,,,FY-2013-14-Recurrent-Budget-Supplementary-I.pdf,1,Printed estimates + Supplementary Estimates I = Total
+recurrent,supplementary_2,,,FY-2013-14-Recurrent-Budget-Supplementary-II.pdf,3,Approved expenditure estimates + Supplementary Estimates II = Total
+development,original,258193469637,188495231991,FY-2013-14-Development-Budget.pdf,1,Original printed estimates total (needs confirm cover/control page; per Sup I opening balance)
+development,supplementary_1,,,FY-2013-14-Development-Budget-Supplementary-I.pdf,1,Printed estimates + Supplementary Estimates I = Total
+development,supplementary_2,,,FY-2013-14-Development-Budget-Supplementary-II.pdf,3,Approved expenditure estimates + Supplementary Estimates II = Total

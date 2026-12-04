@@ -1,0 +1,3 @@
+year,sum_of_47_county_projections,published_national_projection,difference_persons,validation,note
+2013,41792562,41792563,-1,PASS_WITH_1_PERSON_ROUNDING_DIFFERENCE,Do not force county values to reconcile; preserve all source values.
+2014,42961187,42961187,0,PASS_EXACT_MATCH,Do not force county values to reconcile; preserve all source values.

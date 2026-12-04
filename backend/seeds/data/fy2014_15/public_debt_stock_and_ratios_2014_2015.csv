@@ -1,0 +1,11 @@
+as_at,fiscal_year,measure,value,unit,share_pct,source_table
+2015-06-30,2014/15,Domestic debt,1420444,KES million,50.0,Treasury Debt Report Table 1-2
+2015-06-30,2014/15,External debt including publicly guaranteed,1423252,KES million,50.0,Treasury Debt Report Table 1-2
+2015-06-30,2014/15,Total public debt including guaranteed debt,2843696,KES million,100.0,Treasury Debt Report Table 1-2
+2015-06-30,2014/15,Domestic debt as percent of GDP,24.9,percent,,Treasury Debt Report Table 1-2
+2015-06-30,2014/15,External debt as percent of GDP,25.0,percent,,Treasury Debt Report Table 1-2
+2015-06-30,2014/15,Total public debt as percent of GDP,49.9,percent,,Treasury Debt Report Table 1-2
+2015-06-30,2014/15,GDP denominator (June 2015),5703321,KES million,,Treasury Debt Report Table 1-2
+2014-06-30,2014/15,Domestic debt (June 2014 comparator),1284327,KES million,,Treasury Debt Report Table 1-2
+2014-06-30,2014/15,External debt including guaranteed (June 2014 comparator),1138505,KES million,,Treasury Debt Report Table 1-2
+2014-06-30,2014/15,Total public debt (June 2014 comparator),2422832,KES million,,Treasury Debt Report Table 1-2

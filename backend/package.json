@@ -1,0 +1,23 @@
+{
+  "name": "realpoliticske-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "migrate": "node-pg-migrate up --migrations-dir clean_migrations",
+    "migrate:down": "node-pg-migrate down --migrations-dir clean_migrations",
+    "seed": "node seeds/run.js",
+    "validate:data": "node seeds/run.js --validate-only",
+    "load:geojson": "node scripts/load_geojson.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "node-pg-migrate": "^8.0.0",
+    "pg": "^8.16.3"
+  }
+}

@@ -1,0 +1,5 @@
+check,flagged_comparisons,min_difference_kes_million,max_difference_kes_million,comparison_description
+county_assembly_budget_subtotal_minus_domestic_plus_foreign_kes_million,1,27.7,27.7,County Assembly budget subtotal vs domestic + foreign budget
+county_executive_budget_subtotal_minus_domestic_plus_foreign_kes_million,2,-27.6,175.0,County Executive budget subtotal vs domestic + foreign budget
+county_executive_expenditure_subtotal_minus_domestic_plus_foreign_kes_million,2,58.3,153.9,County Executive expenditure subtotal vs domestic + foreign expenditure
+total_budget_minus_executive_plus_assembly_kes_million,18,-64.4,200.0,Total travel budget vs County Executive + County Assembly subtotals

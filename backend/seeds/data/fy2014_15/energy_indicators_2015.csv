@@ -1,0 +1,47 @@
+source_table,measure_group,indicator,period_basis,period,value,unit,status
+Table 10.7a,installed_capacity_mw,Hydro,calendar_year,2015,820.7,MW,provisional
+Table 10.7a,installed_capacity_mw,Thermal oil,calendar_year,2015,833.8,MW,provisional
+Table 10.7a,installed_capacity_mw,Geothermal,calendar_year,2015,627.0,MW,provisional
+Table 10.7a,installed_capacity_mw,Wind,calendar_year,2015,26.1,MW,provisional
+Table 10.7a,installed_capacity_mw,Co-generation,calendar_year,2015,26.0,MW,provisional
+Table 10.7a,installed_capacity_mw,Total installed capacity,calendar_year,2015,2333.6,MW,provisional
+Table 10.7a,effective_capacity_mw,Hydro,calendar_year,2015,799.5,MW,provisional
+Table 10.7a,effective_capacity_mw,Thermal oil,calendar_year,2015,797.1,MW,provisional
+Table 10.7a,effective_capacity_mw,Geothermal,calendar_year,2015,619.0,MW,provisional
+Table 10.7a,effective_capacity_mw,Wind,calendar_year,2015,26.1,MW,provisional
+Table 10.7a,effective_capacity_mw,Co-generation,calendar_year,2015,21.5,MW,provisional
+Table 10.7a,effective_capacity_mw,Total effective capacity,calendar_year,2015,2263.2,MW,provisional
+Table 10.7b,electricity_generation_and_imports,Hydro generation,calendar_year,2015,3463.3,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Thermal generation - KenGen,calendar_year,2015,393.4,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Thermal generation - IPP,calendar_year,2015,954.2,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Thermal generation - EPP,calendar_year,2015,64.5,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Total thermal generation,calendar_year,2015,1412.1,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Geothermal generation,calendar_year,2015,4520.7,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Co-generation,calendar_year,2015,0.0,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Wind generation,calendar_year,2015,59.7,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Electricity imports,calendar_year,2015,58.8,GWh,provisional
+Table 10.7b,electricity_generation_and_imports,Total electricity supply,calendar_year,2015,9514.6,GWh,provisional
+Table 10.8,electricity_supply_and_demand,Domestic and small commercial demand,calendar_year,2015,3254.9,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Large and medium commercial/industrial demand,calendar_year,2015,4017.8,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Off-peak demand,calendar_year,2015,25.7,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Street lighting demand,calendar_year,2015,31.4,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Rural electrification demand,calendar_year,2015,496.6,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Total domestic demand,calendar_year,2015,7826.4,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Exports to Uganda and Tanzania,calendar_year,2015,46.7,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Transmission and distribution losses,calendar_year,2015,1641.5,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Total demand / total supply,calendar_year,2015,9514.6,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Imports from Uganda and Tanzania,calendar_year,2015,58.8,million kWh,provisional
+Table 10.8,electricity_supply_and_demand,Local generation,calendar_year,2015,9455.8,million kWh,provisional
+Table 10.9,primary_energy_balance,Coal and coke,calendar_year,2015,348.6,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Liquid fuels,calendar_year,2015,4738.5,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Crude oil imports,calendar_year,2015,0.0,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Net exports of petroleum,calendar_year,2015,4142.4,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Stock changes and balancing item,calendar_year,2015,324.6,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Hydro and geothermal energy,calendar_year,2015,696.6,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Total local energy production,calendar_year,2015,691.5,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Local production of hydro power,calendar_year,2015,302.8,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Local production of geothermal power,calendar_year,2015,388.7,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Imports of hydro power,calendar_year,2015,5.1,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Total energy consumption,calendar_year,2015,5883.7,'000 tonnes of oil equivalent,provisional
+Table 10.9,primary_energy_balance,Local production as percentage of total,calendar_year,2015,11.8,percent,provisional
+Table 10.9,primary_energy_balance,Per capita consumption,calendar_year,2015,133.2,kg oil equivalent per capita,provisional

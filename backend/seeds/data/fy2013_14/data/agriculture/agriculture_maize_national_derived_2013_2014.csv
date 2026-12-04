@@ -1,0 +1,3 @@
+year,county_rows,area_hectares_sum,production_metric_tonnes_sum,weighted_yield_mt_per_ha,source_attribution,source_status,notes
+2013,47,2123140.0,3592687.77,1.69215773,Kilimodata via KNBS/NIPFN download page,DERIVED_SUM_OF_COUNTY_ROWS,Sum/weighted yield derived from the supplied county workbook. Not the same concept as KNBS marketed maize production.
+2014,47,2116142.0,3496079.2,1.65210047,Kilimodata via KNBS/NIPFN download page,DERIVED_SUM_OF_COUNTY_ROWS,Sum/weighted yield derived from the supplied county workbook. Not the same concept as KNBS marketed maize production.

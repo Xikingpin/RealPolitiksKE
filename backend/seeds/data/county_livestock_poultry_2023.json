@@ -1,0 +1,416 @@
+{
+  "030": {
+    "county": "Baringo",
+    "pigs": 350,
+    "rabbits": 6503,
+    "chicken_broilers": 15906,
+    "chicken_layers": 31173,
+    "chicken_indigenous": 1251753,
+    "chicken_dual_purpose": null
+  },
+  "036": {
+    "county": "Bomet",
+    "pigs": 358,
+    "rabbits": 6685,
+    "chicken_broilers": 13851,
+    "chicken_layers": 96343,
+    "chicken_indigenous": 961090,
+    "chicken_dual_purpose": null
+  },
+  "039": {
+    "county": "Bungoma",
+    "pigs": 18227,
+    "rabbits": 40541,
+    "chicken_broilers": 21982,
+    "chicken_layers": 56634,
+    "chicken_indigenous": 3123769,
+    "chicken_dual_purpose": null
+  },
+  "040": {
+    "county": "Busia",
+    "pigs": 86220,
+    "rabbits": 5461,
+    "chicken_broilers": 13005,
+    "chicken_layers": 60780,
+    "chicken_indigenous": 1739979,
+    "chicken_dual_purpose": 200409
+  },
+  "028": {
+    "county": "Elgeyo Marakwet",
+    "pigs": 635,
+    "rabbits": 2562,
+    "chicken_broilers": 4054,
+    "chicken_layers": 20209,
+    "chicken_indigenous": 675814,
+    "chicken_dual_purpose": null
+  },
+  "014": {
+    "county": "Embu",
+    "pigs": 28833,
+    "rabbits": 31192,
+    "chicken_broilers": 25622,
+    "chicken_layers": 70363,
+    "chicken_indigenous": 629057,
+    "chicken_dual_purpose": null
+  },
+  "007": {
+    "county": "Garissa",
+    "pigs": null,
+    "rabbits": 141,
+    "chicken_broilers": 204000,
+    "chicken_layers": 129456,
+    "chicken_indigenous": 261150,
+    "chicken_dual_purpose": null
+  },
+  "043": {
+    "county": "Homa Bay",
+    "pigs": 15497,
+    "rabbits": 4328,
+    "chicken_broilers": 4856,
+    "chicken_layers": 18558,
+    "chicken_indigenous": 4600514,
+    "chicken_dual_purpose": null
+  },
+  "011": {
+    "county": "Isiolo",
+    "pigs": 476,
+    "rabbits": 824,
+    "chicken_broilers": 14539,
+    "chicken_layers": 29068,
+    "chicken_indigenous": 105077,
+    "chicken_dual_purpose": null
+  },
+  "034": {
+    "county": "Kajiado",
+    "pigs": 51318,
+    "rabbits": 15694,
+    "chicken_broilers": 1004948,
+    "chicken_layers": 156617,
+    "chicken_indigenous": 324284,
+    "chicken_dual_purpose": null
+  },
+  "037": {
+    "county": "Kakamega",
+    "pigs": 83299,
+    "rabbits": 61721,
+    "chicken_broilers": 344492,
+    "chicken_layers": 434247,
+    "chicken_indigenous": 3445882,
+    "chicken_dual_purpose": null
+  },
+  "035": {
+    "county": "Kericho",
+    "pigs": 1322,
+    "rabbits": 6874,
+    "chicken_broilers": 8810,
+    "chicken_layers": 49641,
+    "chicken_indigenous": 505099,
+    "chicken_dual_purpose": null
+  },
+  "022": {
+    "county": "Kiambu",
+    "pigs": 96682,
+    "rabbits": 25135,
+    "chicken_broilers": 439334,
+    "chicken_layers": 1605513,
+    "chicken_indigenous": 1339610,
+    "chicken_dual_purpose": null
+  },
+  "003": {
+    "county": "Kilifi",
+    "pigs": 2766,
+    "rabbits": 5123,
+    "chicken_broilers": 227010,
+    "chicken_layers": 82056,
+    "chicken_indigenous": 702740,
+    "chicken_dual_purpose": null
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "pigs": 17616,
+    "rabbits": 21099,
+    "chicken_broilers": 499050,
+    "chicken_layers": 44600,
+    "chicken_indigenous": 383848,
+    "chicken_dual_purpose": 594140
+  },
+  "045": {
+    "county": "Kisii",
+    "pigs": 1862,
+    "rabbits": 5623,
+    "chicken_broilers": 25106,
+    "chicken_layers": 97679,
+    "chicken_indigenous": 1039450,
+    "chicken_dual_purpose": null
+  },
+  "015": {
+    "county": "Kitui",
+    "pigs": 3595,
+    "rabbits": 19712,
+    "chicken_broilers": 22743,
+    "chicken_layers": 452859,
+    "chicken_indigenous": 4101538,
+    "chicken_dual_purpose": null
+  },
+  "002": {
+    "county": "Kwale",
+    "pigs": 1051,
+    "rabbits": 2498,
+    "chicken_broilers": 79568,
+    "chicken_layers": 41594,
+    "chicken_indigenous": 614192,
+    "chicken_dual_purpose": null
+  },
+  "031": {
+    "county": "Laikipia",
+    "pigs": 5990,
+    "rabbits": 10355,
+    "chicken_broilers": 54354,
+    "chicken_layers": 59220,
+    "chicken_indigenous": 640170,
+    "chicken_dual_purpose": null
+  },
+  "005": {
+    "county": "Lamu",
+    "pigs": 7734,
+    "rabbits": 4645,
+    "chicken_broilers": 7816,
+    "chicken_layers": 9066,
+    "chicken_indigenous": 225633,
+    "chicken_dual_purpose": null
+  },
+  "016": {
+    "county": "Machakos",
+    "pigs": 10627,
+    "rabbits": 26897,
+    "chicken_broilers": 446989,
+    "chicken_layers": 468386,
+    "chicken_indigenous": 2381287,
+    "chicken_dual_purpose": null
+  },
+  "017": {
+    "county": "Makueni",
+    "pigs": 3082,
+    "rabbits": 16541,
+    "chicken_broilers": 26972,
+    "chicken_layers": 37706,
+    "chicken_indigenous": 1427828,
+    "chicken_dual_purpose": null
+  },
+  "009": {
+    "county": "Mandera",
+    "pigs": null,
+    "rabbits": null,
+    "chicken_broilers": 120,
+    "chicken_layers": 1853,
+    "chicken_indigenous": 47588,
+    "chicken_dual_purpose": null
+  },
+  "010": {
+    "county": "Marsabit",
+    "pigs": null,
+    "rabbits": 80,
+    "chicken_broilers": 680,
+    "chicken_layers": 8630,
+    "chicken_indigenous": 75506,
+    "chicken_dual_purpose": null
+  },
+  "012": {
+    "county": "Meru",
+    "pigs": 42070,
+    "rabbits": 25660,
+    "chicken_broilers": 65250,
+    "chicken_layers": 128280,
+    "chicken_indigenous": 1442230,
+    "chicken_dual_purpose": null
+  },
+  "044": {
+    "county": "Migori",
+    "pigs": 7339,
+    "rabbits": 4326,
+    "chicken_broilers": 2817,
+    "chicken_layers": 20500,
+    "chicken_indigenous": 4632215,
+    "chicken_dual_purpose": null
+  },
+  "001": {
+    "county": "Mombasa",
+    "pigs": 2357,
+    "rabbits": 1326,
+    "chicken_broilers": 121402,
+    "chicken_layers": 37620,
+    "chicken_indigenous": 78819,
+    "chicken_dual_purpose": null
+  },
+  "021": {
+    "county": "Muranga",
+    "pigs": 48373,
+    "rabbits": 64284,
+    "chicken_broilers": 95759,
+    "chicken_layers": 558391,
+    "chicken_indigenous": 983105,
+    "chicken_dual_purpose": null
+  },
+  "047": {
+    "county": "Nairobi",
+    "pigs": 18200,
+    "rabbits": 24974,
+    "chicken_broilers": 269974,
+    "chicken_layers": 139005,
+    "chicken_indigenous": 238043,
+    "chicken_dual_purpose": null
+  },
+  "032": {
+    "county": "Nakuru",
+    "pigs": 27517,
+    "rabbits": 66376,
+    "chicken_broilers": 164613,
+    "chicken_layers": 301737,
+    "chicken_indigenous": 1559545,
+    "chicken_dual_purpose": null
+  },
+  "029": {
+    "county": "Nandi",
+    "pigs": 1105,
+    "rabbits": 4197,
+    "chicken_broilers": 23542,
+    "chicken_layers": 62523,
+    "chicken_indigenous": 547042,
+    "chicken_dual_purpose": null
+  },
+  "033": {
+    "county": "Narok",
+    "pigs": 2530,
+    "rabbits": 3994,
+    "chicken_broilers": 5001,
+    "chicken_layers": 58987,
+    "chicken_indigenous": 768238,
+    "chicken_dual_purpose": null
+  },
+  "046": {
+    "county": "Nyamira",
+    "pigs": 1510,
+    "rabbits": 3116,
+    "chicken_broilers": 10787,
+    "chicken_layers": 67709,
+    "chicken_indigenous": 499680,
+    "chicken_dual_purpose": null
+  },
+  "018": {
+    "county": "Nyandarua",
+    "pigs": 8530,
+    "rabbits": 56550,
+    "chicken_broilers": 44000,
+    "chicken_layers": 35100,
+    "chicken_indigenous": 832800,
+    "chicken_dual_purpose": null
+  },
+  "019": {
+    "county": "Nyeri",
+    "pigs": 13115,
+    "rabbits": 28680,
+    "chicken_broilers": 186800,
+    "chicken_layers": 117490,
+    "chicken_indigenous": 781940,
+    "chicken_dual_purpose": null
+  },
+  "025": {
+    "county": "Samburu",
+    "pigs": 744,
+    "rabbits": 343,
+    "chicken_broilers": 1538,
+    "chicken_layers": 3497,
+    "chicken_indigenous": 171592,
+    "chicken_dual_purpose": null
+  },
+  "041": {
+    "county": "Siaya",
+    "pigs": 20260,
+    "rabbits": 18522,
+    "chicken_broilers": 144020,
+    "chicken_layers": 120798,
+    "chicken_indigenous": 1278109,
+    "chicken_dual_purpose": null
+  },
+  "006": {
+    "county": "Taita Taveta",
+    "pigs": 2725,
+    "rabbits": 14582,
+    "chicken_broilers": 71207,
+    "chicken_layers": 204880,
+    "chicken_indigenous": 796494,
+    "chicken_dual_purpose": null
+  },
+  "004": {
+    "county": "Tana River",
+    "pigs": 54,
+    "rabbits": 419,
+    "chicken_broilers": 2506,
+    "chicken_layers": 9099,
+    "chicken_indigenous": 110366,
+    "chicken_dual_purpose": null
+  },
+  "013": {
+    "county": "Tharaka Nithi",
+    "pigs": 16503,
+    "rabbits": 101271,
+    "chicken_broilers": 25491,
+    "chicken_layers": 45660,
+    "chicken_indigenous": 541772,
+    "chicken_dual_purpose": null
+  },
+  "026": {
+    "county": "Trans-Nzoia",
+    "pigs": 8353,
+    "rabbits": 4943,
+    "chicken_broilers": 23414,
+    "chicken_layers": 262668,
+    "chicken_indigenous": 1147425,
+    "chicken_dual_purpose": null
+  },
+  "023": {
+    "county": "Turkana",
+    "pigs": 346,
+    "rabbits": 26,
+    "chicken_broilers": 200,
+    "chicken_layers": 2780,
+    "chicken_indigenous": 1037758,
+    "chicken_dual_purpose": null
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "pigs": 17251,
+    "rabbits": 12570,
+    "chicken_broilers": 44305,
+    "chicken_layers": 44350,
+    "chicken_indigenous": 710235,
+    "chicken_dual_purpose": null
+  },
+  "038": {
+    "county": "Vihiga",
+    "pigs": 3670,
+    "rabbits": 5395,
+    "chicken_broilers": 8160,
+    "chicken_layers": 10400,
+    "chicken_indigenous": 924100,
+    "chicken_dual_purpose": null
+  },
+  "008": {
+    "county": "Wajir",
+    "pigs": null,
+    "rabbits": 12,
+    "chicken_broilers": 11904,
+    "chicken_layers": 19350,
+    "chicken_indigenous": 486719,
+    "chicken_dual_purpose": null
+  },
+  "024": {
+    "county": "West Pokot",
+    "pigs": 778,
+    "rabbits": 7279,
+    "chicken_broilers": 2760,
+    "chicken_layers": 11307,
+    "chicken_indigenous": 816161,
+    "chicken_dual_purpose": null
+  }
+}

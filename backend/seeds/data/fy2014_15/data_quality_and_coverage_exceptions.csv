@@ -1,0 +1,14 @@
+issue,severity,treatment
+Approved development estimates FY2014/15 not supplied,coverage_gap,"Not included. Supplementary II includes an approved-baseline total, but that does not replace the missing original approved development book."
+Development Supplementary I FY2014/15 not supplied,coverage_gap,Not included; only Development Supplementary II was supplied.
+Auditor-General FY2014/15 report not available in this batch,coverage_gap,Use Controller of Budget reports as budget implementation evidence only. Do not label these as independent audit opinions or audit findings.
+KNBS Economic Survey includes calendar and fiscal periods,period_basis,"Keep calendar-year, financial-year, quarter, month and point-in-time observations on their source-defined periods."
+KNBS Economic Survey 2016 Table 0 and detailed GDP Table 2.1 differ for calendar year 2014,source_exception,Preserve the headline and detailed-table values under their own source table references and publication-vintage metadata; do not silently reconcile them.
+Development Supplementary II appropriation-in-aid line-item arithmetic does not reconcile with the published summary total,arithmetic_exception,Preserve all row values and the published summary total separately; flag for manual source review and do not silently adjust individual votes.
+KNBS 2015 calendar-year series marked provisional in tables,status,Retain provisional status for 2015 series; do not silently upgrade to final.
+CPI base and monthly frequency,methodology,CPI series uses February 2009=100. Monthly observations July 2014-June 2015 come from the official KNBS June 2015 release.
+County own-source revenue and national transfers are different measures,semantic,"Do not use own-source revenue as equitable share, national transfers or county total budget."
+Exchequer issues and expenditure are different measures,semantic,Store issues/releases separately from expenditure; they are not interchangeable.
+County implementation source,methodology,County financial figures are from the Controller of Budget Annual County BIRR and the county narrative; they are not independent audit opinions.
+Debt composition contains nested components and subtotals,semantic,Rows marked as subcomponents/subtotals must not be summed with parent rows. A KES1 million component/subtotal difference is preserved where published.
+CPI and agriculture observations in this package are not all fiscal-year totals,period_basis,Calendar monthly/annual observations remain explicitly labelled and should not be presented as FY2014/15 aggregates.

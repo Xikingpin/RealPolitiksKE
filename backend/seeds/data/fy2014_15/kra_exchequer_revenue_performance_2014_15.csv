@@ -1,0 +1,9 @@
+financial_year,revenue_category,target_kes_million,actual_revenue_kes_million,variance_kes_million,performance_pct,actual_revenue_2013_14_kes_million,growth_over_2013_14_pct,source_table
+2014/15,Customs and Border Control,361003,358424,-2579,99.3,331831,8.0,CoB National BIRR Table 3.2
+2014/15,Domestic Taxes,741012,707227,-33785,95.4,628301,12.6,CoB National BIRR Table 3.2
+2014/15,Large Taxpayers Office,532064,491660,-40404,92.4,430954,14.1,CoB National BIRR Table 3.2
+2014/15,Medium Taxpayers Office,65168,60936,-4232,93.5,59887,1.8,CoB National BIRR Table 3.2
+2014/15,Domestic Taxes Regions,143780,154631,10851,107.5,137460,12.5,CoB National BIRR Table 3.2
+2014/15,Transport Revenue,3874,3947,73,101.9,3691,6.9,CoB National BIRR Table 3.2
+2014/15,Total KRA Revenue,1105889,1069598,-36291,96.7,963823,11.0,CoB National BIRR Table 3.2
+2014/15,Exchequer Revenue,1067749,1021974,-45775,95.7,918983,11.2,CoB National BIRR Table 3.2

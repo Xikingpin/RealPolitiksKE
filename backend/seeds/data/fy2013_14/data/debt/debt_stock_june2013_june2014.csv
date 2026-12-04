@@ -1,0 +1,4 @@
+metric,june_2013_value_ksh_million,june_2014_value_ksh_million,june_2013_pct_gdp_reported,june_2014_pct_gdp_reported,source_document,source_table,source_locator,source_status,notes
+Public and publicly guaranteed debt,1894117,2422832,42.0,47.9,National Treasury Annual Public Debt Report 2013-2014,Table 1.1,PDF page 6; printed page 6,OFFICIAL_PUBLISHED_DEBT_STOCK,Ratios printed in this debt report; retain its GDP denominator and vintage.
+Domestic debt,1050555,1284327,23.3,25.4,National Treasury Annual Public Debt Report 2013-2014,Table 1.1,PDF page 6; printed page 6,OFFICIAL_PUBLISHED_DEBT_STOCK,Ratios printed in this debt report; retain its GDP denominator and vintage.
+External debt,843562,1138505,18.7,22.5,National Treasury Annual Public Debt Report 2013-2014,Table 1.1,PDF page 6; printed page 6,OFFICIAL_PUBLISHED_DEBT_STOCK,Ratios printed in this debt report; retain its GDP denominator and vintage.

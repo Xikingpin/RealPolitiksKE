@@ -1,0 +1,10 @@
+observation,reported_value,unit,source_table_or_section,source_location,source_note,source_document
+National exchequer revenue actual,1280.50,KES billion,3.1,PDF 19 / printed p6,Table 3.1 total; revenue receipts by National Treasury,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+KRA total revenue actual,963.8,KES billion,3.1.2,PDF 20 / printed p7,Narrative includes exchequer revenue and agency revenue; not same as exchequer receipts table 3.2,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+Revised net recurrent estimates narrative,983.8,KES billion,3.2.1,PDF 22 / printed p9,Narrative states revised recurrent incl. CFS; differs from Table 3.8 revised net recurrent 884.8,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+Revised net recurrent estimate detailed narrative,884.8,KES billion,3.2,PDF 20-22 / printed pp7-9,Budgeted exchequer issues; includes CFS 265.4,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+MDA actual recurrent expenditure,587.1,KES billion,3.6,PDF 30 / printed p17,Narrative says all MDAs,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+MDA actual development expenditure,241.1,KES billion,3.7,PDF 35-37 / printed pp22-24,Narrative/table development performance,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+CFS actual expenditure,310.751,KES billion,3.4,PDF 26 / printed p13,Table 3.7 total actual,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+MDA actual expenditure including CFS,1139.0,KES billion,Executive Summary,PDF 9 / printed p viii,587.1 recurrent + 241.1 development + 310.8 CFS,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf
+Total actual expenditure including counties (Table 3.8),1304.0,KES billion,3.5,PDF 29 / printed p16,Table 3.8; County expenditure provisional,Nationa Government Annual Budget Implementation Review Report  for FY 2013-14.pdf

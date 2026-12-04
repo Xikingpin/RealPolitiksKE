@@ -1,0 +1,3 @@
+metric,source_published_total_kes_million,sum_of_47_county_rows_kes_million,row_sum_minus_published_total_kes_million,status
+total_travel_budget,9827.9,9828.1,0.2,WITHIN_0_5_MILLION_ROUNDING
+total_travel_expenditure,7747.0,7747.2,0.2,WITHIN_0_5_MILLION_ROUNDING

@@ -1,0 +1,21 @@
+metric,value,unit,reference_period,data_status,source_document,notes
+Population (national projection),41792563,persons,Calendar year 2013,OFFICIAL_PROJECTION,"2009 Census Population Dynamics report, Appendix 6","Census-based projection, not actual census count."
+Population (national projection),42961187,persons,Calendar year 2014,OFFICIAL_PROJECTION,"2009 Census Population Dynamics report, Appendix 6","Census-based projection, not actual census count."
+GDP at market prices,5357671.7,KSh million,Calendar year 2014,OFFICIAL_PUBLISHED_PROVISIONAL,"KNBS Economic Survey 2015, Table 0",2014 value is provisional in the publication; later 2018 publication vintage differs.
+Real GDP growth,5.3,percent,Calendar year 2014,OFFICIAL_PUBLISHED_PROVISIONAL,"KNBS Economic Survey 2015, Table 0",2014 value is provisional in the publication; later 2018 publication vintage differs.
+GDP at market prices,5402600,KSh million,Calendar year 2014,OFFICIAL_PUBLISHED_LATER_VINTAGE,"KNBS Economic Survey 2018, Table 0",Later publication vintage; do not silently overwrite the 2015 vintage.
+Real GDP growth,5.4,percent,Calendar year 2014,OFFICIAL_PUBLISHED_LATER_VINTAGE,"KNBS Economic Survey 2018, Table 0",Later publication vintage; do not silently overwrite the 2015 vintage.
+GDP at market prices (sum of four quarterly values),5022122,KSh million,FY2013/14,DERIVED_FROM_QUARTERLY_PROVISIONAL,"KNBS Revised Quarterly GDP Release, Q2 2014, Tables 1-3","Derived sum of 2013Q3, 2013Q4, 2014Q1 and 2014Q2 unadjusted nominal quarterly GDP; not a source-published FY annual GDP figure."
+GDP at market prices (constant 2009 prices; sum of four quarterly values),3706489,KSh million,FY2013/14,DERIVED_FROM_QUARTERLY_PROVISIONAL,"KNBS Revised Quarterly GDP Release, Q2 2014, Tables 1-3",Derived sum of the four unadjusted constant-price quarter values; not a source-published FY annual GDP figure.
+CPI overall index,149.91,index; Feb 2009=100,June 2014,OFFICIAL_PUBLISHED,KNBS CPI June 2014 release / Economic Survey 2018 Table 3.25,Monthly observation.
+Year-on-year inflation,7.39,percent,June 2014,OFFICIAL_PUBLISHED,KNBS CPI June 2014 release / Economic Survey 2018 Table 3.25,Monthly year-on-year inflation rate.
+Public and publicly guaranteed debt,2422832,KSh million,30 June 2014,OFFICIAL_PUBLISHED,"National Treasury Annual Public Debt Report 2013-2014, Table 1.1",Point-in-time debt stock.
+Public and publicly guaranteed debt / GDP,47.9,percent,30 June 2014,OFFICIAL_PUBLISHED_REPORT_RATIO,"National Treasury Annual Public Debt Report 2013-2014, Table 1.1",Use report's own GDP denominator and vintage.
+Domestic debt,1284327,KSh million,30 June 2014,OFFICIAL_PUBLISHED,"National Treasury Annual Public Debt Report 2013-2014, Table 1.1",Point-in-time domestic debt stock.
+External debt,1138505,KSh million,30 June 2014,OFFICIAL_PUBLISHED,"National Treasury Annual Public Debt Report 2013-2014, Table 1.1",Point-in-time external public and publicly guaranteed debt stock.
+Total debt service,160600,KSh million,FY2013/14,OFFICIAL_PUBLISHED,"National Treasury Annual Public Debt Report 2013-2014, Table 1.2",Fiscal-year debt-service flow.
+Total debt service / ordinary revenue,17.5,percent,FY2013/14,OFFICIAL_PUBLISHED,"National Treasury Annual Public Debt Report 2013-2014, Table 1.2",Reported ratio.
+Actual fiscal deficit including grants,309400,KSh million,FY2013/14,OFFICIAL_REPORTED_OUTTURN,"National Treasury Annual Public Debt Report 2013-2014, Chapter 1",Rounded KSh 309.4 billion; actual reported outturn.
+Actual fiscal deficit / GDP,6.1,percent,FY2013/14,OFFICIAL_REPORTED_OUTTURN,"National Treasury Annual Public Debt Report 2013-2014, Chapter 1",Reported ratio; report vintage.
+Maize production across county workbook rows,3592687.77,metric tonnes,Calendar year 2013,DERIVED_SUM_OF_COUNTY_RECORDS,Maize-Production-2012-2020-Combined.xlsx,County sum from 47 county records; dataset attribution Kilimodata via KNBS/NIPFN; not marketed maize.
+Maize production across county workbook rows,3496079.2,metric tonnes,Calendar year 2014,DERIVED_SUM_OF_COUNTY_RECORDS,Maize-Production-2012-2020-Combined.xlsx,County sum from 47 county records; dataset attribution Kilimodata via KNBS/NIPFN; not marketed maize.

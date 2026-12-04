@@ -1,0 +1,11 @@
+financial_year,auditor_general_entity,candidate_recurrent_vote_code,candidate_development_vote_code,crosswalk_status,basis_and_caveat
+2013/14,Agricultural Information Resource Centre Revolving Fund,,,UNRESOLVED_ENTITY_TO_VOTE,Separate revolving fund; no direct R/D vote match established.
+2013/14,Ministry of Energy and Petroleum,R115,D115,EXACT_MINISTRY_NAME_MATCH,Exact ministry-name match to recurrent and development vote names.
+2013/14,Ministry of Health,R108,D108,EXACT_MINISTRY_NAME_MATCH,Exact ministry-name match to recurrent and development vote names.
+2013/14,Ministry of Transport and Infrastructure,R109,D109,EXACT_MINISTRY_NAME_MATCH,Exact ministry-name match to recurrent and development vote names.
+2013/14,National Police Service Commission,R210,,EXACT_COMMISSION_MATCH,Recurrent vote R210 appears in original estimates; no D210 vote in development volume.
+2013/14,National Youth Service - Mechanical and Transport Fund,,,UNRESOLVED_FUND_TO_VOTE,Do not assume host ministry vote without the fund financial statement.
+2013/14,Parliamentary Service Commission,R204,D204,EXACT_COMMISSION_MATCH,Exact commission-name match to recurrent and development vote names.
+2013/14,Prisons Industries Fund,,,UNRESOLVED_FUND_TO_VOTE,Do not assume host ministry vote without the fund financial statement.
+2013/14,"Ministry of Education, Science and Technology",R106,D106,EXACT_MINISTRY_NAME_MATCH,Audit finding includes unauthorized inter-account transfer; specific account code link still pending.
+2013/14,"Ministry of Lands, Housing and Urban Development",R111,D111,EXACT_MINISTRY_NAME_MATCH,Audit finding concerns charging expenditure to wrong account codes; detailed ledger link pending.

@@ -1,0 +1,903 @@
+{
+  "health_facilities_total_2023": {
+    "001": {
+      "county": "Mombasa",
+      "total_health_facilities_2023": 396,
+      "raw_category_values": [
+        49,
+        229,
+        23,
+        17,
+        42,
+        6,
+        28,
+        2,
+        396
+      ]
+    },
+    "002": {
+      "county": "Kwale",
+      "total_health_facilities_2023": 261,
+      "raw_category_values": [
+        173,
+        59,
+        11,
+        8,
+        1,
+        9,
+        261
+      ]
+    },
+    "003": {
+      "county": "Kilifi",
+      "total_health_facilities_2023": 412,
+      "raw_category_values": [
+        159,
+        185,
+        5,
+        18,
+        20,
+        8,
+        17,
+        412
+      ]
+    },
+    "004": {
+      "county": "Tana River",
+      "total_health_facilities_2023": 106,
+      "raw_category_values": [
+        62,
+        21,
+        5,
+        7,
+        8,
+        3,
+        106
+      ]
+    },
+    "005": {
+      "county": "Lamu",
+      "total_health_facilities_2023": 76,
+      "raw_category_values": [
+        43,
+        16,
+        1,
+        6,
+        4,
+        2,
+        4,
+        76
+      ]
+    },
+    "006": {
+      "county": "Taita/Taveta",
+      "total_health_facilities_2023": 144,
+      "raw_category_values": [
+        60,
+        46,
+        3,
+        18,
+        11,
+        1,
+        5,
+        144
+      ]
+    },
+    "007": {
+      "county": "Garissa",
+      "total_health_facilities_2023": 209,
+      "raw_category_values": [
+        72,
+        67,
+        1,
+        23,
+        19,
+        9,
+        18,
+        209
+      ]
+    },
+    "008": {
+      "county": "Wajir",
+      "total_health_facilities_2023": 222,
+      "raw_category_values": [
+        94,
+        20,
+        40,
+        12,
+        36,
+        20,
+        222
+      ]
+    },
+    "009": {
+      "county": "Mandera",
+      "total_health_facilities_2023": 251,
+      "raw_category_values": [
+        90,
+        28,
+        2,
+        21,
+        30,
+        68,
+        12,
+        251
+      ]
+    },
+    "010": {
+      "county": "Marsabit",
+      "total_health_facilities_2023": 153,
+      "raw_category_values": [
+        84,
+        21,
+        3,
+        25,
+        6,
+        5,
+        9,
+        153
+      ]
+    },
+    "011": {
+      "county": "Isiolo",
+      "total_health_facilities_2023": 84,
+      "raw_category_values": [
+        48,
+        16,
+        9,
+        3,
+        2,
+        6,
+        84
+      ]
+    },
+    "012": {
+      "county": "Meru",
+      "total_health_facilities_2023": 614,
+      "raw_category_values": [
+        216,
+        291,
+        16,
+        35,
+        20,
+        6,
+        28,
+        2,
+        614
+      ]
+    },
+    "013": {
+      "county": "Tharaka - Nithi",
+      "total_health_facilities_2023": 197,
+      "raw_category_values": [
+        117,
+        42,
+        2,
+        19,
+        7,
+        1,
+        9,
+        197
+      ]
+    },
+    "014": {
+      "county": "Embu",
+      "total_health_facilities_2023": 223,
+      "raw_category_values": [
+        99,
+        72,
+        1,
+        14,
+        20,
+        5,
+        11,
+        1,
+        223
+      ]
+    },
+    "015": {
+      "county": "Kitui",
+      "total_health_facilities_2023": 520,
+      "raw_category_values": [
+        321,
+        86,
+        6,
+        59,
+        15,
+        12,
+        21,
+        520
+      ]
+    },
+    "016": {
+      "county": "Machakos",
+      "total_health_facilities_2023": 523,
+      "raw_category_values": [
+        178,
+        221,
+        11,
+        43,
+        34,
+        4,
+        31,
+        1,
+        523
+      ]
+    },
+    "017": {
+      "county": "Makueni",
+      "total_health_facilities_2023": 365,
+      "raw_category_values": [
+        204,
+        62,
+        4,
+        47,
+        20,
+        6,
+        22,
+        365
+      ]
+    },
+    "018": {
+      "county": "Nyandarua",
+      "total_health_facilities_2023": 209,
+      "raw_category_values": [
+        78,
+        95,
+        25,
+        4,
+        2,
+        5,
+        209
+      ]
+    },
+    "019": {
+      "county": "Nyeri",
+      "total_health_facilities_2023": 455,
+      "raw_category_values": [
+        131,
+        246,
+        13,
+        23,
+        20,
+        7,
+        13,
+        1,
+        1,
+        455
+      ]
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "total_health_facilities_2023": 271,
+      "raw_category_values": [
+        81,
+        104,
+        10,
+        26,
+        30,
+        6,
+        13,
+        1,
+        271
+      ]
+    },
+    "021": {
+      "county": "Murang'a",
+      "total_health_facilities_2023": 421,
+      "raw_category_values": [
+        172,
+        178,
+        5,
+        27,
+        21,
+        1,
+        17,
+        421
+      ]
+    },
+    "022": {
+      "county": "Kiambu",
+      "total_health_facilities_2023": 796,
+      "raw_category_values": [
+        116,
+        468,
+        26,
+        34,
+        77,
+        13,
+        58,
+        4,
+        796
+      ]
+    },
+    "023": {
+      "county": "Turkana",
+      "total_health_facilities_2023": 301,
+      "raw_category_values": [
+        215,
+        37,
+        26,
+        6,
+        1,
+        16,
+        301
+      ]
+    },
+    "024": {
+      "county": "West Pokot",
+      "total_health_facilities_2023": 199,
+      "raw_category_values": [
+        160,
+        19,
+        1,
+        10,
+        2,
+        1,
+        6,
+        199
+      ]
+    },
+    "025": {
+      "county": "Samburu",
+      "total_health_facilities_2023": 153,
+      "raw_category_values": [
+        76,
+        35,
+        32,
+        3,
+        1,
+        6,
+        153
+      ]
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "total_health_facilities_2023": 195,
+      "raw_category_values": [
+        74,
+        64,
+        5,
+        23,
+        21,
+        3,
+        5,
+        195
+      ]
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "total_health_facilities_2023": 306,
+      "raw_category_values": [
+        140,
+        82,
+        12,
+        24,
+        16,
+        4,
+        27,
+        1,
+        306
+      ]
+    },
+    "028": {
+      "county": "Elgeyo/Marakwet",
+      "total_health_facilities_2023": 150,
+      "raw_category_values": [
+        102,
+        10,
+        26,
+        3,
+        9,
+        150
+      ]
+    },
+    "029": {
+      "county": "Nandi",
+      "total_health_facilities_2023": 266,
+      "raw_category_values": [
+        179,
+        48,
+        4,
+        20,
+        5,
+        10,
+        266
+      ]
+    },
+    "030": {
+      "county": "Baringo",
+      "total_health_facilities_2023": 308,
+      "raw_category_values": [
+        215,
+        39,
+        3,
+        27,
+        8,
+        1,
+        15,
+        308
+      ]
+    },
+    "031": {
+      "county": "Laikipia",
+      "total_health_facilities_2023": 211,
+      "raw_category_values": [
+        91,
+        78,
+        4,
+        8,
+        13,
+        3,
+        14,
+        211
+      ]
+    },
+    "032": {
+      "county": "Nakuru",
+      "total_health_facilities_2023": 680,
+      "raw_category_values": [
+        197,
+        303,
+        19,
+        52,
+        49,
+        15,
+        44,
+        1,
+        680
+      ]
+    },
+    "033": {
+      "county": "Narok",
+      "total_health_facilities_2023": 245,
+      "raw_category_values": [
+        127,
+        53,
+        2,
+        38,
+        10,
+        2,
+        13,
+        245
+      ]
+    },
+    "034": {
+      "county": "Kajiado",
+      "total_health_facilities_2023": 402,
+      "raw_category_values": [
+        113,
+        161,
+        17,
+        39,
+        30,
+        11,
+        31,
+        402
+      ]
+    },
+    "035": {
+      "county": "Kericho",
+      "total_health_facilities_2023": 305,
+      "raw_category_values": [
+        195,
+        61,
+        7,
+        15,
+        9,
+        2,
+        16,
+        305
+      ]
+    },
+    "036": {
+      "county": "Bomet",
+      "total_health_facilities_2023": 209,
+      "raw_category_values": [
+        145,
+        24,
+        2,
+        24,
+        5,
+        9,
+        209
+      ]
+    },
+    "037": {
+      "county": "Kakamega",
+      "total_health_facilities_2023": 405,
+      "raw_category_values": [
+        140,
+        125,
+        5,
+        65,
+        34,
+        12,
+        23,
+        1,
+        405
+      ]
+    },
+    "038": {
+      "county": "Vihiga",
+      "total_health_facilities_2023": 157,
+      "raw_category_values": [
+        57,
+        54,
+        21,
+        12,
+        2,
+        11,
+        157
+      ]
+    },
+    "039": {
+      "county": "Bungoma",
+      "total_health_facilities_2023": 304,
+      "raw_category_values": [
+        139,
+        68,
+        6,
+        33,
+        36,
+        3,
+        19,
+        304
+      ]
+    },
+    "040": {
+      "county": "Busia",
+      "total_health_facilities_2023": 192,
+      "raw_category_values": [
+        76,
+        59,
+        5,
+        19,
+        15,
+        3,
+        15,
+        192
+      ]
+    },
+    "041": {
+      "county": "Siaya",
+      "total_health_facilities_2023": 308,
+      "raw_category_values": [
+        136,
+        71,
+        6,
+        45,
+        14,
+        14,
+        22,
+        308
+      ]
+    },
+    "042": {
+      "county": "Kisumu",
+      "total_health_facilities_2023": 395,
+      "raw_category_values": [
+        83,
+        125,
+        15,
+        69,
+        47,
+        7,
+        48,
+        1,
+        395
+      ]
+    },
+    "043": {
+      "county": "Homa Bay",
+      "total_health_facilities_2023": 414,
+      "raw_category_values": [
+        24,
+        76,
+        6,
+        218,
+        44,
+        12,
+        34,
+        414
+      ]
+    },
+    "044": {
+      "county": "Migori",
+      "total_health_facilities_2023": 337,
+      "raw_category_values": [
+        139,
+        78,
+        3,
+        30,
+        40,
+        14,
+        33,
+        337
+      ]
+    },
+    "045": {
+      "county": "Kisii",
+      "total_health_facilities_2023": 316,
+      "raw_category_values": [
+        105,
+        69,
+        3,
+        43,
+        43,
+        5,
+        46,
+        2,
+        316
+      ]
+    },
+    "046": {
+      "county": "Nyamira",
+      "total_health_facilities_2023": 222,
+      "raw_category_values": [
+        84,
+        39,
+        2,
+        48,
+        21,
+        16,
+        11,
+        1,
+        222
+      ]
+    },
+    "047": {
+      "county": "Nairobi City",
+      "total_health_facilities_2023": 1386,
+      "raw_category_values": [
+        156,
+        672,
+        107,
+        66,
+        209,
+        43,
+        122,
+        7,
+        4,
+        1386
+      ]
+    }
+  },
+  "health_beds_cots_2023": {
+    "001": {
+      "county": "Mombasa",
+      "beds": 2460,
+      "cots": 303
+    },
+    "002": {
+      "county": "Kwale",
+      "beds": 537,
+      "cots": 61
+    },
+    "003": {
+      "county": "Kilifi",
+      "beds": 1486,
+      "cots": 155
+    },
+    "004": {
+      "county": "Tana River",
+      "beds": 680,
+      "cots": 63
+    },
+    "005": {
+      "county": "Lamu",
+      "beds": 286,
+      "cots": 23
+    },
+    "006": {
+      "county": "Taita/Taveta",
+      "beds": 614,
+      "cots": 41
+    },
+    "007": {
+      "county": "Garissa",
+      "beds": 1195,
+      "cots": 121
+    },
+    "008": {
+      "county": "Wajir",
+      "beds": 1634,
+      "cots": 326
+    },
+    "009": {
+      "county": "Mandera",
+      "beds": 2696,
+      "cots": 223
+    },
+    "010": {
+      "county": "Marsabit",
+      "beds": 818,
+      "cots": 68
+    },
+    "011": {
+      "county": "Isiolo",
+      "beds": 791,
+      "cots": 185
+    },
+    "012": {
+      "county": "Meru",
+      "beds": 2968,
+      "cots": 251
+    },
+    "013": {
+      "county": "Tharaka - Nithi",
+      "beds": 1177,
+      "cots": 62
+    },
+    "014": {
+      "county": "Embu",
+      "beds": 2389,
+      "cots": 210
+    },
+    "015": {
+      "county": "Kitui",
+      "beds": 1821,
+      "cots": 191
+    },
+    "016": {
+      "county": "Machakos",
+      "beds": 2903,
+      "cots": 526
+    },
+    "017": {
+      "county": "Makueni",
+      "beds": 1824,
+      "cots": 269
+    },
+    "018": {
+      "county": "Nyandarua",
+      "beds": 890,
+      "cots": 150
+    },
+    "019": {
+      "county": "Nyeri",
+      "beds": 2625,
+      "cots": 199
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "beds": 2769,
+      "cots": 118
+    },
+    "021": {
+      "county": "Murang'a",
+      "beds": 1304,
+      "cots": 149
+    },
+    "022": {
+      "county": "Kiambu",
+      "beds": 5590,
+      "cots": 659
+    },
+    "023": {
+      "county": "Turkana",
+      "beds": 1158,
+      "cots": 139
+    },
+    "024": {
+      "county": "West Pokot",
+      "beds": 712,
+      "cots": 33
+    },
+    "025": {
+      "county": "Samburu",
+      "beds": 700,
+      "cots": 78
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "beds": 1144,
+      "cots": 106
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "beds": 2706,
+      "cots": 237
+    },
+    "028": {
+      "county": "Elgeyo/Marakwet",
+      "beds": 895,
+      "cots": 48
+    },
+    "029": {
+      "county": "Nandi",
+      "beds": 1013,
+      "cots": 62
+    },
+    "030": {
+      "county": "Baringo",
+      "beds": 1222,
+      "cots": 92
+    },
+    "031": {
+      "county": "Laikipia",
+      "beds": 1095,
+      "cots": 114
+    },
+    "032": {
+      "county": "Nakuru",
+      "beds": 3903,
+      "cots": 466
+    },
+    "033": {
+      "county": "Narok",
+      "beds": 1318,
+      "cots": 185
+    },
+    "034": {
+      "county": "Kajiado",
+      "beds": 2418,
+      "cots": 244
+    },
+    "035": {
+      "county": "Kericho",
+      "beds": 2107,
+      "cots": 113
+    },
+    "036": {
+      "county": "Bomet",
+      "beds": 924,
+      "cots": 154
+    },
+    "037": {
+      "county": "Kakamega",
+      "beds": 3221,
+      "cots": 391
+    },
+    "038": {
+      "county": "Vihiga",
+      "beds": 1066,
+      "cots": 158
+    },
+    "039": {
+      "county": "Bungoma",
+      "beds": 2478,
+      "cots": 155
+    },
+    "040": {
+      "county": "Busia",
+      "beds": 1701,
+      "cots": 129
+    },
+    "041": {
+      "county": "Siaya",
+      "beds": 1714,
+      "cots": 168
+    },
+    "042": {
+      "county": "Kisumu",
+      "beds": 3757,
+      "cots": 339
+    },
+    "043": {
+      "county": "Homa Bay",
+      "beds": 3181,
+      "cots": 296
+    },
+    "044": {
+      "county": "Migori",
+      "beds": 3201,
+      "cots": 248
+    },
+    "045": {
+      "county": "Kisii",
+      "beds": 5143,
+      "cots": 346
+    },
+    "046": {
+      "county": "Nyamira",
+      "beds": 1784,
+      "cots": 224
+    },
+    "047": {
+      "county": "Nairobi City",
+      "beds": 11799,
+      "cots": 1443
+    }
+  }
+}

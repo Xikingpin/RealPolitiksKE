@@ -1,0 +1,12 @@
+check,field,sum_of_mda_rows_kes_million,reported_total_kes_million,difference_kes_million,tolerance_kes_million,result
+Table3.10 MDA rows sum to reported total,contracted_technical_professional_services_kes_million,4654.7,4654.6,0.1,1.5,PASS
+Table3.10 MDA rows sum to reported total,maintenance_motor_vehicles_kes_million,63.1,63.0,0.1,1.5,PASS
+Table3.10 MDA rows sum to reported total,maintenance_other_assets_kes_million,1575.1,1575.0,0.1,1.5,PASS
+Table3.10 MDA rows sum to reported total,capital_transfers_kes_million,130305.1,130305.1,0.0,1.5,PASS
+Table3.10 MDA rows sum to reported total,non_residential_buildings_kes_million,14624.4,14624.3,0.1,1.5,PASS
+Table3.10 MDA rows sum to reported total,residential_buildings_kes_million,3162.9,3162.9,-0.0,1.5,PASS
+Table3.10 MDA rows sum to reported total,refurbishment_infrastructure_civil_works_kes_million,48678.0,48678.0,0.0,1.5,PASS
+Table3.10 MDA rows sum to reported total,it_networking_communications_equipment_software_kes_million,4600.7,4600.6,0.1,1.5,PASS
+Table3.10 MDA rows sum to reported total,other_expenses_kes_million,58196.8,58196.8,0.0,1.5,PASS
+Table3.10 MDA rows sum to reported total,aia_adjustment_kes_million,-24722.8,-24722.8,0.0,1.5,PASS
+Table3.10 MDA rows sum to reported total,total_development_expenditure_kes_million,241137.4,241137.3,0.1,1.5,PASS

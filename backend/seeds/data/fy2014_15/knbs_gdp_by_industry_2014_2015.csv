@@ -1,0 +1,227 @@
+metric_type,industry,period_type,year,value,unit,source_table,pdf_page,printed_page,publication_vintage,status,period_basis,year_status
+GDP current prices,"Agriculture, forestry and fishing",calendar_year,2014,1473787,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,"Agriculture, forestry and fishing",calendar_year,2015,1867034,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Growing of crops,calendar_year,2014,1056196,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Growing of crops,calendar_year,2015,1394246,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Animal production,calendar_year,2014,275231,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Animal production,calendar_year,2015,314222,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Support activities to agriculture,calendar_year,2014,29661,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Support activities to agriculture,calendar_year,2015,36445,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Forestry & logging,calendar_year,2014,73355,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Forestry & logging,calendar_year,2015,80633,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Fishing & aquaculture,calendar_year,2014,39344,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Fishing & aquaculture,calendar_year,2015,41488,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Mining and quarrying,calendar_year,2014,44162,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Mining and quarrying,calendar_year,2015,53784,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Manufacturing,calendar_year,2014,539388,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Manufacturing,calendar_year,2015,644057,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Electricity supply,calendar_year,2014,54693,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Electricity supply,calendar_year,2015,62216,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Construction,calendar_year,2014,261506,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Construction,calendar_year,2015,299851,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Wholesale and retail trade; repairs,calendar_year,2014,432338,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Wholesale and retail trade; repairs,calendar_year,2015,467707,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Transport and storage,calendar_year,2014,465384,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Transport and storage,calendar_year,2015,521698,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Land transport,calendar_year,2014,351608,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Land transport,calendar_year,2015,388741,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Air transport including support services,calendar_year,2014,18334,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Air transport including support services,calendar_year,2015,18853,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Accommodation and food service activities,calendar_year,2014,48763,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Accommodation and food service activities,calendar_year,2015,49689,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Information and communication,calendar_year,2014,66310,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Information and communication,calendar_year,2015,58721,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Telecommunications,calendar_year,2014,28440,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Telecommunications,calendar_year,2015,20884,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Financial and insurance activities,calendar_year,2014,366921,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Financial and insurance activities,calendar_year,2015,429081,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Financial activities,calendar_year,2014,261439,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Financial activities,calendar_year,2015,327522,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Insurance activities,calendar_year,2014,105483,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Insurance activities,calendar_year,2015,101559,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Real estate,calendar_year,2014,416099,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Real estate,calendar_year,2015,471327,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Administrative and support service activities,calendar_year,2014,60983,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Administrative and support service activities,calendar_year,2015,63779,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Education,calendar_year,2014,280647,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Education,calendar_year,2015,313271,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Pre-primary and Primary education,calendar_year,2014,126133,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Pre-primary and Primary education,calendar_year,2015,137964,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,General secondary education,calendar_year,2014,97281,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,General secondary education,calendar_year,2015,112074,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Higher and other education,calendar_year,2014,57232,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Higher and other education,calendar_year,2015,63233,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Human health and social work activities,calendar_year,2014,92102,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Human health and social work activities,calendar_year,2015,107945,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,"Arts, entertainment and recreation",calendar_year,2014,7498,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,"Arts, entertainment and recreation",calendar_year,2015,7611,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Other service activities,calendar_year,2014,34134,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Other service activities,calendar_year,2015,39510,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Activities of households as employers;,calendar_year,2014,28090,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Activities of households as employers;,calendar_year,2015,30624,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,All economic activities,calendar_year,2014,4872560,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,All economic activities,calendar_year,2015,5668180,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,Taxes on products,calendar_year,2014,525460,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,Taxes on products,calendar_year,2015,556189,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP current prices,GDP at market prices,calendar_year,2014,5398020,KSh million,Table 2.1,43,21,2016,as_published,calendar_year,as_published
+GDP current prices,GDP at market prices,calendar_year,2015,6224369,KSh million,Table 2.1,43,21,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,"Agriculture, forestry and fishing",calendar_year,2014,846568,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,"Agriculture, forestry and fishing",calendar_year,2015,894188,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Growing of crops,calendar_year,2014,588606,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Growing of crops,calendar_year,2015,615284,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Animal production,calendar_year,2014,169788,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Animal production,calendar_year,2015,191500,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Support activities to agriculture,calendar_year,2014,23214,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Support activities to agriculture,calendar_year,2015,23242,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Forestry & logging,calendar_year,2014,42945,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Forestry & logging,calendar_year,2015,43482,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Fishing & aquaculture,calendar_year,2014,22016,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Fishing & aquaculture,calendar_year,2015,20680,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Mining and quarrying,calendar_year,2014,37097,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Mining and quarrying,calendar_year,2015,41161,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Manufacturing,calendar_year,2014,416029,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Manufacturing,calendar_year,2015,430421,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,"Manufacture of food, beverages and tobacco",calendar_year,2014,156060,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,"Manufacture of food, beverages and tobacco",calendar_year,2015,164791,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Other manufacturing and repair and installation,calendar_year,2014,259970,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Other manufacturing and repair and installation,calendar_year,2015,265630,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Electricity supply,calendar_year,2014,61461,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Electricity supply,calendar_year,2015,67401,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,"Water supply; sewerage, waste management",calendar_year,2014,30873,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,"Water supply; sewerage, waste management",calendar_year,2015,31458,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Construction,calendar_year,2014,185514,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Construction,calendar_year,2015,210767,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Wholesale and retail trade; repairs,calendar_year,2014,294690,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Wholesale and retail trade; repairs,calendar_year,2015,312291,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Transport and storage,calendar_year,2014,252118,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Transport and storage,calendar_year,2015,270055,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Land transport,calendar_year,2014,170632,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Land transport,calendar_year,2015,179532,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Air transport including support services,calendar_year,2014,21482,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Air transport including support services,calendar_year,2015,20686,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,All other transport including postal and courier activities,calendar_year,2014,60005,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,All other transport including postal and courier activities,calendar_year,2015,69837,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Accommodation and food service activities,calendar_year,2014,43657,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Accommodation and food service activities,calendar_year,2015,43086,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Information and communication,calendar_year,2014,139603,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Information and communication,calendar_year,2015,149793,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Telecommunications,calendar_year,2014,109528,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Telecommunications,calendar_year,2015,118854,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,"Publishing, broadcasting, other IT and information activities",calendar_year,2014,30075,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,"Publishing, broadcasting, other IT and information activities",calendar_year,2015,30939,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Financial and insurance activities,calendar_year,2014,229819,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Financial and insurance activities,calendar_year,2015,249884,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Financial activities,calendar_year,2014,196614,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Financial activities,calendar_year,2015,215062,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Insurance activities,calendar_year,2014,33206,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Insurance activities,calendar_year,2015,34822,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Real estate,calendar_year,2014,311148,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Real estate,calendar_year,2015,330495,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,"Professional, scientific and technical activities",calendar_year,2014,40557,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,"Professional, scientific and technical activities",calendar_year,2015,42141,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Administrative and support service activities,calendar_year,2014,49361,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Administrative and support service activities,calendar_year,2015,50113,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Education,calendar_year,2014,265072,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Education,calendar_year,2015,277414,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Pre-primary and Primary education,calendar_year,2014,112061,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Pre-primary and Primary education,calendar_year,2015,113216,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,General secondary education,calendar_year,2014,104311,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,General secondary education,calendar_year,2015,112819,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Higher and other education,calendar_year,2014,48700,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Higher and other education,calendar_year,2015,51379,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Human health and social work activities,calendar_year,2014,68711,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Human health and social work activities,calendar_year,2015,73228,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,"Arts, entertainment and recreation",calendar_year,2014,5195,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,"Arts, entertainment and recreation",calendar_year,2015,5253,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Other service activities,calendar_year,2014,25989,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Other service activities,calendar_year,2015,27551,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Activities of households as employers;,calendar_year,2014,18726,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Activities of households as employers;,calendar_year,2015,19007,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Financial Intermediation Services Indirectly Measured,calendar_year,2014,-96763,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Financial Intermediation Services Indirectly Measured,calendar_year,2015,-111242,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,All economic activities,calendar_year,2014,3374695,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,All economic activities,calendar_year,2015,3571804,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,Taxes on products,calendar_year,2014,459549,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,Taxes on products,calendar_year,2015,479044,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP constant 2009 prices,GDP at market prices,calendar_year,2014,3834244,KSh million,Table 2.3,45,23,2016,as_published,calendar_year,as_published
+GDP constant 2009 prices,GDP at market prices,calendar_year,2015,4050848,KSh million,Table 2.3,45,23,2016,provisional,calendar_year,provisional
+GDP growth,"Agriculture, forestry and fishing",calendar_year,2014,3.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,"Agriculture, forestry and fishing",calendar_year,2015,5.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Growing of crops,calendar_year,2014,4.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Growing of crops,calendar_year,2015,4.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Animal production,calendar_year,2014,1.9,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Animal production,calendar_year,2015,12.8,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Support activities to agriculture,calendar_year,2014,-10.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Support activities to agriculture,calendar_year,2015,0.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Forestry & logging,calendar_year,2014,3.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Forestry & logging,calendar_year,2015,1.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Fishing & aquaculture,calendar_year,2014,2.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Fishing & aquaculture,calendar_year,2015,-6.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Mining and quarrying,calendar_year,2014,14.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Mining and quarrying,calendar_year,2015,11.0,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Manufacturing,calendar_year,2014,3.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Manufacturing,calendar_year,2015,3.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,"Manufacture of food, beverages and tobacco",calendar_year,2014,3.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,"Manufacture of food, beverages and tobacco",calendar_year,2015,5.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Other manufacturing and repair and installation,calendar_year,2014,3.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Other manufacturing and repair and installation,calendar_year,2015,2.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Electricity supply,calendar_year,2014,7.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Electricity supply,calendar_year,2015,9.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,"Water supply; sewerage, waste management",calendar_year,2014,4.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,"Water supply; sewerage, waste management",calendar_year,2015,1.9,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Construction,calendar_year,2014,13.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Construction,calendar_year,2015,13.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Wholesale and retail trade; repairs,calendar_year,2014,7.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Wholesale and retail trade; repairs,calendar_year,2015,6.0,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Transport and storage,calendar_year,2014,4.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Transport and storage,calendar_year,2015,7.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Land transport,calendar_year,2014,4.0,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Land transport,calendar_year,2015,5.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Air transport including support services,calendar_year,2014,-0.4,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Air transport including support services,calendar_year,2015,-3.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,All other transport including postal and courier activities,calendar_year,2014,8.4,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,All other transport including postal and courier activities,calendar_year,2015,16.4,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Accommodation and food service activities,calendar_year,2014,-16.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Accommodation and food service activities,calendar_year,2015,-1.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Information and communication,calendar_year,2014,14.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Information and communication,calendar_year,2015,7.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Telecommunications,calendar_year,2014,20.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Telecommunications,calendar_year,2015,8.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,"Publishing, broadcasting, other IT and information activities",calendar_year,2014,,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,"Publishing, broadcasting, other IT and information activities",calendar_year,2015,2.9,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Financial and insurance activities,calendar_year,2014,8.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Financial and insurance activities,calendar_year,2015,8.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Financial activities,calendar_year,2014,8.8,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Financial activities,calendar_year,2015,9.4,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Insurance activities,calendar_year,2014,5.4,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Insurance activities,calendar_year,2015,4.9,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Real estate,calendar_year,2014,5.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Real estate,calendar_year,2015,6.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,"Professional, scientific and technical activities",calendar_year,2014,3.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,"Professional, scientific and technical activities",calendar_year,2015,3.9,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Administrative and support service activities,calendar_year,2014,2.4,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Administrative and support service activities,calendar_year,2015,1.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Education,calendar_year,2014,6.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Education,calendar_year,2015,4.7,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Primary education,calendar_year,2014,0.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Primary education,calendar_year,2015,1.0,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,General secondary education,calendar_year,2014,10.8,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,General secondary education,calendar_year,2015,8.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Higher and other education,calendar_year,2014,11.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Higher and other education,calendar_year,2015,5.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Human health and social work activities,calendar_year,2014,8.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Human health and social work activities,calendar_year,2015,6.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,"Arts, entertainment and recreation",calendar_year,2014,3.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,"Arts, entertainment and recreation",calendar_year,2015,1.1,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Other service activities,calendar_year,2014,6.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Other service activities,calendar_year,2015,6.0,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Activities of households as employers;,calendar_year,2014,1.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Activities of households as employers;,calendar_year,2015,1.5,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Financial Intermediation Services Indirectly Measured,calendar_year,2014,11.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Financial Intermediation Services Indirectly Measured,calendar_year,2015,15.0,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,All industries at basic prices,calendar_year,2014,5.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,All industries at basic prices,calendar_year,2015,5.8,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,Taxes on products,calendar_year,2014,5.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,Taxes on products,calendar_year,2015,4.2,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional
+GDP growth,GDP at market prices,calendar_year,2014,5.3,percent,Table 2.4,46,24,2016,as_published,calendar_year,as_published
+GDP growth,GDP at market prices,calendar_year,2015,5.6,percent,Table 2.4,46,24,2016,as_published,calendar_year,provisional

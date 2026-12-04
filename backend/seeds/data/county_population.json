@@ -1,0 +1,472 @@
+{
+  "001": {
+    "county": "Mombasa",
+    "population_2019_census": 1208333,
+    "land_area_sq_km": 219.9,
+    "density_2019": 5495,
+    "population_2020": 1228079,
+    "population_2021": 1256006,
+    "population_2022": 1283933,
+    "population_2023": 1311860
+  },
+  "002": {
+    "county": "Kwale",
+    "population_2019_census": 866820,
+    "land_area_sq_km": 8267.1,
+    "density_2019": 105,
+    "population_2020": 879076,
+    "population_2021": 900872,
+    "population_2022": 922668,
+    "population_2023": 944464
+  },
+  "003": {
+    "county": "Kilifi",
+    "population_2019_census": 1453787,
+    "land_area_sq_km": 12539.7,
+    "density_2019": 116,
+    "population_2020": 1488572,
+    "population_2021": 1518160,
+    "population_2022": 1547747,
+    "population_2023": 1577335
+  },
+  "004": {
+    "county": "Tana River",
+    "population_2019_census": 315943,
+    "land_area_sq_km": 37950.5,
+    "density_2019": 8,
+    "population_2020": 325873,
+    "population_2021": 334765,
+    "population_2022": 343657,
+    "population_2023": 352549
+  },
+  "005": {
+    "county": "Lamu",
+    "population_2019_census": 143920,
+    "land_area_sq_km": 6253.3,
+    "density_2019": 23,
+    "population_2020": 154774,
+    "population_2021": 158960,
+    "population_2022": 163146,
+    "population_2023": 167332
+  },
+  "006": {
+    "county": "Taita/Taveta",
+    "population_2019_census": 340671,
+    "land_area_sq_km": 17152.0,
+    "density_2019": 20,
+    "population_2020": 350614,
+    "population_2021": 355073,
+    "population_2022": 359531,
+    "population_2023": 363990
+  },
+  "007": {
+    "county": "Garissa",
+    "population_2019_census": 841353,
+    "land_area_sq_km": 44736.0,
+    "density_2019": 19,
+    "population_2020": 861201,
+    "population_2021": 883144,
+    "population_2022": 905087,
+    "population_2023": 927031
+  },
+  "008": {
+    "county": "Wajir",
+    "population_2019_census": 781263,
+    "land_area_sq_km": 56773.1,
+    "density_2019": 14,
+    "population_2020": 803882,
+    "population_2021": 826133,
+    "population_2022": 848385,
+    "population_2023": 870636
+  },
+  "009": {
+    "county": "Mandera",
+    "population_2019_census": 867457,
+    "land_area_sq_km": 25939.8,
+    "density_2019": 33,
+    "population_2020": 887280,
+    "population_2021": 911265,
+    "population_2022": 935251,
+    "population_2023": 959236
+  },
+  "010": {
+    "county": "Marsabit",
+    "population_2019_census": 459785,
+    "land_area_sq_km": 70944.1,
+    "density_2019": 6,
+    "population_2020": 479579,
+    "population_2021": 491483,
+    "population_2022": 503388,
+    "population_2023": 515292
+  },
+  "011": {
+    "county": "Isiolo",
+    "population_2019_census": 268002,
+    "land_area_sq_km": 25350.6,
+    "density_2019": 11,
+    "population_2020": 294104,
+    "population_2021": 301382,
+    "population_2022": 308659,
+    "population_2023": 315937
+  },
+  "012": {
+    "county": "Meru",
+    "population_2019_census": 1545714,
+    "land_area_sq_km": 7006.3,
+    "density_2019": 221,
+    "population_2020": 1565421,
+    "population_2021": 1585608,
+    "population_2022": 1605795,
+    "population_2023": 1625982
+  },
+  "013": {
+    "county": "Tharaka-Nithi",
+    "population_2019_census": 393177,
+    "land_area_sq_km": 2564.4,
+    "density_2019": 153,
+    "population_2020": 403102,
+    "population_2021": 407529,
+    "population_2022": 411956,
+    "population_2023": 416383
+  },
+  "014": {
+    "county": "Embu",
+    "population_2019_census": 608599,
+    "land_area_sq_km": 2820.7,
+    "density_2019": 216,
+    "population_2020": 628527,
+    "population_2021": 635160,
+    "population_2022": 641792,
+    "population_2023": 648425
+  },
+  "015": {
+    "county": "Kitui",
+    "population_2019_census": 1136187,
+    "land_area_sq_km": 30429.5,
+    "density_2019": 37,
+    "population_2020": 1186046,
+    "population_2021": 1200627,
+    "population_2022": 1215209,
+    "population_2023": 1229790
+  },
+  "016": {
+    "county": "Machakos",
+    "population_2019_census": 1421932,
+    "land_area_sq_km": 6042.7,
+    "density_2019": 235,
+    "population_2020": 1441719,
+    "population_2021": 1457065,
+    "population_2022": 1472411,
+    "population_2023": 1487758
+  },
+  "017": {
+    "county": "Makueni",
+    "population_2019_census": 987653,
+    "land_area_sq_km": 8169.8,
+    "density_2019": 121,
+    "population_2020": 1007527,
+    "population_2021": 1019118,
+    "population_2022": 1030709,
+    "population_2023": 1042300
+  },
+  "018": {
+    "county": "Nyandarua",
+    "population_2019_census": 638289,
+    "land_area_sq_km": 3285.7,
+    "density_2019": 194,
+    "population_2020": 657159,
+    "population_2021": 669950,
+    "population_2022": 682740,
+    "population_2023": 695531
+  },
+  "019": {
+    "county": "Nyeri",
+    "population_2019_census": 759164,
+    "land_area_sq_km": 3325.0,
+    "density_2019": 228,
+    "population_2020": 809599,
+    "population_2021": 818202,
+    "population_2022": 826805,
+    "population_2023": 835408
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "population_2019_census": 610411,
+    "land_area_sq_km": 1478.3,
+    "density_2019": 413,
+    "population_2020": 637139,
+    "population_2021": 642463,
+    "population_2022": 647788,
+    "population_2023": 653112
+  },
+  "021": {
+    "county": "Murang'A",
+    "population_2019_census": 1056640,
+    "land_area_sq_km": 2524.2,
+    "density_2019": 419,
+    "population_2020": 1076540,
+    "population_2021": 1088456,
+    "population_2022": 1100372,
+    "population_2023": 1112288
+  },
+  "022": {
+    "county": "Kiambu",
+    "population_2019_census": 2417735,
+    "land_area_sq_km": 2538.6,
+    "density_2019": 952,
+    "population_2020": 2500990,
+    "population_2021": 2551620,
+    "population_2022": 2602250,
+    "population_2023": 2652880
+  },
+  "023": {
+    "county": "Turkana",
+    "population_2019_census": 926976,
+    "land_area_sq_km": 68232.9,
+    "density_2019": 14,
+    "population_2020": 946464,
+    "population_2021": 971900,
+    "population_2022": 997337,
+    "population_2023": 1022773
+  },
+  "024": {
+    "county": "West Pokot",
+    "population_2019_census": 621241,
+    "land_area_sq_km": 9123.2,
+    "density_2019": 68,
+    "population_2020": 631122,
+    "population_2021": 646190,
+    "population_2022": 661258,
+    "population_2023": 676326
+  },
+  "025": {
+    "county": "Samburu",
+    "population_2019_census": 310327,
+    "land_area_sq_km": 21065.1,
+    "density_2019": 15,
+    "population_2020": 320308,
+    "population_2021": 329638,
+    "population_2022": 338968,
+    "population_2023": 348298
+  },
+  "026": {
+    "county": "Trans Nzoia",
+    "population_2019_census": 990341,
+    "land_area_sq_km": 2495.2,
+    "density_2019": 397,
+    "population_2020": 1010265,
+    "population_2021": 1029856,
+    "population_2022": 1049448,
+    "population_2023": 1069039
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "population_2019_census": 1163186,
+    "land_area_sq_km": 3392.2,
+    "density_2019": 343,
+    "population_2020": 1183030,
+    "population_2021": 1207797,
+    "population_2022": 1232564,
+    "population_2023": 1257330
+  },
+  "029": {
+    "county": "Nandi",
+    "population_2019_census": 885711,
+    "land_area_sq_km": 2855.8,
+    "density_2019": 310,
+    "population_2020": 905629,
+    "population_2021": 920906,
+    "population_2022": 936183,
+    "population_2023": 951460
+  },
+  "030": {
+    "county": "Baringo",
+    "population_2019_census": 666763,
+    "land_area_sq_km": 10976.4,
+    "density_2019": 61,
+    "population_2020": 686717,
+    "population_2021": 702256,
+    "population_2022": 717794,
+    "population_2023": 733333
+  },
+  "031": {
+    "county": "Laikipia",
+    "population_2019_census": 518560,
+    "land_area_sq_km": 9532.2,
+    "density_2019": 54,
+    "population_2020": 528509,
+    "population_2021": 539414,
+    "population_2022": 550318,
+    "population_2023": 561223
+  },
+  "032": {
+    "county": "Nakuru",
+    "population_2019_census": 2162202,
+    "land_area_sq_km": 7462.4,
+    "density_2019": 290,
+    "population_2020": 2201828,
+    "population_2021": 2250502,
+    "population_2022": 2299175,
+    "population_2023": 2347849
+  },
+  "033": {
+    "county": "Narok",
+    "population_2019_census": 1157873,
+    "land_area_sq_km": 17950.3,
+    "density_2019": 65,
+    "population_2020": 1177718,
+    "population_2021": 1213213,
+    "population_2022": 1248708,
+    "population_2023": 1284204
+  },
+  "034": {
+    "county": "Kajiado",
+    "population_2019_census": 1117840,
+    "land_area_sq_km": 21871.1,
+    "density_2019": 51,
+    "population_2020": 1178759,
+    "population_2021": 1208593,
+    "population_2022": 1238427,
+    "population_2023": 1268261
+  },
+  "035": {
+    "county": "Kericho",
+    "population_2019_census": 901777,
+    "land_area_sq_km": 2436.1,
+    "density_2019": 370,
+    "population_2020": 917217,
+    "population_2021": 929777,
+    "population_2022": 942337,
+    "population_2023": 954896
+  },
+  "036": {
+    "county": "Bomet",
+    "population_2019_census": 875689,
+    "land_area_sq_km": 2530.9,
+    "density_2019": 346,
+    "population_2020": 901539,
+    "population_2021": 914280,
+    "population_2022": 927020,
+    "population_2023": 939761
+  },
+  "037": {
+    "county": "Kakamega",
+    "population_2019_census": 1867579,
+    "land_area_sq_km": 3020.0,
+    "density_2019": 618,
+    "population_2020": 1897240,
+    "population_2021": 1932305,
+    "population_2022": 1967370,
+    "population_2023": 2002435
+  },
+  "038": {
+    "county": "Vihiga",
+    "population_2019_census": 590013,
+    "land_area_sq_km": 563.8,
+    "density_2019": 1047,
+    "population_2020": 609926,
+    "population_2021": 615206,
+    "population_2022": 620485,
+    "population_2023": 625765
+  },
+  "039": {
+    "county": "Bungoma",
+    "population_2019_census": 1670570,
+    "land_area_sq_km": 3023.9,
+    "density_2019": 552,
+    "population_2020": 1700411,
+    "population_2021": 1729265,
+    "population_2022": 1758119,
+    "population_2023": 1786973
+  },
+  "040": {
+    "county": "Busia",
+    "population_2019_census": 893681,
+    "land_area_sq_km": 1696.3,
+    "density_2019": 527,
+    "population_2020": 913595,
+    "population_2021": 931984,
+    "population_2022": 950374,
+    "population_2023": 968763
+  },
+  "041": {
+    "county": "Siaya",
+    "population_2019_census": 993183,
+    "land_area_sq_km": 2529.8,
+    "density_2019": 393,
+    "population_2020": 1002932,
+    "population_2021": 1021774,
+    "population_2022": 1040616,
+    "population_2023": 1059458
+  },
+  "042": {
+    "county": "Kisumu",
+    "population_2019_census": 1155574,
+    "land_area_sq_km": 2085.4,
+    "density_2019": 554,
+    "population_2020": 1186160,
+    "population_2021": 1206931,
+    "population_2022": 1227702,
+    "population_2023": 1248474
+  },
+  "043": {
+    "county": "Homa Bay",
+    "population_2019_census": 1131950,
+    "land_area_sq_km": 3152.5,
+    "density_2019": 359,
+    "population_2020": 1161873,
+    "population_2021": 1185135,
+    "population_2022": 1208397,
+    "population_2023": 1231659
+  },
+  "044": {
+    "county": "Migori",
+    "population_2019_census": 1116436,
+    "land_area_sq_km": 2613.5,
+    "density_2019": 427,
+    "population_2020": 1147197,
+    "population_2021": 1176159,
+    "population_2022": 1205120,
+    "population_2023": 1234082
+  },
+  "045": {
+    "county": "Kisii",
+    "population_2019_census": 1266860,
+    "land_area_sq_km": 1323.0,
+    "density_2019": 958,
+    "population_2020": 1306711,
+    "population_2021": 1319443,
+    "population_2022": 1332175,
+    "population_2023": 1344907
+  },
+  "046": {
+    "county": "Nyamira",
+    "population_2019_census": 605576,
+    "land_area_sq_km": 897.3,
+    "density_2019": 675,
+    "population_2020": 645541,
+    "population_2021": 649528,
+    "population_2022": 653515,
+    "population_2023": 657502
+  },
+  "047": {
+    "county": "Nairobi City",
+    "population_2019_census": 4397073,
+    "land_area_sq_km": 703.9,
+    "density_2019": 6247,
+    "population_2020": 4515607,
+    "population_2021": 4593757,
+    "population_2022": 4671906,
+    "population_2023": 4750056
+  },
+  "028": {
+    "county": "Elgeyo/Marakwet",
+    "population_2019_census": 454480,
+    "land_area_sq_km": 3032.0,
+    "density_2019": 150,
+    "population_2020": 474419,
+    "population_2021": 481359,
+    "population_2022": 488299,
+    "population_2023": 495239
+  }
+}

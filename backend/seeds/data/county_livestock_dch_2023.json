@@ -1,0 +1,425 @@
+{
+  "030": {
+    "county": "Baringo",
+    "donkeys": 4443,
+    "camels": 19263,
+    "hives_log": 165939,
+    "hives_ktbh": 29137,
+    "hives_lang": 3819,
+    "hives_box": 5
+  },
+  "036": {
+    "county": "Bomet",
+    "donkeys": 9895,
+    "camels": null,
+    "hives_log": null,
+    "hives_ktbh": 20335,
+    "hives_lang": 4918,
+    "hives_box": null
+  },
+  "039": {
+    "county": "Bungoma",
+    "donkeys": 12754,
+    "camels": null,
+    "hives_log": 6477,
+    "hives_ktbh": 8689,
+    "hives_lang": 9799,
+    "hives_box": null
+  },
+  "040": {
+    "county": "Busia",
+    "donkeys": 311,
+    "camels": null,
+    "hives_log": 733,
+    "hives_ktbh": 1216,
+    "hives_lang": 4100,
+    "hives_box": null
+  },
+  "028": {
+    "county": "Elgeyo Marakwet",
+    "donkeys": 3886,
+    "camels": 557,
+    "hives_log": 37994,
+    "hives_ktbh": 12277,
+    "hives_lang": 3022,
+    "hives_box": 334
+  },
+  "014": {
+    "county": "Embu",
+    "donkeys": 6,
+    "camels": 11851,
+    "hives_log": 43427,
+    "hives_ktbh": 5069,
+    "hives_lang": 7478,
+    "hives_box": 816
+  },
+  "007": {
+    "county": "Garissa",
+    "donkeys": 134422,
+    "camels": 491280,
+    "hives_log": 227,
+    "hives_ktbh": 1900,
+    "hives_lang": 534,
+    "hives_box": 162
+  },
+  "043": {
+    "county": "Homa Bay",
+    "donkeys": 10354,
+    "camels": null,
+    "hives_log": null,
+    "hives_ktbh": 917,
+    "hives_lang": 15617,
+    "hives_box": null
+  },
+  "011": {
+    "county": "Isiolo",
+    "donkeys": 39283,
+    "camels": 162516,
+    "hives_log": 3960,
+    "hives_ktbh": 3872,
+    "hives_lang": 6860,
+    "hives_box": 113
+  },
+  "034": {
+    "county": "Kajiado",
+    "donkeys": 40102,
+    "camels": 2653,
+    "hives_log": 993,
+    "hives_ktbh": 9882,
+    "hives_lang": 9602,
+    "hives_box": 584
+  },
+  "037": {
+    "county": "Kakamega",
+    "donkeys": 2413,
+    "camels": 9,
+    "hives_log": 4394,
+    "hives_ktbh": 14305,
+    "hives_lang": 27293,
+    "hives_box": 411
+  },
+  "035": {
+    "county": "Kericho",
+    "donkeys": 15000,
+    "camels": null,
+    "hives_log": 12139,
+    "hives_ktbh": 6747,
+    "hives_lang": 1562,
+    "hives_box": null
+  },
+  "022": {
+    "county": "Kiambu",
+    "donkeys": 6667,
+    "camels": null,
+    "hives_log": 1455,
+    "hives_ktbh": 5563,
+    "hives_lang": 5561,
+    "hives_box": 110
+  },
+  "003": {
+    "county": "Kilifi",
+    "donkeys": 767,
+    "camels": 2490,
+    "hives_log": 6033,
+    "hives_ktbh": 3963,
+    "hives_lang": 8517,
+    "hives_box": 183
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "donkeys": 5055,
+    "camels": null,
+    "hives_log": 3272,
+    "hives_ktbh": 7425,
+    "hives_lang": 6430,
+    "hives_box": 171
+  },
+  "045": {
+    "county": "Kisii",
+    "donkeys": 1762,
+    "camels": null,
+    "hives_log": 376,
+    "hives_ktbh": 3735,
+    "hives_lang": 2489,
+    "hives_box": 163
+  },
+  "042": {
+    "county": "Kisumu",
+    "donkeys": 3526,
+    "camels": null,
+    "hives_log": null,
+    "hives_ktbh": 1411,
+    "hives_lang": 3609,
+    "hives_box": null
+  },
+  "015": {
+    "county": "Kitui",
+    "donkeys": 326095,
+    "camels": null,
+    "hives_log": 211646,
+    "hives_ktbh": 3047,
+    "hives_lang": 12105,
+    "hives_box": 1031
+  },
+  "002": {
+    "county": "Kwale",
+    "donkeys": 1359,
+    "camels": 2826,
+    "hives_log": 3177,
+    "hives_ktbh": 3959,
+    "hives_lang": 8730,
+    "hives_box": 5
+  },
+  "031": {
+    "county": "Laikipia",
+    "donkeys": 20680,
+    "camels": 19430,
+    "hives_log": 36140,
+    "hives_ktbh": 43930,
+    "hives_lang": 13620,
+    "hives_box": 1740
+  },
+  "005": {
+    "county": "Lamu",
+    "donkeys": 73385,
+    "camels": 221508,
+    "hives_log": 1410,
+    "hives_ktbh": 1177,
+    "hives_lang": 1076,
+    "hives_box": 528
+  },
+  "016": {
+    "county": "Machakos",
+    "donkeys": 25100,
+    "camels": 190,
+    "hives_log": 25719,
+    "hives_ktbh": 6810,
+    "hives_lang": 15845,
+    "hives_box": null
+  },
+  "017": {
+    "county": "Makueni",
+    "donkeys": 38186,
+    "camels": 650,
+    "hives_log": 37314,
+    "hives_ktbh": 1454,
+    "hives_lang": 10405,
+    "hives_box": null
+  },
+  "009": {
+    "county": "Mandera",
+    "donkeys": 115162,
+    "camels": 744612,
+    "hives_log": 20458,
+    "hives_ktbh": 2418,
+    "hives_lang": 594,
+    "hives_box": 48
+  },
+  "010": {
+    "county": "Marsabit",
+    "donkeys": 72968,
+    "camels": 183388,
+    "hives_log": 391,
+    "hives_ktbh": 2606,
+    "hives_lang": 2646,
+    "hives_box": null
+  },
+  "012": {
+    "county": "Meru",
+    "donkeys": 5750,
+    "camels": 2380,
+    "hives_log": 31050,
+    "hives_ktbh": 5270,
+    "hives_lang": 2810,
+    "hives_box": null
+  },
+  "044": {
+    "county": "Migori",
+    "donkeys": 4462,
+    "camels": null,
+    "hives_log": 987,
+    "hives_ktbh": 706,
+    "hives_lang": 3378,
+    "hives_box": null
+  },
+  "001": {
+    "county": "Mombasa",
+    "donkeys": 27,
+    "camels": 28,
+    "hives_log": 173,
+    "hives_ktbh": 62,
+    "hives_lang": 388,
+    "hives_box": 2
+  },
+  "021": {
+    "county": "Muranga",
+    "donkeys": 1012,
+    "camels": null,
+    "hives_log": 13362,
+    "hives_ktbh": 7588,
+    "hives_lang": 7467,
+    "hives_box": 871
+  },
+  "047": {
+    "county": "Nairobi",
+    "donkeys": 400,
+    "camels": 3,
+    "hives_log": 99,
+    "hives_ktbh": 473,
+    "hives_lang": 275,
+    "hives_box": null
+  },
+  "032": {
+    "county": "Nakuru",
+    "donkeys": 21490,
+    "camels": null,
+    "hives_log": 27861,
+    "hives_ktbh": 17510,
+    "hives_lang": 6944,
+    "hives_box": 319
+  },
+  "029": {
+    "county": "Nandi",
+    "donkeys": 4588,
+    "camels": null,
+    "hives_log": 1752,
+    "hives_ktbh": 9472,
+    "hives_lang": 8088,
+    "hives_box": null
+  },
+  "033": {
+    "county": "Narok",
+    "donkeys": 87810,
+    "camels": null,
+    "hives_log": 23781,
+    "hives_ktbh": 20325,
+    "hives_lang": 5098,
+    "hives_box": 424
+  },
+  "046": {
+    "county": "Nyamira",
+    "donkeys": 758,
+    "camels": null,
+    "hives_log": 261,
+    "hives_ktbh": 2309,
+    "hives_lang": 2614,
+    "hives_box": 318
+  },
+  "018": {
+    "county": "Nyandarua",
+    "donkeys": 8420,
+    "camels": null,
+    "hives_log": 10850,
+    "hives_ktbh": 6720,
+    "hives_lang": 6178,
+    "hives_box": 670
+  },
+  "019": {
+    "county": "Nyeri",
+    "donkeys": 739,
+    "camels": null,
+    "hives_log": 2880,
+    "hives_ktbh": 4480,
+    "hives_lang": 7040,
+    "hives_box": 390
+  },
+  "025": {
+    "county": "Samburu",
+    "donkeys": 20761,
+    "camels": 60018,
+    "hives_log": 14164,
+    "hives_ktbh": 2932,
+    "hives_lang": 3112,
+    "hives_box": 1
+  },
+  "041": {
+    "county": "Siaya",
+    "donkeys": 11020,
+    "camels": 9,
+    "hives_log": 216,
+    "hives_ktbh": 3878,
+    "hives_lang": 16077,
+    "hives_box": null
+  },
+  "006": {
+    "county": "Taita Taveta",
+    "donkeys": 3894,
+    "camels": 1242,
+    "hives_log": 5494,
+    "hives_ktbh": 2254,
+    "hives_lang": 5684,
+    "hives_box": 551
+  },
+  "004": {
+    "county": "Tana River",
+    "donkeys": 27012,
+    "camels": 71657,
+    "hives_log": 14514,
+    "hives_ktbh": 733,
+    "hives_lang": 8135,
+    "hives_box": 125
+  },
+  "013": {
+    "county": "Tharaka Nithi",
+    "donkeys": 4662,
+    "camels": null,
+    "hives_log": 153241,
+    "hives_ktbh": 1617,
+    "hives_lang": 15145,
+    "hives_box": null
+  },
+  "026": {
+    "county": "Trans-Nzoia",
+    "donkeys": 6019,
+    "camels": null,
+    "hives_log": 4070,
+    "hives_ktbh": 9193,
+    "hives_lang": 10337,
+    "hives_box": null
+  },
+  "023": {
+    "county": "Turkana",
+    "donkeys": 542908,
+    "camels": 1055246,
+    "hives_log": 3656,
+    "hives_ktbh": 7977,
+    "hives_lang": 6018,
+    "hives_box": null
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "donkeys": 5700,
+    "camels": 6,
+    "hives_log": 2461,
+    "hives_ktbh": 15385,
+    "hives_lang": 10018,
+    "hives_box": 18
+  },
+  "038": {
+    "county": "Vihiga",
+    "donkeys": 55,
+    "camels": null,
+    "hives_log": 120,
+    "hives_ktbh": 600,
+    "hives_lang": 3670,
+    "hives_box": null
+  },
+  "008": {
+    "county": "Wajir",
+    "donkeys": null,
+    "camels": 1209342,
+    "hives_log": 74,
+    "hives_ktbh": 1640,
+    "hives_lang": 645,
+    "hives_box": null
+  },
+  "024": {
+    "county": "West Pokot",
+    "donkeys": 3395,
+    "camels": 21343,
+    "hives_log": 71599,
+    "hives_ktbh": 10739,
+    "hives_lang": 11092,
+    "hives_box": null
+  }
+}

@@ -1,0 +1,3 @@
+calendar_year,gazette_editions,source,source_url,source_status,notes,retrieved_date,scope
+2013,179,Kenya Law official Kenya Gazette search,https://kenyalaw.org/gazettes/,OFFICIAL_ARCHIVE_YEAR_INDEX,Calendar-year count only. FY2013/14 requires filtering dates 2013-07-01 through 2014-06-30.,2026-12-01,calendar_year_not_fiscal_year
+2014,155,Kenya Law official Kenya Gazette search,https://kenyalaw.org/gazettes/,OFFICIAL_ARCHIVE_YEAR_INDEX,Calendar-year count only. Do not add calendar-year counts or present as FY volume; one issue can contain multiple notices.,2026-12-01,calendar_year_not_fiscal_year

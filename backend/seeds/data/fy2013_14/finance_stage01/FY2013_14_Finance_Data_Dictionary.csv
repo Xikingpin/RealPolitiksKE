@@ -1,0 +1,32 @@
+field_name,recommended_type,definition,dataset,description
+financial_year,Text,"FY label such as 2013/14; source document financial year, distinct from calendar-year observations.",,
+government_level,Enum,national or county.,,
+budget_type,Enum,recurrent or development.,,
+stage,Enum,"original estimates, supplementary_1, supplementary_2, implementation_outturn. Keep stage records separate.",,
+vote_code,Text,"Source vote code, e.g. R101 or D101; store as text, not numeric.",,
+budget_head_code,Text,Source head/programme code; retain leading zeros if present.,,
+economic_item_code,Text,Source economic classification code; retain exactly as printed.,,
+gross_expenditure_kes,"Decimal(20,2)",Gross expenditure estimate; KES.,,
+appropriations_in_aid_kes,"Decimal(20,2)",AIA recorded separately; do not coerce source dash to zero without a documented rule.,,
+net_expenditure_kes,"Decimal(20,2)",Net expenditure estimate; preserve source value even if gross minus AIA arithmetic fails.,,
+adjustment_components,"Decimal(20,2)","Contingency, reallocation, declared savings, personnel emoluments, other amendments, total amendments.",,
+revised_gross/net/aia,"Decimal(20,2)",Cumulative amended approved estimates as printed in supplementary forms; do not sum stages as budgets.,,
+exchequer_issues,"Decimal(20,2)","Cash releases/issues; a separate implementation measure, not budget authority or actual expenditure.",,
+actual_expenditure,"Decimal(20,2)",Reported expenditure; retain report-level unit and definitions.,,
+unit,Text,"KES, KES million, KES billion or percent, exactly as source table defines.",,
+reference_period,Text/Date,"FY end, month, date or other observation period; especially important for debt stock measured at June-end.",,
+source_document,Text,Exact source filename or document identifier.,,
+pdf_page,Integer,"Physical PDF page number, 1-indexed.",,
+printed_page,Text,"Printed page label, which can differ from physical PDF page number.",,
+table_number,Text,"Exact table/form number, e.g. Table 3.8 or Form 2A.",,
+source_excerpt,Text,Exact excerpt or source text used during transcription; never discard.,,
+source_status,Enum,"source_extracted_staging, source_image_visually_transcribed_staging, validated, official, derived, modelled, demo.",,
+review_status,Enum,"pending_review, arithmetic_passed, manual_review_required, reviewer_approved, rejected.",,
+source_vintage,Text,Publication edition/date; older statistical annexes may restate historic series.,,
+methodology_note,Text,"Document interpretation, calculations, unit conversion, mapping decisions and caveats.",,
+reallocations_adjustment_kes,,,national_supplementary_movement,"Source-reported reallocation adjustment amount; positive is an increase, negative a reduction. Keep separate from other amendment types."
+candidate_pair_id,,,national_supplementary_movement,"Identifier for unique exact-amount positive/negative counterpart candidate within same vote, budget type and supplementary stage; not a confirmed transfer."
+candidate_link_status,,,national_supplementary_movement,"Status of movement relationship; distinguishes unique exact counterpart, multi-leg/unpaired and ambiguous movements."
+approval_instrument_id,,,finance_evidence_link,"Reference to appropriation act, supplementary appropriation, assembly resolution, warrant or other documented approval, where verified."
+release_record_id,,,finance_evidence_link,Reference to Controller of Budget exchequer issue or other release evidence; do not equate with expenditure.
+audit_finding_id,,,finance_evidence_link,"Reference to Auditor-General finding, page/paragraph, entity and fiscal year."

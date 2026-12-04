@@ -1,0 +1,425 @@
+{
+  "030": {
+    "county": "Baringo",
+    "cattle_dairy": 147496,
+    "cattle_beef": 383626,
+    "sheep_wool": 18439,
+    "sheep_hair": 380921,
+    "goats_dairy": 7743,
+    "goats_meat": 1046051
+  },
+  "036": {
+    "county": "Bomet",
+    "cattle_dairy": 329946,
+    "cattle_beef": 7947,
+    "sheep_wool": 88850,
+    "sheep_hair": 77249,
+    "goats_dairy": 82762,
+    "goats_meat": 73594
+  },
+  "039": {
+    "county": "Bungoma",
+    "cattle_dairy": 183783,
+    "cattle_beef": 288165,
+    "sheep_wool": 1360,
+    "sheep_hair": 141092,
+    "goats_dairy": 6939,
+    "goats_meat": 151910
+  },
+  "040": {
+    "county": "Busia",
+    "cattle_dairy": 35976,
+    "cattle_beef": 269917,
+    "sheep_wool": null,
+    "sheep_hair": 49415,
+    "goats_dairy": 2586,
+    "goats_meat": 106330
+  },
+  "028": {
+    "county": "Elgeyo Marakwet",
+    "cattle_dairy": 280385,
+    "cattle_beef": 124729,
+    "sheep_wool": 220875,
+    "sheep_hair": 222819,
+    "goats_dairy": 2485,
+    "goats_meat": 374383
+  },
+  "014": {
+    "county": "Embu",
+    "cattle_dairy": 134493,
+    "cattle_beef": 200678,
+    "sheep_wool": null,
+    "sheep_hair": 57919,
+    "goats_dairy": 49927,
+    "goats_meat": 337374
+  },
+  "007": {
+    "county": "Garissa",
+    "cattle_dairy": 399105,
+    "cattle_beef": 1153105,
+    "sheep_wool": null,
+    "sheep_hair": 1036163,
+    "goats_dairy": 267,
+    "goats_meat": 1924595
+  },
+  "043": {
+    "county": "Homa Bay",
+    "cattle_dairy": 12203,
+    "cattle_beef": 385137,
+    "sheep_wool": null,
+    "sheep_hair": 297464,
+    "goats_dairy": 5147,
+    "goats_meat": 552109
+  },
+  "011": {
+    "county": "Isiolo",
+    "cattle_dairy": 6764,
+    "cattle_beef": 166184,
+    "sheep_wool": null,
+    "sheep_hair": 883010,
+    "goats_dairy": 1255,
+    "goats_meat": 1090745
+  },
+  "034": {
+    "county": "Kajiado",
+    "cattle_dairy": 137500,
+    "cattle_beef": 378400,
+    "sheep_wool": null,
+    "sheep_hair": 959654,
+    "goats_dairy": 3453,
+    "goats_meat": 1033419
+  },
+  "037": {
+    "county": "Kakamega",
+    "cattle_dairy": 106845,
+    "cattle_beef": 320621,
+    "sheep_wool": 450,
+    "sheep_hair": 86038,
+    "goats_dairy": 10074,
+    "goats_meat": 119461
+  },
+  "035": {
+    "county": "Kericho",
+    "cattle_dairy": 281601,
+    "cattle_beef": 111398,
+    "sheep_wool": 12195,
+    "sheep_hair": 53001,
+    "goats_dairy": 2068,
+    "goats_meat": 82737
+  },
+  "022": {
+    "county": "Kiambu",
+    "cattle_dairy": 273836,
+    "cattle_beef": 29875,
+    "sheep_wool": 40197,
+    "sheep_hair": 88457,
+    "goats_dairy": 15182,
+    "goats_meat": 70752
+  },
+  "003": {
+    "county": "Kilifi",
+    "cattle_dairy": 31993,
+    "cattle_beef": 236893,
+    "sheep_wool": null,
+    "sheep_hair": 68084,
+    "goats_dairy": 3480,
+    "goats_meat": 473290
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "cattle_dairy": 89889,
+    "cattle_beef": 41100,
+    "sheep_wool": null,
+    "sheep_hair": 19178,
+    "goats_dairy": 24337,
+    "goats_meat": 52355
+  },
+  "045": {
+    "county": "Kisii",
+    "cattle_dairy": 57236,
+    "cattle_beef": 166028,
+    "sheep_wool": null,
+    "sheep_hair": 15676,
+    "goats_dairy": 2473,
+    "goats_meat": 64721
+  },
+  "042": {
+    "county": "Kisumu",
+    "cattle_dairy": 25218,
+    "cattle_beef": 229614,
+    "sheep_wool": null,
+    "sheep_hair": 267464,
+    "goats_dairy": 4244,
+    "goats_meat": 210596
+  },
+  "015": {
+    "county": "Kitui",
+    "cattle_dairy": 10564,
+    "cattle_beef": 602505,
+    "sheep_wool": null,
+    "sheep_hair": 131486,
+    "goats_dairy": 7032,
+    "goats_meat": 1999058
+  },
+  "002": {
+    "county": "Kwale",
+    "cattle_dairy": 8472,
+    "cattle_beef": 260801,
+    "sheep_wool": null,
+    "sheep_hair": 77309,
+    "goats_dairy": 3584,
+    "goats_meat": 472803
+  },
+  "031": {
+    "county": "Laikipia",
+    "cattle_dairy": 79575,
+    "cattle_beef": 243266,
+    "sheep_wool": 3250,
+    "sheep_hair": 374340,
+    "goats_dairy": 18550,
+    "goats_meat": 596240
+  },
+  "005": {
+    "county": "Lamu",
+    "cattle_dairy": 10391,
+    "cattle_beef": 357504,
+    "sheep_wool": null,
+    "sheep_hair": 224422,
+    "goats_dairy": 7222,
+    "goats_meat": 1036154
+  },
+  "016": {
+    "county": "Machakos",
+    "cattle_dairy": 65010,
+    "cattle_beef": 300220,
+    "sheep_wool": null,
+    "sheep_hair": 187777,
+    "goats_dairy": 8143,
+    "goats_meat": 614448
+  },
+  "017": {
+    "county": "Makueni",
+    "cattle_dairy": 27216,
+    "cattle_beef": 199654,
+    "sheep_wool": null,
+    "sheep_hair": 112731,
+    "goats_dairy": 14992,
+    "goats_meat": 852341
+  },
+  "009": {
+    "county": "Mandera",
+    "cattle_dairy": 51,
+    "cattle_beef": 597279,
+    "sheep_wool": null,
+    "sheep_hair": 636500,
+    "goats_dairy": 84,
+    "goats_meat": 2537634
+  },
+  "010": {
+    "county": "Marsabit",
+    "cattle_dairy": 396,
+    "cattle_beef": 113932,
+    "sheep_wool": null,
+    "sheep_hair": 532550,
+    "goats_dairy": 374,
+    "goats_meat": 627253
+  },
+  "012": {
+    "county": "Meru",
+    "cattle_dairy": 227370,
+    "cattle_beef": 221080,
+    "sheep_wool": 32310,
+    "sheep_hair": 77240,
+    "goats_dairy": 38820,
+    "goats_meat": 229880
+  },
+  "044": {
+    "county": "Migori",
+    "cattle_dairy": 13334,
+    "cattle_beef": 441898,
+    "sheep_wool": null,
+    "sheep_hair": 310413,
+    "goats_dairy": 3579,
+    "goats_meat": 584943
+  },
+  "001": {
+    "county": "Mombasa",
+    "cattle_dairy": 2859,
+    "cattle_beef": 7482,
+    "sheep_wool": null,
+    "sheep_hair": 2263,
+    "goats_dairy": 237,
+    "goats_meat": 25248
+  },
+  "021": {
+    "county": "Muranga",
+    "cattle_dairy": 322118,
+    "cattle_beef": 36536,
+    "sheep_wool": 18459,
+    "sheep_hair": 41841,
+    "goats_dairy": 79663,
+    "goats_meat": 107095
+  },
+  "047": {
+    "county": "Nairobi",
+    "cattle_dairy": 13390,
+    "cattle_beef": 14485,
+    "sheep_wool": null,
+    "sheep_hair": 13334,
+    "goats_dairy": 4412,
+    "goats_meat": 21810
+  },
+  "032": {
+    "county": "Nakuru",
+    "cattle_dairy": 466779,
+    "cattle_beef": 251150,
+    "sheep_wool": 259503,
+    "sheep_hair": 537937,
+    "goats_dairy": 47593,
+    "goats_meat": 298170
+  },
+  "029": {
+    "county": "Nandi",
+    "cattle_dairy": 182667,
+    "cattle_beef": 72882,
+    "sheep_wool": 10413,
+    "sheep_hair": 102002,
+    "goats_dairy": 3606,
+    "goats_meat": 31339
+  },
+  "033": {
+    "county": "Narok",
+    "cattle_dairy": 101940,
+    "cattle_beef": 1387727,
+    "sheep_wool": 73196,
+    "sheep_hair": 2649020,
+    "goats_dairy": 4927,
+    "goats_meat": 956090
+  },
+  "046": {
+    "county": "Nyamira",
+    "cattle_dairy": 36380,
+    "cattle_beef": 88814,
+    "sheep_wool": 320,
+    "sheep_hair": 13137,
+    "goats_dairy": 1361,
+    "goats_meat": 42767
+  },
+  "018": {
+    "county": "Nyandarua",
+    "cattle_dairy": 385200,
+    "cattle_beef": 40300,
+    "sheep_wool": 340200,
+    "sheep_hair": 228300,
+    "goats_dairy": 20900,
+    "goats_meat": 79500
+  },
+  "019": {
+    "county": "Nyeri",
+    "cattle_dairy": 188500,
+    "cattle_beef": 2200,
+    "sheep_wool": 5290,
+    "sheep_hair": 156560,
+    "goats_dairy": 53195,
+    "goats_meat": 73990
+  },
+  "025": {
+    "county": "Samburu",
+    "cattle_dairy": 6001,
+    "cattle_beef": 274606,
+    "sheep_wool": null,
+    "sheep_hair": 526317,
+    "goats_dairy": 3732,
+    "goats_meat": 606766
+  },
+  "041": {
+    "county": "Siaya",
+    "cattle_dairy": 12568,
+    "cattle_beef": 504124,
+    "sheep_wool": null,
+    "sheep_hair": 227135,
+    "goats_dairy": 9769,
+    "goats_meat": 402068
+  },
+  "006": {
+    "county": "Taita Taveta",
+    "cattle_dairy": 32981,
+    "cattle_beef": 158925,
+    "sheep_wool": null,
+    "sheep_hair": 64096,
+    "goats_dairy": 5221,
+    "goats_meat": 372333
+  },
+  "004": {
+    "county": "Tana River",
+    "cattle_dairy": 125,
+    "cattle_beef": 515558,
+    "sheep_wool": null,
+    "sheep_hair": 320385,
+    "goats_dairy": 1098,
+    "goats_meat": 908620
+  },
+  "013": {
+    "county": "Tharaka Nithi",
+    "cattle_dairy": 76675,
+    "cattle_beef": 92777,
+    "sheep_wool": null,
+    "sheep_hair": 57512,
+    "goats_dairy": 22815,
+    "goats_meat": 1140089
+  },
+  "026": {
+    "county": "Trans-Nzoia",
+    "cattle_dairy": 211168,
+    "cattle_beef": 8379,
+    "sheep_wool": 4570,
+    "sheep_hair": 157324,
+    "goats_dairy": 6527,
+    "goats_meat": 39612
+  },
+  "023": {
+    "county": "Turkana",
+    "cattle_dairy": 13,
+    "cattle_beef": 3599189,
+    "sheep_wool": null,
+    "sheep_hair": 6651163,
+    "goats_dairy": 443,
+    "goats_meat": 8060906
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "cattle_dairy": 349714,
+    "cattle_beef": 43622,
+    "sheep_wool": 40269,
+    "sheep_hair": 141105,
+    "goats_dairy": 913,
+    "goats_meat": 89041
+  },
+  "038": {
+    "county": "Vihiga",
+    "cattle_dairy": 45910,
+    "cattle_beef": 118750,
+    "sheep_wool": null,
+    "sheep_hair": 3840,
+    "goats_dairy": 8350,
+    "goats_meat": 4800
+  },
+  "008": {
+    "county": "Wajir",
+    "cattle_dairy": 37,
+    "cattle_beef": 749849,
+    "sheep_wool": null,
+    "sheep_hair": 2120701,
+    "goats_dairy": 32,
+    "goats_meat": 2991769
+  },
+  "024": {
+    "county": "West Pokot",
+    "cattle_dairy": 132545,
+    "cattle_beef": 538879,
+    "sheep_wool": 100104,
+    "sheep_hair": 555941,
+    "goats_dairy": 1753,
+    "goats_meat": 818809
+  }
+}

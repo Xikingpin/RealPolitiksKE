@@ -1,0 +1,25 @@
+mineral,calendar_year,production_quantity,quantity_unit,production_value,value_unit,source_table,status,source_department
+Soda ash,2014,409845,tonnes,7840.8,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Soda ash,2015,295417,tonnes,6970.3,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Fluorspar,2014,97156,tonnes,1901.0,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Fluorspar,2015,70096,tonnes,1427.7,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Salt,2014,18936,tonnes,173.5,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Salt,2015,21201,tonnes,197.8,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Crushed refined soda,2014,851906,tonnes,568.4,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Crushed refined soda,2015,614055,tonnes,409.7,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Carbon dioxide,2014,19450,tonnes,503.9,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Carbon dioxide,2015,19750,tonnes,525.6,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Diatomite,2014,1195,tonnes,70.6,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Diatomite,2015,1090,tonnes,70.6,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Gold,2014,0.2,tonnes,695.3,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Gold,2015,0.3,tonnes,978.7,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Gemstones,2014,247.3,tonnes,263.6,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Gemstones,2015,442.0,tonnes,798.4,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Ilmenite,2014,281543.0,tonnes,3697.0,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Ilmenite,2015,444999.0,tonnes,3763.0,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Rutile,2014,52465.0,tonnes,4085.2,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Rutile,2015,78947.0,tonnes,6329.0,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+Zircon,2014,40123.2,tonnes,1281.2,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+Zircon,2015,25951.0,tonnes,2727.0,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology
+TOTAL - all minerals,2014,1772867,tonnes,21080.5,KES million,"KNBS Economic Survey 2016, Table 9.7",as_published,Department of Mines and Geology
+TOTAL - all minerals,2015,1572103,tonnes,24197.8,KES million,"KNBS Economic Survey 2016, Table 9.7",provisional,Department of Mines and Geology

@@ -1,0 +1,11 @@
+as_at,instrument,value_kes_million,share_of_domestic_stock_pct,is_subcomponent,source_table
+2015-06-30,Total domestic debt stock,1420444,100.0,False,Treasury Table 2-1
+2015-06-30,Treasury Bills,318929,22.5,False,Treasury Table 2-1
+2015-06-30,Treasury Bills - Banking Institutions,217742,15.3,True,Treasury Table 2-1
+2015-06-30,Treasury Bills - Others,101187,7.1,True,Treasury Table 2-1
+2015-06-30,Treasury Bonds,1035662,72.9,False,Treasury Table 2-1
+2015-06-30,Treasury Bonds - Banking Institutions,510228,35.9,True,Treasury Table 2-1
+2015-06-30,Treasury Bonds - Others,525434,37.0,True,Treasury Table 2-1
+2015-06-30,Pre-1997 Government Debt,26676,1.9,False,Treasury Table 2-1
+2015-06-30,Others,39177,2.8,False,Treasury Table 2-1
+2015-06-30,CBK overdraft (included within Others),36494,2.6,True,Treasury Table 2-1

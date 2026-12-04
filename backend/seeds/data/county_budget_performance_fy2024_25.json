@@ -1,0 +1,1715 @@
+{
+  "030": {
+    "county": "Baringo",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5029845079.11,
+        "assembly_revised_budget_ksh": 763868506,
+        "executive_expenditure_ksh": 4984736554.14,
+        "assembly_expenditure_ksh": 763868503.05,
+        "executive_absorption_pct": 99.1,
+        "assembly_absorption_pct": 100.0
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3526952258.15,
+        "assembly_revised_budget_ksh": 421146047,
+        "executive_expenditure_ksh": 3526952258.15,
+        "assembly_expenditure_ksh": 431908280.45,
+        "executive_absorption_pct": 100.0,
+        "assembly_absorption_pct": 102.6
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1502892820.96,
+        "assembly_revised_budget_ksh": 342722459,
+        "executive_expenditure_ksh": 1457784295.99,
+        "assembly_expenditure_ksh": 331960222.6,
+        "executive_absorption_pct": 97.0,
+        "assembly_absorption_pct": 96.9
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3190044464.59,
+        "assembly_revised_budget_ksh": 22632096,
+        "executive_expenditure_ksh": 1658029152.73,
+        "assembly_expenditure_ksh": null,
+        "executive_absorption_pct": 52.0,
+        "assembly_absorption_pct": 0.0
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 8219889543.7,
+        "assembly_revised_budget_ksh": 786500602,
+        "executive_expenditure_ksh": 6642765706.87,
+        "assembly_expenditure_ksh": 763868503.05,
+        "executive_absorption_pct": 80.8,
+        "assembly_absorption_pct": 97.1
+      }
+    }
+  },
+  "036": {
+    "county": "Bomet",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5738993709,
+        "assembly_revised_budget_ksh": 727847307,
+        "executive_expenditure_ksh": 5144160736,
+        "assembly_expenditure_ksh": 677808821,
+        "executive_absorption_pct": 89.6,
+        "assembly_absorption_pct": 93.1
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3407735641,
+        "assembly_revised_budget_ksh": 400387231,
+        "executive_expenditure_ksh": 3387251295,
+        "assembly_expenditure_ksh": 365542432,
+        "executive_absorption_pct": 99.4,
+        "assembly_absorption_pct": 91.3
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2331258068,
+        "assembly_revised_budget_ksh": 327460076,
+        "executive_expenditure_ksh": 1756909441,
+        "assembly_expenditure_ksh": 312266389,
+        "executive_absorption_pct": 75.4,
+        "assembly_absorption_pct": 95.4
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3114035524,
+        "assembly_revised_budget_ksh": 250824018,
+        "executive_expenditure_ksh": 1797628223,
+        "assembly_expenditure_ksh": 256781419,
+        "executive_absorption_pct": 57.7,
+        "assembly_absorption_pct": 102.4
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 14592022941,
+        "assembly_revised_budget_ksh": 1706518632,
+        "executive_expenditure_ksh": 12085949695,
+        "assembly_expenditure_ksh": 1612399061,
+        "executive_absorption_pct": 78.4,
+        "assembly_absorption_pct": 95.5
+      }
+    }
+  },
+  "041": {
+    "county": "Siaya",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8966033715,
+        "assembly_revised_budget_ksh": 1112575196,
+        "executive_expenditure_ksh": 7700592435,
+        "assembly_expenditure_ksh": 1002401420,
+        "executive_absorption_pct": 86,
+        "assembly_absorption_pct": 99
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 5788752250,
+        "assembly_revised_budget_ksh": 465414148,
+        "executive_expenditure_ksh": 5872082968,
+        "assembly_expenditure_ksh": 441537961,
+        "executive_absorption_pct": 101,
+        "assembly_absorption_pct": 96
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3177281465,
+        "assembly_revised_budget_ksh": 647161048,
+        "executive_expenditure_ksh": 1828509467,
+        "assembly_expenditure_ksh": 560863459,
+        "executive_absorption_pct": 58,
+        "assembly_absorption_pct": 102
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 6379400666,
+        "assembly_revised_budget_ksh": 246455224,
+        "executive_expenditure_ksh": 3662013589,
+        "assembly_expenditure_ksh": 127767959,
+        "executive_absorption_pct": 57,
+        "assembly_absorption_pct": 52
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 15345434381,
+        "assembly_revised_budget_ksh": 1359030420,
+        "executive_expenditure_ksh": 11362606024,
+        "assembly_expenditure_ksh": 1130169378,
+        "executive_absorption_pct": 74,
+        "assembly_absorption_pct": 91
+      }
+    }
+  },
+  "040": {
+    "county": "Busia",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 6059946400,
+        "assembly_revised_budget_ksh": 804254206,
+        "executive_expenditure_ksh": 4890179327,
+        "assembly_expenditure_ksh": 730632285,
+        "executive_absorption_pct": 81,
+        "assembly_absorption_pct": 91
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3538044053,
+        "assembly_revised_budget_ksh": 416783913,
+        "executive_expenditure_ksh": 3277471007,
+        "assembly_expenditure_ksh": 362483379,
+        "executive_absorption_pct": 93,
+        "assembly_absorption_pct": 87
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2521902347,
+        "assembly_revised_budget_ksh": 387470293,
+        "executive_expenditure_ksh": 1612708320,
+        "assembly_expenditure_ksh": 368148906,
+        "executive_absorption_pct": 64,
+        "assembly_absorption_pct": 95
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3863748132,
+        "assembly_revised_budget_ksh": 42200000,
+        "executive_expenditure_ksh": 2646618479,
+        "assembly_expenditure_ksh": 37690660,
+        "executive_absorption_pct": 68,
+        "assembly_absorption_pct": 89
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 9923694532,
+        "assembly_revised_budget_ksh": 846454206,
+        "executive_expenditure_ksh": 7536797806,
+        "assembly_expenditure_ksh": 768322945,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 91
+      }
+    }
+  },
+  "028": {
+    "county": "Elgeyo Marakwet",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4110283567,
+        "assembly_revised_budget_ksh": 642494863,
+        "executive_expenditure_ksh": 3886743602,
+        "assembly_expenditure_ksh": 619408401,
+        "executive_absorption_pct": 95,
+        "assembly_absorption_pct": 96
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 2715345124,
+        "assembly_revised_budget_ksh": 366308668,
+        "executive_expenditure_ksh": 2628595541,
+        "assembly_expenditure_ksh": 349017870,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 95
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1394938443,
+        "assembly_revised_budget_ksh": 276186195,
+        "executive_expenditure_ksh": 1258148061,
+        "assembly_expenditure_ksh": 270390531,
+        "executive_absorption_pct": 90,
+        "assembly_absorption_pct": 98
+      },
+      "development_expenditure": null,
+      "grand_total": {
+        "executive_revised_budget_ksh": 7257374296,
+        "assembly_revised_budget_ksh": 642494863,
+        "executive_expenditure_ksh": 5108866708,
+        "assembly_expenditure_ksh": 619408401,
+        "executive_absorption_pct": 70,
+        "assembly_absorption_pct": 96
+      }
+    }
+  },
+  "014": {
+    "county": "Embu",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 7298409980,
+        "assembly_revised_budget_ksh": 759083672,
+        "executive_expenditure_ksh": 5754710737,
+        "assembly_expenditure_ksh": 753322692,
+        "executive_absorption_pct": null,
+        "assembly_absorption_pct": null
+      }
+    }
+  },
+  "007": {
+    "county": "Garissa",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 6368497045,
+        "assembly_revised_budget_ksh": 975235453,
+        "executive_expenditure_ksh": 5901271588,
+        "assembly_expenditure_ksh": 872968372,
+        "executive_absorption_pct": 93,
+        "assembly_absorption_pct": 90
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 4317196227,
+        "assembly_revised_budget_ksh": 643700000,
+        "executive_expenditure_ksh": 3947199797,
+        "assembly_expenditure_ksh": 603273057,
+        "executive_absorption_pct": 91,
+        "assembly_absorption_pct": 94
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2051300818,
+        "assembly_revised_budget_ksh": 331535453,
+        "executive_expenditure_ksh": 1954071791,
+        "assembly_expenditure_ksh": 269695315,
+        "executive_absorption_pct": 95,
+        "assembly_absorption_pct": 81
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 4469073066,
+        "assembly_revised_budget_ksh": 193000000,
+        "executive_expenditure_ksh": 2974845851,
+        "assembly_expenditure_ksh": 155364908,
+        "executive_absorption_pct": 67,
+        "assembly_absorption_pct": 80
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 10837570111,
+        "assembly_revised_budget_ksh": 1168235453,
+        "executive_expenditure_ksh": 8876117439,
+        "assembly_expenditure_ksh": 1028333280,
+        "executive_absorption_pct": 82,
+        "assembly_absorption_pct": 88
+      }
+    }
+  },
+  "043": {
+    "county": "Homa Bay",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 11933080056,
+        "assembly_revised_budget_ksh": 1197198902,
+        "executive_expenditure_ksh": 9709777830,
+        "assembly_expenditure_ksh": 1044912884,
+        "executive_absorption_pct": 81,
+        "assembly_absorption_pct": 87
+      }
+    }
+  },
+  "011": {
+    "county": "Isiolo",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 3817821928,
+        "assembly_revised_budget_ksh": 499851471,
+        "executive_expenditure_ksh": 2648941353,
+        "assembly_expenditure_ksh": 356977854,
+        "executive_absorption_pct": 69,
+        "assembly_absorption_pct": 71
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 2228373711,
+        "assembly_revised_budget_ksh": 330717291,
+        "executive_expenditure_ksh": 1848690720,
+        "assembly_expenditure_ksh": 224977854,
+        "executive_absorption_pct": 83,
+        "assembly_absorption_pct": 68
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1589448217,
+        "assembly_revised_budget_ksh": 169134180,
+        "executive_expenditure_ksh": 800250633,
+        "assembly_expenditure_ksh": 132000000,
+        "executive_absorption_pct": 50,
+        "assembly_absorption_pct": 78
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2417731305,
+        "assembly_revised_budget_ksh": 70000000,
+        "executive_expenditure_ksh": 1252037059,
+        "assembly_expenditure_ksh": 39999999,
+        "executive_absorption_pct": 52,
+        "assembly_absorption_pct": 57
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 6235553233,
+        "assembly_revised_budget_ksh": 569851471,
+        "executive_expenditure_ksh": 3900978412,
+        "assembly_expenditure_ksh": 396977853,
+        "executive_absorption_pct": 63,
+        "assembly_absorption_pct": 70
+      }
+    }
+  },
+  "034": {
+    "county": "Kajiado",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8086208352,
+        "assembly_revised_budget_ksh": 863439476,
+        "executive_expenditure_ksh": 7003687051,
+        "assembly_expenditure_ksh": 843834133,
+        "executive_absorption_pct": 87,
+        "assembly_absorption_pct": 98
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 5060489948,
+        "assembly_revised_budget_ksh": 332250000,
+        "executive_expenditure_ksh": 4923389382,
+        "assembly_expenditure_ksh": 331783130,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3025718404,
+        "assembly_revised_budget_ksh": 531189476,
+        "executive_expenditure_ksh": 2080297669,
+        "assembly_expenditure_ksh": 512051003,
+        "executive_absorption_pct": 69,
+        "assembly_absorption_pct": 96
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3661826518,
+        "assembly_revised_budget_ksh": 175000000,
+        "executive_expenditure_ksh": 1667568983,
+        "assembly_expenditure_ksh": 111983608,
+        "executive_absorption_pct": 46,
+        "assembly_absorption_pct": 64
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 11748034870,
+        "assembly_revised_budget_ksh": 1038439476,
+        "executive_expenditure_ksh": 8671256034,
+        "assembly_expenditure_ksh": 955817741,
+        "executive_absorption_pct": 74,
+        "assembly_absorption_pct": 92
+      }
+    }
+  },
+  "037": {
+    "county": "Kakamega",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "development_expenditure": null,
+      "grand_total": {
+        "executive_revised_budget_ksh": 16172021545,
+        "assembly_revised_budget_ksh": 1474767217,
+        "executive_expenditure_ksh": 12844607553,
+        "assembly_expenditure_ksh": 1502853062,
+        "executive_absorption_pct": 79,
+        "assembly_absorption_pct": 102
+      }
+    }
+  },
+  "035": {
+    "county": "Kericho",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5315320057,
+        "assembly_revised_budget_ksh": 880334303,
+        "executive_expenditure_ksh": 4516974169,
+        "assembly_expenditure_ksh": 880239028,
+        "executive_absorption_pct": 85,
+        "assembly_absorption_pct": 100
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3604759651,
+        "assembly_revised_budget_ksh": 453279359,
+        "executive_expenditure_ksh": 3317554728,
+        "assembly_expenditure_ksh": 453279359,
+        "executive_absorption_pct": 92,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1710560406,
+        "assembly_revised_budget_ksh": 427054944,
+        "executive_expenditure_ksh": 1199419441,
+        "assembly_expenditure_ksh": 426959669,
+        "executive_absorption_pct": 70,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3454551662,
+        "assembly_revised_budget_ksh": 106733214,
+        "executive_expenditure_ksh": 2525915586,
+        "assembly_expenditure_ksh": 52914711,
+        "executive_absorption_pct": 73,
+        "assembly_absorption_pct": 50
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 8769871719,
+        "assembly_revised_budget_ksh": 987067517,
+        "executive_expenditure_ksh": 7042889755,
+        "assembly_expenditure_ksh": 933153739,
+        "executive_absorption_pct": 80,
+        "assembly_absorption_pct": 95
+      }
+    }
+  },
+  "022": {
+    "county": "Kiambu",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 22111444560,
+        "assembly_revised_budget_ksh": 1368932748,
+        "executive_expenditure_ksh": 15412194749,
+        "assembly_expenditure_ksh": 1083381683,
+        "executive_absorption_pct": 70,
+        "assembly_absorption_pct": 79
+      }
+    }
+  },
+  "003": {
+    "county": "Kilifi",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 20049411552,
+        "assembly_revised_budget_ksh": 1357085485,
+        "executive_expenditure_ksh": 14718085346,
+        "assembly_expenditure_ksh": 1214018584,
+        "executive_absorption_pct": 73,
+        "assembly_absorption_pct": 89
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 4.64,
+        "assembly_revised_budget_ksh": 19.22,
+        "executive_expenditure_ksh": 25,
+        "assembly_expenditure_ksh": 1,
+        "executive_absorption_pct": null,
+        "assembly_absorption_pct": 28
+      }
+    }
+  },
+  "020": {
+    "county": "Kirinyaga",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4254954277,
+        "assembly_revised_budget_ksh": 676637101,
+        "executive_expenditure_ksh": 3843488337,
+        "assembly_expenditure_ksh": 676637101,
+        "executive_absorption_pct": 90,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1626774819,
+        "assembly_revised_budget_ksh": 349735919,
+        "executive_expenditure_ksh": 1342625860,
+        "assembly_expenditure_ksh": 349735919,
+        "executive_absorption_pct": 83,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2863267323,
+        "assembly_revised_budget_ksh": 130855694,
+        "executive_expenditure_ksh": 2029461608,
+        "assembly_expenditure_ksh": 116943377,
+        "executive_absorption_pct": 71,
+        "assembly_absorption_pct": 89
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 7118221600,
+        "assembly_revised_budget_ksh": 807492795,
+        "executive_expenditure_ksh": 5872949945,
+        "assembly_expenditure_ksh": 793580478,
+        "executive_absorption_pct": 83,
+        "assembly_absorption_pct": 98
+      }
+    }
+  },
+  "045": {
+    "county": "Kisii",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8003415474,
+        "assembly_revised_budget_ksh": 1005819545,
+        "executive_expenditure_ksh": 6507901154,
+        "assembly_expenditure_ksh": 999084451,
+        "executive_absorption_pct": 81,
+        "assembly_absorption_pct": 99
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 6000304081,
+        "assembly_revised_budget_ksh": 649490491,
+        "executive_expenditure_ksh": 4994713825,
+        "assembly_expenditure_ksh": 647403386,
+        "executive_absorption_pct": 83,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2003111393,
+        "assembly_revised_budget_ksh": 356329054,
+        "executive_expenditure_ksh": 1513187329,
+        "assembly_expenditure_ksh": 351681066,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 99
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 6110637417,
+        "assembly_revised_budget_ksh": 35479626,
+        "executive_expenditure_ksh": 2429167396,
+        "assembly_expenditure_ksh": 27000394,
+        "executive_absorption_pct": 40,
+        "assembly_absorption_pct": 76
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 14114052891,
+        "assembly_revised_budget_ksh": 1041299171,
+        "executive_expenditure_ksh": 8937068550,
+        "assembly_expenditure_ksh": 1026084845,
+        "executive_absorption_pct": 63,
+        "assembly_absorption_pct": 99
+      }
+    }
+  },
+  "042": {
+    "county": "Kisumu",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8883371802,
+        "assembly_revised_budget_ksh": 1002019672,
+        "executive_expenditure_ksh": 6962057702,
+        "assembly_expenditure_ksh": 937784277,
+        "executive_absorption_pct": 78,
+        "assembly_absorption_pct": 94
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 5424519414,
+        "assembly_revised_budget_ksh": 390774513,
+        "executive_expenditure_ksh": 5583777194,
+        "assembly_expenditure_ksh": 363645506,
+        "executive_absorption_pct": 103,
+        "assembly_absorption_pct": 93
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3458852388,
+        "assembly_revised_budget_ksh": 611245159,
+        "executive_expenditure_ksh": 1378280507,
+        "assembly_expenditure_ksh": 574138771,
+        "executive_absorption_pct": 40,
+        "assembly_absorption_pct": 94
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 5328940069,
+        "assembly_revised_budget_ksh": 100000000,
+        "executive_expenditure_ksh": 1495782426,
+        "assembly_expenditure_ksh": 72212250,
+        "executive_absorption_pct": 28,
+        "assembly_absorption_pct": 72
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 14212311871,
+        "assembly_revised_budget_ksh": 1102019672,
+        "executive_expenditure_ksh": 8457840128,
+        "assembly_expenditure_ksh": 1009996527,
+        "executive_absorption_pct": 60,
+        "assembly_absorption_pct": 92
+      }
+    }
+  },
+  "015": {
+    "county": "Kitui",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 13034324196,
+        "assembly_revised_budget_ksh": 1271031113,
+        "executive_expenditure_ksh": 11450950292,
+        "assembly_expenditure_ksh": 1008707533,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 79
+      }
+    }
+  },
+  "002": {
+    "county": "Kwale",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 7182811319,
+        "assembly_revised_budget_ksh": 739799205,
+        "executive_expenditure_ksh": 6406166310,
+        "assembly_expenditure_ksh": 600055947,
+        "executive_absorption_pct": 89,
+        "assembly_absorption_pct": 81
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3467935738,
+        "assembly_revised_budget_ksh": 272102315,
+        "executive_expenditure_ksh": 3849833084,
+        "assembly_expenditure_ksh": 268800548,
+        "executive_absorption_pct": 111,
+        "assembly_absorption_pct": 99
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3714875581,
+        "assembly_revised_budget_ksh": 467696890,
+        "executive_expenditure_ksh": 2556333226,
+        "assembly_expenditure_ksh": 331255399,
+        "executive_absorption_pct": 69,
+        "assembly_absorption_pct": 71
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 6347342635,
+        "assembly_revised_budget_ksh": 606110444,
+        "executive_expenditure_ksh": 2902748813,
+        "assembly_expenditure_ksh": 176053282,
+        "executive_absorption_pct": 46,
+        "assembly_absorption_pct": 29
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 13530153954,
+        "assembly_revised_budget_ksh": 1345909649,
+        "executive_expenditure_ksh": 9308915123,
+        "assembly_expenditure_ksh": 776109229,
+        "executive_absorption_pct": 69,
+        "assembly_absorption_pct": 58
+      }
+    }
+  },
+  "031": {
+    "county": "Laikipia",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 7837873148,
+        "assembly_revised_budget_ksh": 641667000,
+        "executive_expenditure_ksh": 6287458256,
+        "assembly_expenditure_ksh": 629913777,
+        "executive_absorption_pct": null,
+        "assembly_absorption_pct": null
+      }
+    }
+  },
+  "005": {
+    "county": "Lamu",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 2618068031,
+        "assembly_revised_budget_ksh": 466864730,
+        "executive_expenditure_ksh": 2392389670,
+        "assembly_expenditure_ksh": 419480026,
+        "executive_absorption_pct": 91,
+        "assembly_absorption_pct": 90
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 1747014063,
+        "assembly_revised_budget_ksh": 198898800,
+        "executive_expenditure_ksh": 1744903466,
+        "assembly_expenditure_ksh": 180417516,
+        "executive_absorption_pct": 100,
+        "assembly_absorption_pct": 91
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 871053968,
+        "assembly_revised_budget_ksh": 267965930,
+        "executive_expenditure_ksh": 647486204,
+        "assembly_expenditure_ksh": 239062510,
+        "executive_absorption_pct": 74,
+        "assembly_absorption_pct": 89
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 1799221276,
+        "assembly_revised_budget_ksh": 104500000,
+        "executive_expenditure_ksh": 1012095797,
+        "assembly_expenditure_ksh": 4498000,
+        "executive_absorption_pct": 56,
+        "assembly_absorption_pct": 4
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 4417289307,
+        "assembly_revised_budget_ksh": 571364730,
+        "executive_expenditure_ksh": 3404485467,
+        "assembly_expenditure_ksh": 423978026,
+        "executive_absorption_pct": 77,
+        "assembly_absorption_pct": 74
+      }
+    }
+  },
+  "016": {
+    "county": "Machakos",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 9930259632,
+        "assembly_revised_budget_ksh": 944156126,
+        "executive_expenditure_ksh": 8939729644,
+        "assembly_expenditure_ksh": 924155477,
+        "executive_absorption_pct": 90,
+        "assembly_absorption_pct": 98
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 6218680369,
+        "assembly_revised_budget_ksh": 526963312,
+        "executive_expenditure_ksh": 6494700107,
+        "assembly_expenditure_ksh": 534285647,
+        "executive_absorption_pct": 104,
+        "assembly_absorption_pct": 101
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3711579263,
+        "assembly_revised_budget_ksh": 417192814,
+        "executive_expenditure_ksh": 2445029537,
+        "assembly_expenditure_ksh": 389869830,
+        "executive_absorption_pct": 66,
+        "assembly_absorption_pct": 93
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 4573348597,
+        "assembly_revised_budget_ksh": 174400000,
+        "executive_expenditure_ksh": 1900214039,
+        "assembly_expenditure_ksh": 43341639,
+        "executive_absorption_pct": 42,
+        "assembly_absorption_pct": 25
+      }
+    }
+  },
+  "017": {
+    "county": "Makueni",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 7085511064,
+        "assembly_revised_budget_ksh": 816395851,
+        "executive_expenditure_ksh": 6644334263,
+        "assembly_expenditure_ksh": 816394689,
+        "executive_absorption_pct": 94,
+        "assembly_absorption_pct": 100
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 4746548777,
+        "assembly_revised_budget_ksh": 426381722,
+        "executive_expenditure_ksh": 4465115006,
+        "assembly_expenditure_ksh": 426381673,
+        "executive_absorption_pct": 94,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2338962287,
+        "assembly_revised_budget_ksh": 390014129,
+        "executive_expenditure_ksh": 2179219257,
+        "assembly_expenditure_ksh": 390013016,
+        "executive_absorption_pct": 93,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3656960448,
+        "assembly_revised_budget_ksh": 21345015,
+        "executive_expenditure_ksh": 2602506051,
+        "assembly_expenditure_ksh": 18865717,
+        "executive_absorption_pct": 71,
+        "assembly_absorption_pct": 88
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 10742471512,
+        "assembly_revised_budget_ksh": 837740866,
+        "executive_expenditure_ksh": 9246840314,
+        "assembly_expenditure_ksh": 835260406,
+        "executive_absorption_pct": 86,
+        "assembly_absorption_pct": 100
+      }
+    }
+  },
+  "009": {
+    "county": "Mandera",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8087228419,
+        "assembly_revised_budget_ksh": 825043653,
+        "executive_expenditure_ksh": 7834267514,
+        "assembly_expenditure_ksh": 811762295,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 98
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 4800064178,
+        "assembly_revised_budget_ksh": 375758487,
+        "executive_expenditure_ksh": 4656444331,
+        "assembly_expenditure_ksh": 371493823,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 99
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3287164241,
+        "assembly_revised_budget_ksh": 449285166,
+        "executive_expenditure_ksh": 3177823183,
+        "assembly_expenditure_ksh": 440268472,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 98
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 5523987016,
+        "assembly_revised_budget_ksh": 131288864,
+        "executive_expenditure_ksh": 3946238878,
+        "assembly_expenditure_ksh": 120901863,
+        "executive_absorption_pct": 71,
+        "assembly_absorption_pct": 92
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 13611215435,
+        "assembly_revised_budget_ksh": 956332517,
+        "executive_expenditure_ksh": 11780506393,
+        "assembly_expenditure_ksh": 932664158,
+        "executive_absorption_pct": 87,
+        "assembly_absorption_pct": 98
+      }
+    }
+  },
+  "010": {
+    "county": "Marsabit",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5378206816,
+        "assembly_revised_budget_ksh": 666740178,
+        "executive_expenditure_ksh": 4947698667,
+        "assembly_expenditure_ksh": 663363892,
+        "executive_absorption_pct": 92,
+        "assembly_absorption_pct": 99
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3649650797,
+        "assembly_revised_budget_ksh": 270334640,
+        "executive_expenditure_ksh": 3649650797,
+        "assembly_expenditure_ksh": 263469729,
+        "executive_absorption_pct": 100,
+        "assembly_absorption_pct": 97
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1728556019,
+        "assembly_revised_budget_ksh": 396405538,
+        "executive_expenditure_ksh": 1298047870,
+        "assembly_expenditure_ksh": 399894163,
+        "executive_absorption_pct": 75,
+        "assembly_absorption_pct": 101
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3657915664,
+        "assembly_revised_budget_ksh": 615742968,
+        "executive_expenditure_ksh": 2568772780,
+        "assembly_expenditure_ksh": 445776373,
+        "executive_absorption_pct": 70,
+        "assembly_absorption_pct": 72
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 9036122480,
+        "assembly_revised_budget_ksh": 1282483146,
+        "executive_expenditure_ksh": 7516471447,
+        "assembly_expenditure_ksh": 1109140265,
+        "executive_absorption_pct": 83,
+        "assembly_absorption_pct": 86
+      }
+    }
+  },
+  "012": {
+    "county": "Meru",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8204695857,
+        "assembly_revised_budget_ksh": 1021451368,
+        "executive_expenditure_ksh": 7780960441,
+        "assembly_expenditure_ksh": 1021450502,
+        "executive_absorption_pct": 95,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3421941676,
+        "assembly_revised_budget_ksh": 512631057,
+        "executive_expenditure_ksh": 2999053190,
+        "assembly_expenditure_ksh": 512630191,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3759826634,
+        "assembly_revised_budget_ksh": 122972485,
+        "executive_expenditure_ksh": 2831941718,
+        "assembly_expenditure_ksh": 12706381,
+        "executive_absorption_pct": 75,
+        "assembly_absorption_pct": 10
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 11964522491,
+        "assembly_revised_budget_ksh": 1144423853,
+        "executive_expenditure_ksh": 10612902159,
+        "assembly_expenditure_ksh": 1034156883,
+        "executive_absorption_pct": 89,
+        "assembly_absorption_pct": 90
+      }
+    }
+  },
+  "044": {
+    "county": "Migori",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "grand_total": {
+        "executive_revised_budget_ksh": 11075355399,
+        "assembly_revised_budget_ksh": 1071650180,
+        "executive_expenditure_ksh": 9115210577,
+        "assembly_expenditure_ksh": 1005218630,
+        "executive_absorption_pct": 82,
+        "assembly_absorption_pct": 94
+      }
+    }
+  },
+  "001": {
+    "county": "Mombasa",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 5441911865,
+        "assembly_revised_budget_ksh": 80000000,
+        "executive_expenditure_ksh": 3365650618,
+        "assembly_expenditure_ksh": 64823579,
+        "executive_absorption_pct": 62,
+        "assembly_absorption_pct": 81
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 16539154106,
+        "assembly_revised_budget_ksh": 823934584,
+        "executive_expenditure_ksh": 12510563431,
+        "assembly_expenditure_ksh": 805668424,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 98
+      }
+    }
+  },
+  "021": {
+    "county": "Murang\u2019a",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 6699639528,
+        "assembly_revised_budget_ksh": 825814834,
+        "executive_expenditure_ksh": 6090620353.32,
+        "assembly_expenditure_ksh": 815340925.17,
+        "executive_absorption_pct": 91,
+        "assembly_absorption_pct": 99
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2433799851,
+        "assembly_revised_budget_ksh": 385722127,
+        "executive_expenditure_ksh": 1882605862,
+        "assembly_expenditure_ksh": 380913705.85,
+        "executive_absorption_pct": 77,
+        "assembly_absorption_pct": 99
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3178196723.46,
+        "assembly_revised_budget_ksh": 40000000,
+        "executive_expenditure_ksh": 2240979870.08,
+        "assembly_expenditure_ksh": 37781200,
+        "executive_absorption_pct": 71,
+        "assembly_absorption_pct": 94
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 9877836251.46,
+        "assembly_revised_budget_ksh": 865814834,
+        "executive_expenditure_ksh": 8331600223.4,
+        "assembly_expenditure_ksh": 853122125.17,
+        "executive_absorption_pct": 84,
+        "assembly_absorption_pct": 99
+      }
+    }
+  },
+  "047": {
+    "county": "Nairobi City",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 27379613750,
+        "assembly_revised_budget_ksh": 1925111836,
+        "executive_expenditure_ksh": 27810944645,
+        "assembly_expenditure_ksh": 1622163724,
+        "executive_absorption_pct": 101.6,
+        "assembly_absorption_pct": 84.3
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 10293425460,
+        "assembly_revised_budget_ksh": 932922515,
+        "executive_expenditure_ksh": 10394568379,
+        "assembly_expenditure_ksh": 736256272,
+        "executive_absorption_pct": 101.0,
+        "assembly_absorption_pct": 78.9
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 12624541248,
+        "assembly_revised_budget_ksh": 1635000000,
+        "executive_expenditure_ksh": 3954800279,
+        "assembly_expenditure_ksh": 135560516,
+        "executive_absorption_pct": 31.3,
+        "assembly_absorption_pct": 8.3
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 40004154998,
+        "assembly_revised_budget_ksh": 3560111836,
+        "executive_expenditure_ksh": 31765744924,
+        "assembly_expenditure_ksh": 1757724240,
+        "executive_absorption_pct": 79.4,
+        "assembly_absorption_pct": 49.4
+      }
+    }
+  },
+  "032": {
+    "county": "Nakuru",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 13435037551,
+        "assembly_revised_budget_ksh": 1235221758,
+        "executive_expenditure_ksh": 10869195495,
+        "assembly_expenditure_ksh": 1160155432,
+        "executive_absorption_pct": 81,
+        "assembly_absorption_pct": 94
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 7848471379,
+        "assembly_revised_budget_ksh": 515921416,
+        "executive_expenditure_ksh": 5965515546,
+        "assembly_expenditure_ksh": 501363637,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 97
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 5586566172,
+        "assembly_revised_budget_ksh": 719300342,
+        "executive_expenditure_ksh": 4903679949,
+        "assembly_expenditure_ksh": 658791795,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 92
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 9202536681,
+        "assembly_revised_budget_ksh": 107606322,
+        "executive_expenditure_ksh": 3836662424,
+        "assembly_expenditure_ksh": 99353738,
+        "executive_absorption_pct": 42,
+        "assembly_absorption_pct": 92
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 22637574232,
+        "assembly_revised_budget_ksh": 1342828080,
+        "executive_expenditure_ksh": 14705857919,
+        "assembly_expenditure_ksh": 1259509170,
+        "executive_absorption_pct": 65,
+        "assembly_absorption_pct": 94
+      }
+    }
+  },
+  "029": {
+    "county": "Nandi",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5765887267,
+        "assembly_revised_budget_ksh": 727658319,
+        "executive_expenditure_ksh": 5235506502,
+        "assembly_expenditure_ksh": 727658919,
+        "executive_absorption_pct": 91,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2106110683,
+        "assembly_revised_budget_ksh": 290614926,
+        "executive_expenditure_ksh": 2591351971,
+        "assembly_expenditure_ksh": 369396853,
+        "executive_absorption_pct": 123,
+        "assembly_absorption_pct": 127
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3675911214,
+        "assembly_revised_budget_ksh": 18765773,
+        "executive_expenditure_ksh": 2015090671,
+        "assembly_expenditure_ksh": 3972598,
+        "executive_absorption_pct": 55,
+        "assembly_absorption_pct": 21
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 9441798481,
+        "assembly_revised_budget_ksh": 746424092,
+        "executive_expenditure_ksh": 7250597173,
+        "assembly_expenditure_ksh": 731631517,
+        "executive_absorption_pct": 77,
+        "assembly_absorption_pct": 98
+      }
+    }
+  },
+  "033": {
+    "county": "Narok",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 11245973392,
+        "assembly_revised_budget_ksh": 987909078,
+        "executive_expenditure_ksh": 10946326660,
+        "assembly_expenditure_ksh": 931672770,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 94
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 5711767705,
+        "assembly_revised_budget_ksh": 377240861,
+        "executive_expenditure_ksh": 5961200852,
+        "assembly_expenditure_ksh": 367855976,
+        "executive_absorption_pct": 104,
+        "assembly_absorption_pct": 98
+      },
+      "development_expenditure": null,
+      "grand_total": {
+        "executive_revised_budget_ksh": 16579615518,
+        "assembly_revised_budget_ksh": 1137909078,
+        "executive_expenditure_ksh": 14906598000,
+        "assembly_expenditure_ksh": 931672770,
+        "executive_absorption_pct": 90,
+        "assembly_absorption_pct": 82
+      }
+    }
+  },
+  "046": {
+    "county": "Nyamira",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4532527717,
+        "assembly_revised_budget_ksh": 699762663,
+        "executive_expenditure_ksh": 3954890684,
+        "assembly_expenditure_ksh": 649727186,
+        "executive_absorption_pct": 87,
+        "assembly_absorption_pct": 93
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3087205135,
+        "assembly_revised_budget_ksh": 347941534,
+        "executive_expenditure_ksh": 3055287213,
+        "assembly_expenditure_ksh": 398503388,
+        "executive_absorption_pct": 99,
+        "assembly_absorption_pct": 115
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1445322582,
+        "assembly_revised_budget_ksh": 351821129,
+        "executive_expenditure_ksh": 899603471,
+        "assembly_expenditure_ksh": 251223798,
+        "executive_absorption_pct": 62,
+        "assembly_absorption_pct": 71
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2772607162,
+        "assembly_revised_budget_ksh": 98000000,
+        "executive_expenditure_ksh": 1010167898,
+        "assembly_expenditure_ksh": 41951125,
+        "executive_absorption_pct": 36,
+        "assembly_absorption_pct": 43
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 7305134879,
+        "assembly_revised_budget_ksh": 797762663,
+        "executive_expenditure_ksh": 4965058582,
+        "assembly_expenditure_ksh": 691678311,
+        "executive_absorption_pct": 68,
+        "assembly_absorption_pct": 87
+      }
+    }
+  },
+  "018": {
+    "county": "Nyandarua",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4784883410,
+        "assembly_revised_budget_ksh": 823018248,
+        "executive_expenditure_ksh": 4285811062,
+        "assembly_expenditure_ksh": 818332360,
+        "executive_absorption_pct": 90,
+        "assembly_absorption_pct": 99
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 2488083410,
+        "assembly_revised_budget_ksh": 429848902,
+        "executive_expenditure_ksh": 2035858817,
+        "assembly_expenditure_ksh": 448599376,
+        "executive_absorption_pct": 82,
+        "assembly_absorption_pct": 104
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3121961814,
+        "assembly_revised_budget_ksh": 49900000,
+        "executive_expenditure_ksh": 1905857132,
+        "assembly_expenditure_ksh": 49727627,
+        "executive_absorption_pct": 61,
+        "assembly_absorption_pct": 100
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 7906845224,
+        "assembly_revised_budget_ksh": 872918248,
+        "executive_expenditure_ksh": 6191668194,
+        "assembly_expenditure_ksh": 868059987,
+        "executive_absorption_pct": 78,
+        "assembly_absorption_pct": 99
+      }
+    }
+  },
+  "019": {
+    "county": "Nyeri",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5359750022,
+        "assembly_revised_budget_ksh": 741925715,
+        "executive_expenditure_ksh": 5206877980,
+        "assembly_expenditure_ksh": 708272231,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 95
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1084222468,
+        "assembly_revised_budget_ksh": 482758625,
+        "executive_expenditure_ksh": 959222214,
+        "assembly_expenditure_ksh": 450063733,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 93
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2847658947,
+        "assembly_revised_budget_ksh": 54700000,
+        "executive_expenditure_ksh": 1955723981,
+        "assembly_expenditure_ksh": 17354773,
+        "executive_absorption_pct": 69,
+        "assembly_absorption_pct": 32
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 8207408969,
+        "assembly_revised_budget_ksh": 796625715,
+        "executive_expenditure_ksh": 7162601961,
+        "assembly_expenditure_ksh": 725627004,
+        "executive_absorption_pct": 87,
+        "assembly_absorption_pct": 91
+      }
+    }
+  },
+  "025": {
+    "county": "Samburu",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4580061977,
+        "assembly_revised_budget_ksh": 557171977,
+        "executive_expenditure_ksh": 4369366270,
+        "assembly_expenditure_ksh": 541308051,
+        "executive_absorption_pct": 95,
+        "assembly_absorption_pct": 97
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 2669914732,
+        "assembly_revised_budget_ksh": 325492374,
+        "executive_expenditure_ksh": 2503324171,
+        "assembly_expenditure_ksh": 288261938,
+        "executive_absorption_pct": 94,
+        "assembly_absorption_pct": 89
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1910147245,
+        "assembly_revised_budget_ksh": 231679603,
+        "executive_expenditure_ksh": 1866042099,
+        "assembly_expenditure_ksh": 253046113,
+        "executive_absorption_pct": 98,
+        "assembly_absorption_pct": 109
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2176906767,
+        "assembly_revised_budget_ksh": 68077044,
+        "executive_expenditure_ksh": 1533372497,
+        "assembly_expenditure_ksh": 63416836,
+        "executive_absorption_pct": 70,
+        "assembly_absorption_pct": 93
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 6756968744,
+        "assembly_revised_budget_ksh": 625249021,
+        "executive_expenditure_ksh": 5902738767,
+        "assembly_expenditure_ksh": 604724887,
+        "executive_absorption_pct": 87,
+        "assembly_absorption_pct": 97
+      }
+    }
+  },
+  "006": {
+    "county": "Taita Taveta",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5013979943,
+        "assembly_revised_budget_ksh": 759520872,
+        "executive_expenditure_ksh": 4342718146,
+        "assembly_expenditure_ksh": 760302258,
+        "executive_absorption_pct": 87,
+        "assembly_absorption_pct": 100.0
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1436067899,
+        "assembly_revised_budget_ksh": 467020872,
+        "executive_expenditure_ksh": 1095088063,
+        "assembly_expenditure_ksh": 431612992,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 92
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2336197010,
+        "assembly_revised_budget_ksh": 70000000,
+        "executive_expenditure_ksh": 1456107878,
+        "assembly_expenditure_ksh": 48601902,
+        "executive_absorption_pct": 62,
+        "assembly_absorption_pct": 69
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 7350176953,
+        "assembly_revised_budget_ksh": 829520872,
+        "executive_expenditure_ksh": 5798826024,
+        "assembly_expenditure_ksh": 808904160,
+        "executive_absorption_pct": 79,
+        "assembly_absorption_pct": 98
+      }
+    }
+  },
+  "004": {
+    "county": "Tana River",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5521703102,
+        "assembly_revised_budget_ksh": 733643957,
+        "executive_expenditure_ksh": 3902382041,
+        "assembly_expenditure_ksh": 739640979,
+        "executive_absorption_pct": 71,
+        "assembly_absorption_pct": 101
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3078303382,
+        "assembly_revised_budget_ksh": 419194721,
+        "executive_expenditure_ksh": 1822284720,
+        "assembly_expenditure_ksh": 423522838,
+        "executive_absorption_pct": 59,
+        "assembly_absorption_pct": 101
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 3656020590,
+        "assembly_revised_budget_ksh": 273754712,
+        "executive_expenditure_ksh": 1925910518,
+        "assembly_expenditure_ksh": 137971367,
+        "executive_absorption_pct": 53,
+        "assembly_absorption_pct": 50
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 9177723693,
+        "assembly_revised_budget_ksh": 1007398669,
+        "executive_expenditure_ksh": 5828292559,
+        "assembly_expenditure_ksh": 877612345,
+        "executive_absorption_pct": 64,
+        "assembly_absorption_pct": 87
+      }
+    }
+  },
+  "013": {
+    "county": "Tharaka Nithi",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4091285978,
+        "assembly_revised_budget_ksh": 523355131,
+        "executive_expenditure_ksh": 3705889649,
+        "assembly_expenditure_ksh": 523352348,
+        "executive_absorption_pct": 91,
+        "assembly_absorption_pct": 100
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 2849098850,
+        "assembly_revised_budget_ksh": 284921711,
+        "executive_expenditure_ksh": 2710773363,
+        "assembly_expenditure_ksh": 286565928,
+        "executive_absorption_pct": 95,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1242187128,
+        "assembly_revised_budget_ksh": 238433420,
+        "executive_expenditure_ksh": 995116286,
+        "assembly_expenditure_ksh": 236786420,
+        "executive_absorption_pct": 80,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": null,
+      "grand_total": {
+        "executive_revised_budget_ksh": 6482327854,
+        "assembly_revised_budget_ksh": 539067456,
+        "executive_expenditure_ksh": 4939281260,
+        "assembly_expenditure_ksh": 523352348,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 97
+      }
+    }
+  },
+  "026": {
+    "county": "Trans Nzoia",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5373958343,
+        "assembly_revised_budget_ksh": 660512273,
+        "executive_expenditure_ksh": 5250743610,
+        "assembly_expenditure_ksh": 660500279,
+        "executive_absorption_pct": 98,
+        "assembly_absorption_pct": 100
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3483506728,
+        "assembly_revised_budget_ksh": 334695739,
+        "executive_expenditure_ksh": 3478683199,
+        "assembly_expenditure_ksh": 334695739,
+        "executive_absorption_pct": 100,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1890451615,
+        "assembly_revised_budget_ksh": 325816534,
+        "executive_expenditure_ksh": 1772060411,
+        "assembly_expenditure_ksh": 325804540,
+        "executive_absorption_pct": 94,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 4246258697,
+        "assembly_revised_budget_ksh": 174290727,
+        "executive_expenditure_ksh": 3216793924,
+        "assembly_expenditure_ksh": 147069634,
+        "executive_absorption_pct": 76,
+        "assembly_absorption_pct": 84
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 9620217040,
+        "assembly_revised_budget_ksh": 834803000,
+        "executive_expenditure_ksh": 8467537534,
+        "assembly_expenditure_ksh": 807569912,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 97
+      }
+    }
+  },
+  "023": {
+    "county": "Turkana",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 9571211962,
+        "assembly_revised_budget_ksh": 895691616,
+        "executive_expenditure_ksh": 8391787572,
+        "assembly_expenditure_ksh": 863858784,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 96
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 5614440743,
+        "assembly_revised_budget_ksh": 488485042,
+        "executive_expenditure_ksh": 5484233795,
+        "assembly_expenditure_ksh": 512561296,
+        "executive_absorption_pct": 98,
+        "assembly_absorption_pct": 105
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3956771219,
+        "assembly_revised_budget_ksh": 407206574,
+        "executive_expenditure_ksh": 2907553777,
+        "assembly_expenditure_ksh": 351297488,
+        "executive_absorption_pct": 73,
+        "assembly_absorption_pct": 86
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 6587741976,
+        "assembly_revised_budget_ksh": 169943385,
+        "executive_expenditure_ksh": 4218406192,
+        "assembly_expenditure_ksh": 74609592,
+        "executive_absorption_pct": 64,
+        "assembly_absorption_pct": 44
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 16158953938,
+        "assembly_revised_budget_ksh": 1065635001,
+        "executive_expenditure_ksh": 12610193764,
+        "assembly_expenditure_ksh": 938468376,
+        "executive_absorption_pct": 78,
+        "assembly_absorption_pct": 88
+      }
+    }
+  },
+  "027": {
+    "county": "Uasin Gishu",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 8013669218,
+        "assembly_revised_budget_ksh": 807072370,
+        "executive_expenditure_ksh": 6738993433,
+        "assembly_expenditure_ksh": 799890981,
+        "executive_absorption_pct": 85.5,
+        "assembly_absorption_pct": null
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3438040478,
+        "assembly_revised_budget_ksh": 441081956,
+        "executive_expenditure_ksh": 2247184241,
+        "assembly_expenditure_ksh": null,
+        "executive_absorption_pct": null,
+        "assembly_absorption_pct": 69.9
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 6248382347,
+        "assembly_revised_budget_ksh": 110667175,
+        "executive_expenditure_ksh": 3562300871,
+        "assembly_expenditure_ksh": null,
+        "executive_absorption_pct": null,
+        "assembly_absorption_pct": 56.5
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 14262051565,
+        "assembly_revised_budget_ksh": 917739545,
+        "executive_expenditure_ksh": 10301294304,
+        "assembly_expenditure_ksh": null,
+        "executive_absorption_pct": null,
+        "assembly_absorption_pct": 73.3
+      }
+    }
+  },
+  "038": {
+    "county": "Vihiga",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 4115277685,
+        "assembly_revised_budget_ksh": 703849057,
+        "executive_expenditure_ksh": 3640642132,
+        "assembly_expenditure_ksh": 662894524,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 94
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 2861106839,
+        "assembly_revised_budget_ksh": 310313668,
+        "executive_expenditure_ksh": 2768744919,
+        "assembly_expenditure_ksh": 348705754,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 112
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1254170766,
+        "assembly_revised_budget_ksh": 393535389,
+        "executive_expenditure_ksh": 871897213,
+        "assembly_expenditure_ksh": 314188770,
+        "executive_absorption_pct": 70,
+        "assembly_absorption_pct": 80
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2275370867,
+        "assembly_revised_budget_ksh": 11399349,
+        "executive_expenditure_ksh": 1296356651,
+        "assembly_expenditure_ksh": 11050170,
+        "executive_absorption_pct": 57,
+        "assembly_absorption_pct": 97
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 6390648472,
+        "assembly_revised_budget_ksh": 715248406,
+        "executive_expenditure_ksh": 4936998783,
+        "assembly_expenditure_ksh": 673944694,
+        "executive_absorption_pct": 77,
+        "assembly_absorption_pct": 94
+      }
+    }
+  },
+  "008": {
+    "county": "Wajir",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 7593040845,
+        "assembly_revised_budget_ksh": 784444072,
+        "executive_expenditure_ksh": 7025674827,
+        "assembly_expenditure_ksh": 784434618,
+        "executive_absorption_pct": 93,
+        "assembly_absorption_pct": 100
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 3126758592,
+        "assembly_revised_budget_ksh": 205790787,
+        "executive_expenditure_ksh": 2669084605,
+        "assembly_expenditure_ksh": 205783467,
+        "executive_absorption_pct": 85,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": null,
+      "grand_total": {
+        "executive_revised_budget_ksh": 12733180597,
+        "assembly_revised_budget_ksh": 784444072,
+        "executive_expenditure_ksh": 10670584231,
+        "assembly_expenditure_ksh": 784434618,
+        "executive_absorption_pct": 84,
+        "assembly_absorption_pct": 100
+      }
+    }
+  },
+  "024": {
+    "county": "West Pokot",
+    "fiscal_year": "2024/25",
+    "budget_by_classification": {
+      "total_recurrent_expenditure": {
+        "executive_revised_budget_ksh": 5005615342,
+        "assembly_revised_budget_ksh": 693116557,
+        "executive_expenditure_ksh": 4902339671,
+        "assembly_expenditure_ksh": 690506971,
+        "executive_absorption_pct": 98,
+        "assembly_absorption_pct": 100
+      },
+      "compensation_of_employees": {
+        "executive_revised_budget_ksh": 3014039183,
+        "assembly_revised_budget_ksh": 384238586,
+        "executive_expenditure_ksh": 2972511988,
+        "assembly_expenditure_ksh": 382238586,
+        "executive_absorption_pct": 99,
+        "assembly_absorption_pct": 99
+      },
+      "operations_and_maintenance": {
+        "executive_revised_budget_ksh": 1991576159,
+        "assembly_revised_budget_ksh": 308877971,
+        "executive_expenditure_ksh": 1929827683,
+        "assembly_expenditure_ksh": 308268385,
+        "executive_absorption_pct": 97,
+        "assembly_absorption_pct": 100
+      },
+      "development_expenditure": {
+        "executive_revised_budget_ksh": 2337358616,
+        "assembly_revised_budget_ksh": 65423039,
+        "executive_expenditure_ksh": 1577966238,
+        "assembly_expenditure_ksh": 53074494,
+        "executive_absorption_pct": 68,
+        "assembly_absorption_pct": 81
+      },
+      "grand_total": {
+        "executive_revised_budget_ksh": 7342973958,
+        "assembly_revised_budget_ksh": 758539596,
+        "executive_expenditure_ksh": 6480305909,
+        "assembly_expenditure_ksh": 743581465,
+        "executive_absorption_pct": 88,
+        "assembly_absorption_pct": 98
+      }
+    }
+  }
+}

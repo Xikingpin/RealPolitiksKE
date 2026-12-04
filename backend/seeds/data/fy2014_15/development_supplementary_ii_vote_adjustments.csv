@@ -1,0 +1,31 @@
+fiscal_year,round,expenditure_type,vote_code,mda,adjustment_section,net_adjustment_kes,appropriations_in_aid_adjustment_kes,appropriations_in_aid_deficiency_marker,source_status
+2014/15,Supplementary II,Development,1011,The Presidency,increase,200000000,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1031,State Department for Planning,increase,4275521218,1600071744,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1032,State Department for Devolution,increase,1825100000,3039219250,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1051,Ministry of Foreign Affairs and International Trade,increase,65700000,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1062,State Department for Science and Technology,increase,206415085,1478292984,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1071,The National Treasury,increase,5038206280,1666138812,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1081,Ministry of Health,increase,3441695795,33823591,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1091,State Department of Infrastructure,increase,7260548000,5429760000,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1092,State Department of Transport,increase,880280000,141192329514,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1101,State Department for Environment And Natural Resources,increase,352984768,51255013,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1111,Ministry of Land Housing and Urban Development,increase,4095697022,2081649172,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1131,Ministry of Sports Culture and Arts,increase,223000000,23992670,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1141,Ministry of Labour Social Security and Services,increase,256860000,14200000,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1151,Ministry of Energy and Petroleum,increase,6615543967,6904431248,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1161,State Department for Agriculture,increase,5410712409,1900166747,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1162,State Department for Livestock,increase,100000000,13217372,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1163,State Department for Fisheries,increase,662075561,20000000,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1181,State Department for Commerce and Tourism,increase,803731811,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1061,State Department for Education,reduction,-13601128084,-9080157,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1102,State Department for Water and Regional Authorities,reduction,-1000541760,-5219527177,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1121,"Ministry of Information, Communications and Technology",reduction,-17678571,-1100000000,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1171,Ministry of Industrialization and Enterprise Development,reduction,-1514399720,-223603100,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1191,Ministry of Mining,reduction,-50000000,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1251,Office of The Attorney General and Department of Justice,reduction,-32142860,-3000000,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1261,The Judiciary,reduction,-2531895000,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,1271,Ethics and Anti-Corruption Commission,reduction,-77600000,-200000000,True,official_supplementary_estimate
+2014/15,Supplementary II,Development,1291,Office of the Director of Public Prosecutions,reduction,-52300000,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,2021,National Land Commission,reduction,-100000000,,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,2031,Independent Electoral and Boundaries Commission,reduction,-17000000,-103680000,False,official_supplementary_estimate
+2014/15,Supplementary II,Development,2091,Teachers Service Commission,reduction,-135000000,,False,official_supplementary_estimate

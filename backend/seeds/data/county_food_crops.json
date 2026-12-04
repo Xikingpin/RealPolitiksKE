@@ -1,0 +1,7922 @@
+{
+  "maize": {
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 45171,
+          "production_tonnes": 70810
+        },
+        "2020": {
+          "area_ha": 47437,
+          "production_tonnes": 68374
+        },
+        "2021": {
+          "area_ha": 34709,
+          "production_tonnes": 59169
+        },
+        "2022": {
+          "area_ha": 37894,
+          "production_tonnes": 50902
+        },
+        "2023": {
+          "area_ha": 42501,
+          "production_tonnes": 94877
+        }
+      }
+    },
+    "036": {
+      "county": "Bomet",
+      "years": {
+        "2019": {
+          "area_ha": 34476,
+          "production_tonnes": 74728
+        },
+        "2020": {
+          "area_ha": 42763,
+          "production_tonnes": 73610
+        },
+        "2021": {
+          "area_ha": 40480,
+          "production_tonnes": 58685
+        },
+        "2022": {
+          "area_ha": 27597,
+          "production_tonnes": 43357
+        },
+        "2023": {
+          "area_ha": 27250,
+          "production_tonnes": 63230
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 94635,
+          "production_tonnes": 315711
+        },
+        "2020": {
+          "area_ha": 87960,
+          "production_tonnes": 317912
+        },
+        "2021": {
+          "area_ha": 93214,
+          "production_tonnes": 269443
+        },
+        "2022": {
+          "area_ha": 92464,
+          "production_tonnes": 275867
+        },
+        "2023": {
+          "area_ha": 92847,
+          "production_tonnes": 222912
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 61850,
+          "production_tonnes": 67445
+        },
+        "2020": {
+          "area_ha": 48150,
+          "production_tonnes": 69450
+        },
+        "2021": {
+          "area_ha": 33810,
+          "production_tonnes": 42028
+        },
+        "2022": {
+          "area_ha": 42476,
+          "production_tonnes": 64464
+        },
+        "2023": {
+          "area_ha": 44097,
+          "production_tonnes": 71237
+        }
+      }
+    },
+    "028": {
+      "county": "Elgeyo Marakwet",
+      "years": {
+        "2019": {
+          "area_ha": 31779,
+          "production_tonnes": 104487
+        },
+        "2020": {
+          "area_ha": 25856,
+          "production_tonnes": 87431
+        },
+        "2021": {
+          "area_ha": 31351,
+          "production_tonnes": 86007
+        },
+        "2022": {
+          "area_ha": 31713,
+          "production_tonnes": 72447
+        },
+        "2023": {
+          "area_ha": 43133,
+          "production_tonnes": 150221
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 34100,
+          "production_tonnes": 28368
+        },
+        "2020": {
+          "area_ha": 35130,
+          "production_tonnes": 34650
+        },
+        "2021": {
+          "area_ha": 35925,
+          "production_tonnes": 31378
+        },
+        "2022": {
+          "area_ha": 34506,
+          "production_tonnes": 10093
+        },
+        "2023": {
+          "area_ha": 34500,
+          "production_tonnes": 41327
+        }
+      }
+    },
+    "007": {
+      "county": "Garissa",
+      "years": {
+        "2019": {
+          "area_ha": 150,
+          "production_tonnes": 109
+        },
+        "2020": {
+          "area_ha": 238,
+          "production_tonnes": 296
+        },
+        "2021": {
+          "area_ha": 145,
+          "production_tonnes": 71
+        },
+        "2022": {
+          "area_ha": 107,
+          "production_tonnes": 70
+        },
+        "2023": {
+          "area_ha": 142,
+          "production_tonnes": 132
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 72793,
+          "production_tonnes": 102742
+        },
+        "2020": {
+          "area_ha": 72097,
+          "production_tonnes": 92394
+        },
+        "2021": {
+          "area_ha": 79608,
+          "production_tonnes": 82278
+        },
+        "2022": {
+          "area_ha": 72215,
+          "production_tonnes": 86799
+        },
+        "2023": {
+          "area_ha": 78795,
+          "production_tonnes": 115635
+        }
+      }
+    },
+    "011": {
+      "county": "Isiolo",
+      "years": {
+        "2019": {
+          "area_ha": 530,
+          "production_tonnes": 749
+        },
+        "2020": {
+          "area_ha": 586,
+          "production_tonnes": 42
+        },
+        "2021": {
+          "area_ha": 147,
+          "production_tonnes": 139
+        },
+        "2022": {
+          "area_ha": 129,
+          "production_tonnes": 94
+        },
+        "2023": {
+          "area_ha": 256,
+          "production_tonnes": 176
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 17511,
+          "production_tonnes": 16189
+        },
+        "2020": {
+          "area_ha": 31384,
+          "production_tonnes": 15543
+        },
+        "2021": {
+          "area_ha": 4808,
+          "production_tonnes": 2864
+        },
+        "2022": {
+          "area_ha": 32159,
+          "production_tonnes": 13084
+        },
+        "2023": {
+          "area_ha": 33241,
+          "production_tonnes": 40733
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 95390,
+          "production_tonnes": 259003
+        },
+        "2020": {
+          "area_ha": 83773,
+          "production_tonnes": 226888
+        },
+        "2021": {
+          "area_ha": 98415,
+          "production_tonnes": 262506
+        },
+        "2022": {
+          "area_ha": 100641,
+          "production_tonnes": 154619
+        },
+        "2023": {
+          "area_ha": 87532,
+          "production_tonnes": 132572
+        }
+      }
+    },
+    "035": {
+      "county": "Kericho",
+      "years": {
+        "2019": {
+          "area_ha": 32050,
+          "production_tonnes": 85815
+        },
+        "2020": {
+          "area_ha": 34397,
+          "production_tonnes": 92731
+        },
+        "2021": {
+          "area_ha": 35068,
+          "production_tonnes": 98746
+        },
+        "2022": {
+          "area_ha": 40530,
+          "production_tonnes": 86114
+        },
+        "2023": {
+          "area_ha": 40643,
+          "production_tonnes": 111130
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 31447,
+          "production_tonnes": 83239
+        },
+        "2020": {
+          "area_ha": 31528,
+          "production_tonnes": 43259
+        },
+        "2021": {
+          "area_ha": 30371,
+          "production_tonnes": 25563
+        },
+        "2022": {
+          "area_ha": 29174,
+          "production_tonnes": 19687
+        },
+        "2023": {
+          "area_ha": 30537,
+          "production_tonnes": 29692
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 72499,
+          "production_tonnes": 45769
+        },
+        "2020": {
+          "area_ha": 71782,
+          "production_tonnes": 44585
+        },
+        "2021": {
+          "area_ha": 53943,
+          "production_tonnes": 26176
+        },
+        "2022": {
+          "area_ha": 72748,
+          "production_tonnes": 47858
+        },
+        "2023": {
+          "area_ha": 95674,
+          "production_tonnes": 81813
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 30406,
+          "production_tonnes": 45036
+        },
+        "2020": {
+          "area_ha": 30505,
+          "production_tonnes": 40281
+        },
+        "2021": {
+          "area_ha": 30373,
+          "production_tonnes": 24388
+        },
+        "2022": {
+          "area_ha": 30503,
+          "production_tonnes": 13569
+        },
+        "2023": {
+          "area_ha": 38467,
+          "production_tonnes": 49692
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 66625,
+          "production_tonnes": 144480
+        },
+        "2020": {
+          "area_ha": 67286,
+          "production_tonnes": 132790
+        },
+        "2021": {
+          "area_ha": 65876,
+          "production_tonnes": 96249
+        },
+        "2022": {
+          "area_ha": 43735,
+          "production_tonnes": 79800
+        },
+        "2023": {
+          "area_ha": 66221,
+          "production_tonnes": 119244
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 50228,
+          "production_tonnes": 69956
+        },
+        "2020": {
+          "area_ha": 46307,
+          "production_tonnes": 67307
+        },
+        "2021": {
+          "area_ha": 62600,
+          "production_tonnes": 40990
+        },
+        "2022": {
+          "area_ha": 54125,
+          "production_tonnes": 34569
+        },
+        "2023": {
+          "area_ha": 62195,
+          "production_tonnes": 105003
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 76901,
+          "production_tonnes": 98046
+        },
+        "2020": {
+          "area_ha": 87252,
+          "production_tonnes": 27960
+        },
+        "2021": {
+          "area_ha": 79035,
+          "production_tonnes": 11508
+        },
+        "2022": {
+          "area_ha": 62987,
+          "production_tonnes": 9198
+        },
+        "2023": {
+          "area_ha": 83618,
+          "production_tonnes": 36292
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 65500,
+          "production_tonnes": 35485
+        },
+        "2020": {
+          "area_ha": 56576,
+          "production_tonnes": 34061
+        },
+        "2021": {
+          "area_ha": 56128,
+          "production_tonnes": 33815
+        },
+        "2022": {
+          "area_ha": 23200,
+          "production_tonnes": 45502
+        },
+        "2023": {
+          "area_ha": 60518,
+          "production_tonnes": 61037
+        }
+      }
+    },
+    "031": {
+      "county": "Laikipia",
+      "years": {
+        "2019": {
+          "area_ha": 25260,
+          "production_tonnes": 44843
+        },
+        "2020": {
+          "area_ha": 26470,
+          "production_tonnes": 39422
+        },
+        "2021": {
+          "area_ha": 24932,
+          "production_tonnes": 34520
+        },
+        "2022": {
+          "area_ha": 25055,
+          "production_tonnes": 7300
+        },
+        "2023": {
+          "area_ha": 29596,
+          "production_tonnes": 44264
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 29350,
+          "production_tonnes": 53232
+        },
+        "2020": {
+          "area_ha": 37500,
+          "production_tonnes": 28325
+        },
+        "2021": {
+          "area_ha": 16820,
+          "production_tonnes": 4772
+        },
+        "2022": {
+          "area_ha": 39502,
+          "production_tonnes": 59198
+        },
+        "2023": {
+          "area_ha": 45800,
+          "production_tonnes": 74318
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 125358,
+          "production_tonnes": 92034
+        },
+        "2020": {
+          "area_ha": 133795,
+          "production_tonnes": 40927
+        },
+        "2021": {
+          "area_ha": 144201,
+          "production_tonnes": 59321
+        },
+        "2022": {
+          "area_ha": 134048,
+          "production_tonnes": 22634
+        },
+        "2023": {
+          "area_ha": 138830,
+          "production_tonnes": 175493
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 139024,
+          "production_tonnes": 109434
+        },
+        "2020": {
+          "area_ha": 146562,
+          "production_tonnes": 120000
+        },
+        "2021": {
+          "area_ha": 150726,
+          "production_tonnes": 88013
+        },
+        "2022": {
+          "area_ha": 132910,
+          "production_tonnes": 83153
+        },
+        "2023": {
+          "area_ha": 136912,
+          "production_tonnes": 81363
+        }
+      }
+    },
+    "009": {
+      "county": "Mandera",
+      "years": {
+        "2019": {
+          "area_ha": 3071,
+          "production_tonnes": 964
+        },
+        "2020": {
+          "area_ha": 3708,
+          "production_tonnes": 1847
+        },
+        "2021": {
+          "area_ha": 3510,
+          "production_tonnes": 1818
+        },
+        "2022": {
+          "area_ha": 3209,
+          "production_tonnes": 2164
+        },
+        "2023": {
+          "area_ha": 3209,
+          "production_tonnes": 2738
+        }
+      }
+    },
+    "010": {
+      "county": "Marsabit",
+      "years": {
+        "2019": {
+          "area_ha": 998,
+          "production_tonnes": 402
+        },
+        "2020": {
+          "area_ha": 1023,
+          "production_tonnes": 293
+        },
+        "2021": {
+          "area_ha": 658,
+          "production_tonnes": 46
+        },
+        "2022": {
+          "area_ha": 591,
+          "production_tonnes": 3
+        },
+        "2023": {
+          "area_ha": 2184,
+          "production_tonnes": 337
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 74577,
+          "production_tonnes": 96249
+        },
+        "2020": {
+          "area_ha": 67416,
+          "production_tonnes": 74757
+        },
+        "2021": {
+          "area_ha": 75058,
+          "production_tonnes": 53331
+        },
+        "2022": {
+          "area_ha": 66338,
+          "production_tonnes": 63259
+        },
+        "2023": {
+          "area_ha": 142379,
+          "production_tonnes": 151039
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 80745,
+          "production_tonnes": 103965
+        },
+        "2020": {
+          "area_ha": 78222,
+          "production_tonnes": 95966
+        },
+        "2021": {
+          "area_ha": 95034,
+          "production_tonnes": 99598
+        },
+        "2022": {
+          "area_ha": 85628,
+          "production_tonnes": 92591
+        },
+        "2023": {
+          "area_ha": 78567,
+          "production_tonnes": 101474
+        }
+      }
+    },
+    "001": {
+      "county": "Mombasa",
+      "years": {
+        "2019": {
+          "area_ha": 481,
+          "production_tonnes": 259
+        },
+        "2020": {
+          "area_ha": 606,
+          "production_tonnes": 803
+        },
+        "2021": {
+          "area_ha": 649,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 842,
+          "production_tonnes": 272
+        },
+        "2023": {
+          "area_ha": 876,
+          "production_tonnes": 878
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 68329,
+          "production_tonnes": 74087
+        },
+        "2020": {
+          "area_ha": 66381,
+          "production_tonnes": 63653
+        },
+        "2021": {
+          "area_ha": 62983,
+          "production_tonnes": 49256
+        },
+        "2022": {
+          "area_ha": 67530,
+          "production_tonnes": 47511
+        },
+        "2023": {
+          "area_ha": 68399,
+          "production_tonnes": 56827
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 725,
+          "production_tonnes": 1087
+        },
+        "2020": {
+          "area_ha": 684,
+          "production_tonnes": 972
+        },
+        "2021": {
+          "area_ha": 754,
+          "production_tonnes": 571
+        },
+        "2022": {
+          "area_ha": 661,
+          "production_tonnes": 246
+        },
+        "2023": {
+          "area_ha": 758,
+          "production_tonnes": 676
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 76706,
+          "production_tonnes": 214784
+        },
+        "2020": {
+          "area_ha": 64963,
+          "production_tonnes": 206151
+        },
+        "2021": {
+          "area_ha": 87651,
+          "production_tonnes": 242825
+        },
+        "2022": {
+          "area_ha": 66315,
+          "production_tonnes": 214133
+        },
+        "2023": {
+          "area_ha": 71470,
+          "production_tonnes": 215412
+        }
+      }
+    },
+    "029": {
+      "county": "Nandi",
+      "years": {
+        "2019": {
+          "area_ha": 66627,
+          "production_tonnes": 184127
+        },
+        "2020": {
+          "area_ha": 59746,
+          "production_tonnes": 165866
+        },
+        "2021": {
+          "area_ha": 26825,
+          "production_tonnes": 64175
+        },
+        "2022": {
+          "area_ha": 45674,
+          "production_tonnes": 89592
+        },
+        "2023": {
+          "area_ha": 67429,
+          "production_tonnes": 159556
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 111559,
+          "production_tonnes": 210005
+        },
+        "2020": {
+          "area_ha": 116717,
+          "production_tonnes": 202855
+        },
+        "2021": {
+          "area_ha": 121809,
+          "production_tonnes": 280273
+        },
+        "2022": {
+          "area_ha": 127460,
+          "production_tonnes": 271468
+        },
+        "2023": {
+          "area_ha": 132396,
+          "production_tonnes": 314403
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 46870,
+          "production_tonnes": 80693
+        },
+        "2020": {
+          "area_ha": 42730,
+          "production_tonnes": 67563
+        },
+        "2021": {
+          "area_ha": 43134,
+          "production_tonnes": 61937
+        },
+        "2022": {
+          "area_ha": 48280,
+          "production_tonnes": 77009
+        },
+        "2023": {
+          "area_ha": 48175,
+          "production_tonnes": 63424
+        }
+      }
+    },
+    "018": {
+      "county": "Nyandarua",
+      "years": {
+        "2019": {
+          "area_ha": 13800,
+          "production_tonnes": 27795
+        },
+        "2020": {
+          "area_ha": 17660,
+          "production_tonnes": 39170
+        },
+        "2021": {
+          "area_ha": 14070,
+          "production_tonnes": 27958
+        },
+        "2022": {
+          "area_ha": 20060,
+          "production_tonnes": 26880
+        },
+        "2023": {
+          "area_ha": 20716,
+          "production_tonnes": 46617
+        }
+      }
+    },
+    "019": {
+      "county": "Nyeri",
+      "years": {
+        "2019": {
+          "area_ha": 28874,
+          "production_tonnes": 29738
+        },
+        "2020": {
+          "area_ha": 26521,
+          "production_tonnes": 26251
+        },
+        "2021": {
+          "area_ha": 27067,
+          "production_tonnes": 19382
+        },
+        "2022": {
+          "area_ha": 26984,
+          "production_tonnes": 14346
+        },
+        "2023": {
+          "area_ha": 31317,
+          "production_tonnes": 35280
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 8580,
+          "production_tonnes": 1839
+        },
+        "2020": {
+          "area_ha": 10320,
+          "production_tonnes": 9756
+        },
+        "2021": {
+          "area_ha": 12425,
+          "production_tonnes": 12090
+        },
+        "2022": {
+          "area_ha": 15870,
+          "production_tonnes": 11196
+        },
+        "2023": {
+          "area_ha": 6448,
+          "production_tonnes": 15298
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 64387,
+          "production_tonnes": 75733
+        },
+        "2020": {
+          "area_ha": 63493,
+          "production_tonnes": 72351
+        },
+        "2021": {
+          "area_ha": 83933,
+          "production_tonnes": 53512
+        },
+        "2022": {
+          "area_ha": 73521,
+          "production_tonnes": 76704
+        },
+        "2023": {
+          "area_ha": 77550,
+          "production_tonnes": 115191
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 17069,
+          "production_tonnes": 16698
+        },
+        "2020": {
+          "area_ha": 10006,
+          "production_tonnes": 16643
+        },
+        "2021": {
+          "area_ha": 12252,
+          "production_tonnes": 3360
+        },
+        "2022": {
+          "area_ha": 11464,
+          "production_tonnes": 10911
+        },
+        "2023": {
+          "area_ha": 13596,
+          "production_tonnes": 12393
+        }
+      }
+    },
+    "004": {
+      "county": "Tana River",
+      "years": {
+        "2019": {
+          "area_ha": 5311,
+          "production_tonnes": 4471
+        },
+        "2020": {
+          "area_ha": 5666,
+          "production_tonnes": 8222
+        },
+        "2021": {
+          "area_ha": 4251,
+          "production_tonnes": 958
+        },
+        "2022": {
+          "area_ha": 6673,
+          "production_tonnes": 8270
+        },
+        "2023": {
+          "area_ha": 5734,
+          "production_tonnes": 5879
+        }
+      }
+    },
+    "013": {
+      "county": "Tharaka Nithi",
+      "years": {
+        "2019": {
+          "area_ha": 24436,
+          "production_tonnes": 11943
+        },
+        "2020": {
+          "area_ha": 18591,
+          "production_tonnes": 41601
+        },
+        "2021": {
+          "area_ha": 25420,
+          "production_tonnes": 30352
+        },
+        "2022": {
+          "area_ha": 23640,
+          "production_tonnes": 20702
+        },
+        "2023": {
+          "area_ha": 26617,
+          "production_tonnes": 33808
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 106549,
+          "production_tonnes": 426499
+        },
+        "2020": {
+          "area_ha": 104850,
+          "production_tonnes": 489056
+        },
+        "2021": {
+          "area_ha": 105190,
+          "production_tonnes": 400402
+        },
+        "2022": {
+          "area_ha": 95140,
+          "production_tonnes": 340542
+        },
+        "2023": {
+          "area_ha": 125065,
+          "production_tonnes": 448011
+        }
+      }
+    },
+    "023": {
+      "county": "Turkana",
+      "years": {
+        "2019": {
+          "area_ha": 8931,
+          "production_tonnes": 5689
+        },
+        "2020": {
+          "area_ha": 2475,
+          "production_tonnes": 2582
+        },
+        "2021": {
+          "area_ha": 1295,
+          "production_tonnes": 1154
+        },
+        "2022": {
+          "area_ha": 3408,
+          "production_tonnes": 453
+        },
+        "2023": {
+          "area_ha": 1750,
+          "production_tonnes": 1331
+        }
+      }
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "years": {
+        "2019": {
+          "area_ha": 100081,
+          "production_tonnes": 324366
+        },
+        "2020": {
+          "area_ha": 106999,
+          "production_tonnes": 456574
+        },
+        "2021": {
+          "area_ha": 104645,
+          "production_tonnes": 385400
+        },
+        "2022": {
+          "area_ha": 102820,
+          "production_tonnes": 360454
+        },
+        "2023": {
+          "area_ha": 117923,
+          "production_tonnes": 476538
+        }
+      }
+    },
+    "038": {
+      "county": "Vihiga",
+      "years": {
+        "2019": {
+          "area_ha": 28560,
+          "production_tonnes": 38208
+        },
+        "2020": {
+          "area_ha": 25134,
+          "production_tonnes": 30566
+        },
+        "2021": {
+          "area_ha": 22340,
+          "production_tonnes": 24191
+        },
+        "2022": {
+          "area_ha": 26142,
+          "production_tonnes": 25376
+        },
+        "2023": {
+          "area_ha": 24921,
+          "production_tonnes": 29659
+        }
+      }
+    },
+    "008": {
+      "county": "Wajir",
+      "years": {
+        "2019": {
+          "area_ha": 306,
+          "production_tonnes": 225
+        },
+        "2020": {
+          "area_ha": 98,
+          "production_tonnes": 39
+        },
+        "2021": {
+          "area_ha": 54,
+          "production_tonnes": 19
+        },
+        "2022": {
+          "area_ha": 72,
+          "production_tonnes": 25
+        },
+        "2023": {
+          "area_ha": 132,
+          "production_tonnes": 34
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 36720,
+          "production_tonnes": 82849
+        },
+        "2020": {
+          "area_ha": 32354,
+          "production_tonnes": 23400
+        },
+        "2021": {
+          "area_ha": 34911,
+          "production_tonnes": 53193
+        },
+        "2022": {
+          "area_ha": 34780,
+          "production_tonnes": 52735
+        },
+        "2023": {
+          "area_ha": 49097,
+          "production_tonnes": 96010
+        }
+      }
+    }
+  },
+  "sorghum": {
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 1028,
+          "production_tonnes": 1209
+        },
+        "2020": {
+          "area_ha": 1467,
+          "production_tonnes": 2261
+        },
+        "2021": {
+          "area_ha": 1448,
+          "production_tonnes": 562
+        },
+        "2022": {
+          "area_ha": 1590,
+          "production_tonnes": 557
+        },
+        "2023": {
+          "area_ha": 1666,
+          "production_tonnes": 1822
+        }
+      }
+    },
+    "036": {
+      "county": "Bomet",
+      "years": {
+        "2019": {
+          "area_ha": 1535,
+          "production_tonnes": 2959
+        },
+        "2020": {
+          "area_ha": 2165,
+          "production_tonnes": 4920
+        },
+        "2021": {
+          "area_ha": 2046,
+          "production_tonnes": 4245
+        },
+        "2022": {
+          "area_ha": 1777,
+          "production_tonnes": 2138
+        },
+        "2023": {
+          "area_ha": 734,
+          "production_tonnes": 1148
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 532,
+          "production_tonnes": 800
+        },
+        "2020": {
+          "area_ha": 599,
+          "production_tonnes": 916
+        },
+        "2021": {
+          "area_ha": 510,
+          "production_tonnes": 765
+        },
+        "2022": {
+          "area_ha": 516,
+          "production_tonnes": 631
+        },
+        "2023": {
+          "area_ha": 488,
+          "production_tonnes": 762
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 10318,
+          "production_tonnes": 14996
+        },
+        "2020": {
+          "area_ha": 9574,
+          "production_tonnes": 11060
+        },
+        "2021": {
+          "area_ha": 8865,
+          "production_tonnes": 5984
+        },
+        "2022": {
+          "area_ha": 5044,
+          "production_tonnes": 5079
+        },
+        "2023": {
+          "area_ha": 5392,
+          "production_tonnes": 7710
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 7043,
+          "production_tonnes": 8375
+        },
+        "2020": {
+          "area_ha": 6425,
+          "production_tonnes": 3358
+        },
+        "2021": {
+          "area_ha": 5138,
+          "production_tonnes": 1389
+        },
+        "2022": {
+          "area_ha": 3741,
+          "production_tonnes": 1629
+        },
+        "2023": {
+          "area_ha": 3857,
+          "production_tonnes": 6491
+        }
+      }
+    },
+    "007": {
+      "county": "Garissa",
+      "years": {
+        "2019": {
+          "area_ha": 49,
+          "production_tonnes": 34
+        },
+        "2020": {
+          "area_ha": 81,
+          "production_tonnes": 196
+        },
+        "2021": {
+          "area_ha": 69,
+          "production_tonnes": 71
+        },
+        "2022": {
+          "area_ha": 53,
+          "production_tonnes": 47
+        },
+        "2023": {
+          "area_ha": 130,
+          "production_tonnes": 111
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 26503,
+          "production_tonnes": 27243
+        },
+        "2020": {
+          "area_ha": 25377,
+          "production_tonnes": 26489
+        },
+        "2021": {
+          "area_ha": 20466,
+          "production_tonnes": 22691
+        },
+        "2022": {
+          "area_ha": 32585,
+          "production_tonnes": 20965
+        },
+        "2023": {
+          "area_ha": 24740,
+          "production_tonnes": 28042
+        }
+      }
+    },
+    "011": {
+      "county": "Isiolo",
+      "years": {
+        "2019": {
+          "area_ha": 37,
+          "production_tonnes": 7
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 6,
+          "production_tonnes": 6
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2023": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 10,
+          "production_tonnes": 9
+        },
+        "2020": {
+          "area_ha": 10,
+          "production_tonnes": 9
+        },
+        "2021": {
+          "area_ha": 15,
+          "production_tonnes": 22
+        },
+        "2022": {
+          "area_ha": 9,
+          "production_tonnes": 5
+        },
+        "2023": {
+          "area_ha": 2,
+          "production_tonnes": 2
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 494,
+          "production_tonnes": 618
+        },
+        "2020": {
+          "area_ha": 387,
+          "production_tonnes": 505
+        },
+        "2021": {
+          "area_ha": 656,
+          "production_tonnes": 755
+        },
+        "2022": {
+          "area_ha": 669,
+          "production_tonnes": 446
+        },
+        "2023": {
+          "area_ha": 448,
+          "production_tonnes": 575
+        }
+      }
+    },
+    "035": {
+      "county": "Kericho",
+      "years": {
+        "2019": {
+          "area_ha": 675,
+          "production_tonnes": 1215
+        },
+        "2020": {
+          "area_ha": 735,
+          "production_tonnes": 1440
+        },
+        "2021": {
+          "area_ha": 764,
+          "production_tonnes": 1375
+        },
+        "2022": {
+          "area_ha": 954,
+          "production_tonnes": 1288
+        },
+        "2023": {
+          "area_ha": 985,
+          "production_tonnes": 1064
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 100,
+          "production_tonnes": 59
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2023": {
+          "area_ha": 28,
+          "production_tonnes": 25
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 408,
+          "production_tonnes": 580
+        },
+        "2020": {
+          "area_ha": 403,
+          "production_tonnes": 76
+        },
+        "2021": {
+          "area_ha": 391,
+          "production_tonnes": 112
+        },
+        "2022": {
+          "area_ha": 372,
+          "production_tonnes": 42
+        },
+        "2023": {
+          "area_ha": 243,
+          "production_tonnes": 45
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 88,
+          "production_tonnes": 59
+        },
+        "2020": {
+          "area_ha": 93,
+          "production_tonnes": 108
+        },
+        "2021": {
+          "area_ha": 86,
+          "production_tonnes": 71
+        },
+        "2022": {
+          "area_ha": 73,
+          "production_tonnes": 25
+        },
+        "2023": {
+          "area_ha": 110,
+          "production_tonnes": 149
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 146,
+          "production_tonnes": 152
+        },
+        "2020": {
+          "area_ha": 98,
+          "production_tonnes": 80
+        },
+        "2021": {
+          "area_ha": 94,
+          "production_tonnes": 160
+        },
+        "2022": {
+          "area_ha": 85,
+          "production_tonnes": 67
+        },
+        "2023": {
+          "area_ha": 117,
+          "production_tonnes": 98
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 22540,
+          "production_tonnes": 21800
+        },
+        "2020": {
+          "area_ha": 20740,
+          "production_tonnes": 22974
+        },
+        "2021": {
+          "area_ha": 20800,
+          "production_tonnes": 19742
+        },
+        "2022": {
+          "area_ha": 16460,
+          "production_tonnes": 11851
+        },
+        "2023": {
+          "area_ha": 21500,
+          "production_tonnes": 26946
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 70384,
+          "production_tonnes": 125000
+        },
+        "2020": {
+          "area_ha": 67872,
+          "production_tonnes": 162004
+        },
+        "2021": {
+          "area_ha": 70509,
+          "production_tonnes": 20494
+        },
+        "2022": {
+          "area_ha": 66391,
+          "production_tonnes": 19479
+        },
+        "2023": {
+          "area_ha": 68755,
+          "production_tonnes": 37325
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 1226,
+          "production_tonnes": 1800
+        },
+        "2020": {
+          "area_ha": 718,
+          "production_tonnes": 574
+        },
+        "2021": {
+          "area_ha": 718,
+          "production_tonnes": 1026
+        },
+        "2022": {
+          "area_ha": 50,
+          "production_tonnes": 23
+        },
+        "2023": {
+          "area_ha": 308,
+          "production_tonnes": 190
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 572,
+          "production_tonnes": 777
+        },
+        "2020": {
+          "area_ha": 800,
+          "production_tonnes": 1663
+        },
+        "2021": {
+          "area_ha": 30,
+          "production_tonnes": 34
+        },
+        "2022": {
+          "area_ha": 950,
+          "production_tonnes": 960
+        },
+        "2023": {
+          "area_ha": 2004,
+          "production_tonnes": 2839
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 10952,
+          "production_tonnes": 8584
+        },
+        "2020": {
+          "area_ha": 9682,
+          "production_tonnes": 4548
+        },
+        "2021": {
+          "area_ha": 8095,
+          "production_tonnes": 5053
+        },
+        "2022": {
+          "area_ha": 9238,
+          "production_tonnes": 6008
+        },
+        "2023": {
+          "area_ha": 5456,
+          "production_tonnes": 2010
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 10776,
+          "production_tonnes": 11380
+        },
+        "2020": {
+          "area_ha": 8495,
+          "production_tonnes": 8153
+        },
+        "2021": {
+          "area_ha": 8256,
+          "production_tonnes": 5175
+        },
+        "2022": {
+          "area_ha": 7582,
+          "production_tonnes": 4725
+        },
+        "2023": {
+          "area_ha": 7113,
+          "production_tonnes": 2532
+        }
+      }
+    },
+    "009": {
+      "county": "Mandera",
+      "years": {
+        "2019": {
+          "area_ha": 937,
+          "production_tonnes": 499
+        },
+        "2020": {
+          "area_ha": 1255,
+          "production_tonnes": 738
+        },
+        "2021": {
+          "area_ha": 1204,
+          "production_tonnes": 786
+        },
+        "2022": {
+          "area_ha": 869,
+          "production_tonnes": 616
+        },
+        "2023": {
+          "area_ha": 1345,
+          "production_tonnes": 1035
+        }
+      }
+    },
+    "010": {
+      "county": "Marsabit",
+      "years": {
+        "2019": {
+          "area_ha": 50,
+          "production_tonnes": 16
+        },
+        "2020": {
+          "area_ha": 69,
+          "production_tonnes": 17
+        },
+        "2021": {
+          "area_ha": 69,
+          "production_tonnes": 11
+        },
+        "2022": {
+          "area_ha": 76,
+          "production_tonnes": 3
+        },
+        "2023": {
+          "area_ha": 106,
+          "production_tonnes": 140
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 12918,
+          "production_tonnes": 9970
+        },
+        "2020": {
+          "area_ha": 10519,
+          "production_tonnes": 11903
+        },
+        "2021": {
+          "area_ha": 9368,
+          "production_tonnes": 7752
+        },
+        "2022": {
+          "area_ha": 9603,
+          "production_tonnes": 7978
+        },
+        "2023": {
+          "area_ha": 10897,
+          "production_tonnes": 34340
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 11355,
+          "production_tonnes": 9080
+        },
+        "2020": {
+          "area_ha": 7034,
+          "production_tonnes": 4936
+        },
+        "2021": {
+          "area_ha": 4381,
+          "production_tonnes": 3538
+        },
+        "2022": {
+          "area_ha": 4514,
+          "production_tonnes": 3374
+        },
+        "2023": {
+          "area_ha": 5034,
+          "production_tonnes": 3922
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 131,
+          "production_tonnes": 117
+        },
+        "2020": {
+          "area_ha": 164,
+          "production_tonnes": 107
+        },
+        "2021": {
+          "area_ha": 223,
+          "production_tonnes": 189
+        },
+        "2022": {
+          "area_ha": 126,
+          "production_tonnes": 79
+        },
+        "2023": {
+          "area_ha": 203,
+          "production_tonnes": 143
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 7,
+          "production_tonnes": 6
+        },
+        "2020": {
+          "area_ha": 5,
+          "production_tonnes": 3
+        },
+        "2021": {
+          "area_ha": 7,
+          "production_tonnes": 16
+        },
+        "2022": {
+          "area_ha": 4,
+          "production_tonnes": 2
+        },
+        "2023": {
+          "area_ha": 5,
+          "production_tonnes": 4
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 806,
+          "production_tonnes": 1486
+        },
+        "2020": {
+          "area_ha": 713,
+          "production_tonnes": 1054
+        },
+        "2021": {
+          "area_ha": 560,
+          "production_tonnes": 858
+        },
+        "2022": {
+          "area_ha": 480,
+          "production_tonnes": 602
+        },
+        "2023": {
+          "area_ha": 559,
+          "production_tonnes": 856
+        }
+      }
+    },
+    "029": {
+      "county": "Nandi",
+      "years": {
+        "2019": {
+          "area_ha": 214,
+          "production_tonnes": 340
+        },
+        "2020": {
+          "area_ha": 140,
+          "production_tonnes": 303
+        },
+        "2021": {
+          "area_ha": 127,
+          "production_tonnes": 223
+        },
+        "2022": {
+          "area_ha": 162,
+          "production_tonnes": 269
+        },
+        "2023": {
+          "area_ha": 463,
+          "production_tonnes": 760
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 898,
+          "production_tonnes": 1431
+        },
+        "2020": {
+          "area_ha": 843,
+          "production_tonnes": 1143
+        },
+        "2021": {
+          "area_ha": 1525,
+          "production_tonnes": 879
+        },
+        "2022": {
+          "area_ha": 1044,
+          "production_tonnes": 1160
+        },
+        "2023": {
+          "area_ha": 1486,
+          "production_tonnes": 2391
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 81,
+          "production_tonnes": 59
+        },
+        "2020": {
+          "area_ha": 44,
+          "production_tonnes": 47
+        },
+        "2021": {
+          "area_ha": 39,
+          "production_tonnes": 45
+        },
+        "2022": {
+          "area_ha": 45,
+          "production_tonnes": 38
+        },
+        "2023": {
+          "area_ha": 65,
+          "production_tonnes": 45
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 8,
+          "production_tonnes": 9
+        },
+        "2020": {
+          "area_ha": 8,
+          "production_tonnes": 5
+        },
+        "2021": {
+          "area_ha": 8,
+          "production_tonnes": 5
+        },
+        "2022": {
+          "area_ha": 5,
+          "production_tonnes": 2
+        },
+        "2023": {
+          "area_ha": 5,
+          "production_tonnes": 2
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 15634,
+          "production_tonnes": 16288
+        },
+        "2020": {
+          "area_ha": 16019,
+          "production_tonnes": 14925
+        },
+        "2021": {
+          "area_ha": 15999,
+          "production_tonnes": 15555
+        },
+        "2022": {
+          "area_ha": 14643,
+          "production_tonnes": 15183
+        },
+        "2023": {
+          "area_ha": 15046,
+          "production_tonnes": 14876
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 2435,
+          "production_tonnes": 3972
+        },
+        "2020": {
+          "area_ha": 2071,
+          "production_tonnes": 3327
+        },
+        "2021": {
+          "area_ha": 1446,
+          "production_tonnes": 987
+        },
+        "2022": {
+          "area_ha": 1368,
+          "production_tonnes": 849
+        },
+        "2023": {
+          "area_ha": 1991,
+          "production_tonnes": 1193
+        }
+      }
+    },
+    "013": {
+      "county": "Tharaka Nithi",
+      "years": {
+        "2019": {
+          "area_ha": 19460,
+          "production_tonnes": 12241
+        },
+        "2020": {
+          "area_ha": 18097,
+          "production_tonnes": 11972
+        },
+        "2021": {
+          "area_ha": 19127,
+          "production_tonnes": 12337
+        },
+        "2022": {
+          "area_ha": 18827,
+          "production_tonnes": 11337
+        },
+        "2023": {
+          "area_ha": 18843,
+          "production_tonnes": 11066
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 307,
+          "production_tonnes": 450
+        },
+        "2020": {
+          "area_ha": 287,
+          "production_tonnes": 386
+        },
+        "2021": {
+          "area_ha": 273,
+          "production_tonnes": 382
+        },
+        "2022": {
+          "area_ha": 315,
+          "production_tonnes": 314
+        },
+        "2023": {
+          "area_ha": 491,
+          "production_tonnes": 988
+        }
+      }
+    },
+    "023": {
+      "county": "Turkana",
+      "years": {
+        "2019": {
+          "area_ha": 5682,
+          "production_tonnes": 3500
+        },
+        "2020": {
+          "area_ha": 5520,
+          "production_tonnes": 6736
+        },
+        "2021": {
+          "area_ha": 2580,
+          "production_tonnes": 3812
+        },
+        "2022": {
+          "area_ha": 5108,
+          "production_tonnes": 922
+        },
+        "2023": {
+          "area_ha": 4843,
+          "production_tonnes": 3951
+        }
+      }
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "years": {
+        "2019": {
+          "area_ha": 83,
+          "production_tonnes": 159
+        },
+        "2020": {
+          "area_ha": 82,
+          "production_tonnes": 59
+        },
+        "2021": {
+          "area_ha": 75,
+          "production_tonnes": 176
+        },
+        "2022": {
+          "area_ha": 96,
+          "production_tonnes": 99
+        },
+        "2023": {
+          "area_ha": 89,
+          "production_tonnes": 217
+        }
+      }
+    },
+    "038": {
+      "county": "Vihiga",
+      "years": {
+        "2019": {
+          "area_ha": 170,
+          "production_tonnes": 285
+        },
+        "2020": {
+          "area_ha": 136,
+          "production_tonnes": 228
+        },
+        "2021": {
+          "area_ha": 162,
+          "production_tonnes": 121
+        },
+        "2022": {
+          "area_ha": 168,
+          "production_tonnes": 103
+        },
+        "2023": {
+          "area_ha": 193,
+          "production_tonnes": 219
+        }
+      }
+    },
+    "008": {
+      "county": "Wajir",
+      "years": {
+        "2019": {
+          "area_ha": 327,
+          "production_tonnes": 497
+        },
+        "2020": {
+          "area_ha": 442,
+          "production_tonnes": 199
+        },
+        "2021": {
+          "area_ha": 412,
+          "production_tonnes": 143
+        },
+        "2022": {
+          "area_ha": 279,
+          "production_tonnes": 346
+        },
+        "2023": {
+          "area_ha": 380,
+          "production_tonnes": 324
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 436,
+          "production_tonnes": 654
+        },
+        "2020": {
+          "area_ha": 162,
+          "production_tonnes": 221
+        },
+        "2021": {
+          "area_ha": 331,
+          "production_tonnes": 431
+        },
+        "2022": {
+          "area_ha": 278,
+          "production_tonnes": 245
+        },
+        "2023": {
+          "area_ha": 301,
+          "production_tonnes": 348
+        }
+      }
+    }
+  },
+  "finger_millet": {
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 6607,
+          "production_tonnes": 4330
+        },
+        "2020": {
+          "area_ha": 6279,
+          "production_tonnes": 5347
+        },
+        "2021": {
+          "area_ha": 5789,
+          "production_tonnes": 4218
+        },
+        "2022": {
+          "area_ha": 6032,
+          "production_tonnes": 5214
+        },
+        "2023": {
+          "area_ha": 6480,
+          "production_tonnes": 5995
+        }
+      }
+    },
+    "036": {
+      "county": "Bomet",
+      "years": {
+        "2019": {
+          "area_ha": 6752,
+          "production_tonnes": 3097
+        },
+        "2020": {
+          "area_ha": 4802,
+          "production_tonnes": 3435
+        },
+        "2021": {
+          "area_ha": 4170,
+          "production_tonnes": 3321
+        },
+        "2022": {
+          "area_ha": 5241,
+          "production_tonnes": 3277
+        },
+        "2023": {
+          "area_ha": 5822,
+          "production_tonnes": 3314
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 910,
+          "production_tonnes": 967
+        },
+        "2020": {
+          "area_ha": 943,
+          "production_tonnes": 1060
+        },
+        "2021": {
+          "area_ha": 962,
+          "production_tonnes": 1047
+        },
+        "2022": {
+          "area_ha": 940,
+          "production_tonnes": 1034
+        },
+        "2023": {
+          "area_ha": 975,
+          "production_tonnes": 1414
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 2881,
+          "production_tonnes": 2593
+        },
+        "2020": {
+          "area_ha": 3144,
+          "production_tonnes": 2365
+        },
+        "2021": {
+          "area_ha": 3356,
+          "production_tonnes": 3828
+        },
+        "2022": {
+          "area_ha": 3328,
+          "production_tonnes": 2618
+        },
+        "2023": {
+          "area_ha": 3334,
+          "production_tonnes": 2701
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 96,
+          "production_tonnes": 44
+        },
+        "2020": {
+          "area_ha": 40,
+          "production_tonnes": 17
+        },
+        "2021": {
+          "area_ha": 4,
+          "production_tonnes": 2
+        },
+        "2022": {
+          "area_ha": 4,
+          "production_tonnes": 2
+        },
+        "2023": {
+          "area_ha": 4,
+          "production_tonnes": 2
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 10,
+          "production_tonnes": 2
+        },
+        "2020": {
+          "area_ha": 10,
+          "production_tonnes": 2
+        },
+        "2021": {
+          "area_ha": 9,
+          "production_tonnes": 4
+        },
+        "2022": {
+          "area_ha": 9,
+          "production_tonnes": 3
+        },
+        "2023": {
+          "area_ha": 15,
+          "production_tonnes": 15
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 384,
+          "production_tonnes": 328
+        },
+        "2020": {
+          "area_ha": 379,
+          "production_tonnes": 319
+        },
+        "2021": {
+          "area_ha": 416,
+          "production_tonnes": 177
+        },
+        "2022": {
+          "area_ha": 457,
+          "production_tonnes": 245
+        },
+        "2023": {
+          "area_ha": 291,
+          "production_tonnes": 189
+        }
+      }
+    },
+    "035": {
+      "county": "Kericho",
+      "years": {
+        "2019": {
+          "area_ha": 409,
+          "production_tonnes": 368
+        },
+        "2020": {
+          "area_ha": 449,
+          "production_tonnes": 485
+        },
+        "2021": {
+          "area_ha": 539,
+          "production_tonnes": 510
+        },
+        "2022": {
+          "area_ha": 745,
+          "production_tonnes": 671
+        },
+        "2023": {
+          "area_ha": 493,
+          "production_tonnes": 799
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 13,
+          "production_tonnes": 5
+        },
+        "2020": {
+          "area_ha": 13,
+          "production_tonnes": 7
+        },
+        "2021": {
+          "area_ha": 33,
+          "production_tonnes": 23
+        },
+        "2022": {
+          "area_ha": 56,
+          "production_tonnes": 19
+        },
+        "2023": {
+          "area_ha": 60,
+          "production_tonnes": 98
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 10520,
+          "production_tonnes": 8686
+        },
+        "2020": {
+          "area_ha": 8547,
+          "production_tonnes": 7053
+        },
+        "2021": {
+          "area_ha": 8241,
+          "production_tonnes": 6902
+        },
+        "2022": {
+          "area_ha": 4067,
+          "production_tonnes": 2404
+        },
+        "2023": {
+          "area_ha": 7576,
+          "production_tonnes": 5835
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 97,
+          "production_tonnes": 73
+        },
+        "2020": {
+          "area_ha": 67,
+          "production_tonnes": 45
+        },
+        "2021": {
+          "area_ha": 68,
+          "production_tonnes": 61
+        },
+        "2022": {
+          "area_ha": 64,
+          "production_tonnes": 20
+        },
+        "2023": {
+          "area_ha": 83,
+          "production_tonnes": 34
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 4,
+          "production_tonnes": 3
+        },
+        "2020": {
+          "area_ha": 4,
+          "production_tonnes": 3
+        },
+        "2021": {
+          "area_ha": 6,
+          "production_tonnes": 4
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2023": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        }
+      }
+    },
+    "031": {
+      "county": "Laikipia",
+      "years": {
+        "2019": {
+          "area_ha": 50,
+          "production_tonnes": 69
+        },
+        "2020": {
+          "area_ha": 14,
+          "production_tonnes": 10
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2023": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 535,
+          "production_tonnes": 478
+        },
+        "2020": {
+          "area_ha": 725,
+          "production_tonnes": 775
+        },
+        "2021": {
+          "area_ha": 578,
+          "production_tonnes": 575
+        },
+        "2022": {
+          "area_ha": 595,
+          "production_tonnes": 530
+        },
+        "2023": {
+          "area_ha": 563,
+          "production_tonnes": 535
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 343,
+          "production_tonnes": 53
+        },
+        "2020": {
+          "area_ha": 338,
+          "production_tonnes": 160
+        },
+        "2021": {
+          "area_ha": 1175,
+          "production_tonnes": 264
+        },
+        "2022": {
+          "area_ha": 148,
+          "production_tonnes": 148
+        },
+        "2023": {
+          "area_ha": 249,
+          "production_tonnes": 170
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 1708,
+          "production_tonnes": 1040
+        },
+        "2020": {
+          "area_ha": 2010,
+          "production_tonnes": 1198
+        },
+        "2021": {
+          "area_ha": 979,
+          "production_tonnes": 557
+        },
+        "2022": {
+          "area_ha": 320,
+          "production_tonnes": 64
+        },
+        "2023": {
+          "area_ha": 108,
+          "production_tonnes": 97
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 5434,
+          "production_tonnes": 8151
+        },
+        "2020": {
+          "area_ha": 5456,
+          "production_tonnes": 7486
+        },
+        "2021": {
+          "area_ha": 5605,
+          "production_tonnes": 2977
+        },
+        "2022": {
+          "area_ha": 5114,
+          "production_tonnes": 1739
+        },
+        "2023": {
+          "area_ha": 5881,
+          "production_tonnes": 2941
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 1264,
+          "production_tonnes": 1148
+        },
+        "2020": {
+          "area_ha": 637,
+          "production_tonnes": 410
+        },
+        "2021": {
+          "area_ha": 937,
+          "production_tonnes": 1114
+        },
+        "2022": {
+          "area_ha": 840,
+          "production_tonnes": 949
+        },
+        "2023": {
+          "area_ha": 932,
+          "production_tonnes": 1186
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 671,
+          "production_tonnes": 1051
+        },
+        "2020": {
+          "area_ha": 461,
+          "production_tonnes": 587
+        },
+        "2021": {
+          "area_ha": 432,
+          "production_tonnes": 568
+        },
+        "2022": {
+          "area_ha": 521,
+          "production_tonnes": 521
+        },
+        "2023": {
+          "area_ha": 590,
+          "production_tonnes": 809
+        }
+      }
+    },
+    "029": {
+      "county": "Nandi",
+      "years": {
+        "2019": {
+          "area_ha": 203,
+          "production_tonnes": 233
+        },
+        "2020": {
+          "area_ha": 144,
+          "production_tonnes": 210
+        },
+        "2021": {
+          "area_ha": 102,
+          "production_tonnes": 127
+        },
+        "2022": {
+          "area_ha": 132,
+          "production_tonnes": 146
+        },
+        "2023": {
+          "area_ha": 157,
+          "production_tonnes": 251
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 1134,
+          "production_tonnes": 1178
+        },
+        "2020": {
+          "area_ha": 514,
+          "production_tonnes": 622
+        },
+        "2021": {
+          "area_ha": 1197,
+          "production_tonnes": 1348
+        },
+        "2022": {
+          "area_ha": 992,
+          "production_tonnes": 1210
+        },
+        "2023": {
+          "area_ha": 1014,
+          "production_tonnes": 1135
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 9437,
+          "production_tonnes": 6935
+        },
+        "2020": {
+          "area_ha": 8618,
+          "production_tonnes": 7260
+        },
+        "2021": {
+          "area_ha": 9112,
+          "production_tonnes": 6023
+        },
+        "2022": {
+          "area_ha": 9341,
+          "production_tonnes": 6058
+        },
+        "2023": {
+          "area_ha": 9534,
+          "production_tonnes": 6613
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 346,
+          "production_tonnes": 165
+        },
+        "2020": {
+          "area_ha": 334,
+          "production_tonnes": 186
+        },
+        "2021": {
+          "area_ha": 76,
+          "production_tonnes": 63
+        },
+        "2022": {
+          "area_ha": 72,
+          "production_tonnes": 52
+        },
+        "2023": {
+          "area_ha": 98,
+          "production_tonnes": 74
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 744,
+          "production_tonnes": 1125
+        },
+        "2020": {
+          "area_ha": 484,
+          "production_tonnes": 822
+        },
+        "2021": {
+          "area_ha": 533,
+          "production_tonnes": 836
+        },
+        "2022": {
+          "area_ha": 586,
+          "production_tonnes": 659
+        },
+        "2023": {
+          "area_ha": 676,
+          "production_tonnes": 1193
+        }
+      }
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "years": {
+        "2019": {
+          "area_ha": 328,
+          "production_tonnes": 488
+        },
+        "2020": {
+          "area_ha": 380,
+          "production_tonnes": 695
+        },
+        "2021": {
+          "area_ha": 271,
+          "production_tonnes": 483
+        },
+        "2022": {
+          "area_ha": 279,
+          "production_tonnes": 298
+        },
+        "2023": {
+          "area_ha": 240,
+          "production_tonnes": 420
+        }
+      }
+    },
+    "038": {
+      "county": "Vihiga",
+      "years": {
+        "2019": {
+          "area_ha": 39,
+          "production_tonnes": 40
+        },
+        "2020": {
+          "area_ha": 36,
+          "production_tonnes": 21
+        },
+        "2021": {
+          "area_ha": 35,
+          "production_tonnes": 27
+        },
+        "2022": {
+          "area_ha": 30,
+          "production_tonnes": 20
+        },
+        "2023": {
+          "area_ha": 20,
+          "production_tonnes": 15
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 770,
+          "production_tonnes": 793
+        },
+        "2020": {
+          "area_ha": 110,
+          "production_tonnes": 35
+        },
+        "2021": {
+          "area_ha": 430,
+          "production_tonnes": 380
+        },
+        "2022": {
+          "area_ha": 273,
+          "production_tonnes": 208
+        },
+        "2023": {
+          "area_ha": 451,
+          "production_tonnes": 550
+        }
+      }
+    }
+  },
+  "pearl_millet": {
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 6441,
+          "production_tonnes": 3706
+        },
+        "2020": {
+          "area_ha": 5736,
+          "production_tonnes": 2547
+        },
+        "2021": {
+          "area_ha": 5900,
+          "production_tonnes": 481
+        },
+        "2022": {
+          "area_ha": 5847,
+          "production_tonnes": 1752
+        },
+        "2023": {
+          "area_ha": 6627,
+          "production_tonnes": 9557
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 36277,
+          "production_tonnes": 65900
+        },
+        "2020": {
+          "area_ha": 41801,
+          "production_tonnes": 92157
+        },
+        "2021": {
+          "area_ha": 53543,
+          "production_tonnes": 13275
+        },
+        "2022": {
+          "area_ha": 46332,
+          "production_tonnes": 23512
+        },
+        "2023": {
+          "area_ha": 49670,
+          "production_tonnes": 22292
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 29,
+          "production_tonnes": 6
+        },
+        "2023": {
+          "area_ha": 139,
+          "production_tonnes": 53
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 5434,
+          "production_tonnes": 8151
+        },
+        "2020": {
+          "area_ha": 4457,
+          "production_tonnes": 2345
+        },
+        "2021": {
+          "area_ha": 4165,
+          "production_tonnes": 4518
+        },
+        "2022": {
+          "area_ha": 3857,
+          "production_tonnes": 1843
+        },
+        "2023": {
+          "area_ha": 8016,
+          "production_tonnes": 7672
+        }
+      }
+    }
+  },
+  "dry_beans": {
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 45977,
+          "production_tonnes": 36575
+        },
+        "2020": {
+          "area_ha": 39555,
+          "production_tonnes": 38884
+        },
+        "2021": {
+          "area_ha": 61027,
+          "production_tonnes": 42148
+        },
+        "2022": {
+          "area_ha": 76260,
+          "production_tonnes": 94741
+        },
+        "2023": {
+          "area_ha": 50835,
+          "production_tonnes": 99926
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 98235,
+          "production_tonnes": 36025
+        },
+        "2020": {
+          "area_ha": 80783,
+          "production_tonnes": 43593
+        },
+        "2021": {
+          "area_ha": 81119,
+          "production_tonnes": 51031
+        },
+        "2022": {
+          "area_ha": 76210,
+          "production_tonnes": 46847
+        },
+        "2023": {
+          "area_ha": 131624,
+          "production_tonnes": 54244
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 64880,
+          "production_tonnes": 30123
+        },
+        "2020": {
+          "area_ha": 73015,
+          "production_tonnes": 32341
+        },
+        "2021": {
+          "area_ha": 78628,
+          "production_tonnes": 28788
+        },
+        "2022": {
+          "area_ha": 89222,
+          "production_tonnes": 15346
+        },
+        "2023": {
+          "area_ha": 89098,
+          "production_tonnes": 53826
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 62428,
+          "production_tonnes": 25202
+        },
+        "2020": {
+          "area_ha": 54893,
+          "production_tonnes": 25061
+        },
+        "2021": {
+          "area_ha": 52418,
+          "production_tonnes": 18868
+        },
+        "2022": {
+          "area_ha": 57650,
+          "production_tonnes": 51734
+        },
+        "2023": {
+          "area_ha": 61462,
+          "production_tonnes": 47842
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 78930,
+          "production_tonnes": 56775
+        },
+        "2020": {
+          "area_ha": 78644,
+          "production_tonnes": 51186
+        },
+        "2021": {
+          "area_ha": 87218,
+          "production_tonnes": 59962
+        },
+        "2022": {
+          "area_ha": 87724,
+          "production_tonnes": 49948
+        },
+        "2023": {
+          "area_ha": 63445,
+          "production_tonnes": 45073
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 48121,
+          "production_tonnes": 34728
+        },
+        "2020": {
+          "area_ha": 44951,
+          "production_tonnes": 28789
+        },
+        "2021": {
+          "area_ha": 49599,
+          "production_tonnes": 44813
+        },
+        "2022": {
+          "area_ha": 52813,
+          "production_tonnes": 39352
+        },
+        "2023": {
+          "area_ha": 48245,
+          "production_tonnes": 44773
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 60653,
+          "production_tonnes": 34869
+        },
+        "2020": {
+          "area_ha": 51851,
+          "production_tonnes": 27031
+        },
+        "2021": {
+          "area_ha": 65341,
+          "production_tonnes": 31320
+        },
+        "2022": {
+          "area_ha": 72882,
+          "production_tonnes": 31120
+        },
+        "2023": {
+          "area_ha": 49279,
+          "production_tonnes": 43540
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 49621,
+          "production_tonnes": 31812
+        },
+        "2020": {
+          "area_ha": 49821,
+          "production_tonnes": 43846
+        },
+        "2021": {
+          "area_ha": 2370,
+          "production_tonnes": 1576
+        },
+        "2022": {
+          "area_ha": 49930,
+          "production_tonnes": 24286
+        },
+        "2023": {
+          "area_ha": 47957,
+          "production_tonnes": 42525
+        }
+      }
+    },
+    "035": {
+      "county": "Kericho",
+      "years": {
+        "2019": {
+          "area_ha": 17528,
+          "production_tonnes": 14935
+        },
+        "2020": {
+          "area_ha": 18492,
+          "production_tonnes": 11812
+        },
+        "2021": {
+          "area_ha": 18222,
+          "production_tonnes": 20482
+        },
+        "2022": {
+          "area_ha": 22151,
+          "production_tonnes": 21815
+        },
+        "2023": {
+          "area_ha": 23261,
+          "production_tonnes": 25336
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 49799,
+          "production_tonnes": 24149
+        },
+        "2020": {
+          "area_ha": 48645,
+          "production_tonnes": 28090
+        },
+        "2021": {
+          "area_ha": 47594,
+          "production_tonnes": 31199
+        },
+        "2022": {
+          "area_ha": 34104,
+          "production_tonnes": 21780
+        },
+        "2023": {
+          "area_ha": 48336,
+          "production_tonnes": 24392
+        }
+      }
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "years": {
+        "2019": {
+          "area_ha": 14668,
+          "production_tonnes": 8127
+        },
+        "2020": {
+          "area_ha": 18389,
+          "production_tonnes": 15023
+        },
+        "2021": {
+          "area_ha": 19389,
+          "production_tonnes": 14085
+        },
+        "2022": {
+          "area_ha": 17045,
+          "production_tonnes": 12600
+        },
+        "2023": {
+          "area_ha": 22430,
+          "production_tonnes": 23560
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 38880,
+          "production_tonnes": 27575
+        },
+        "2020": {
+          "area_ha": 38631,
+          "production_tonnes": 31218
+        },
+        "2021": {
+          "area_ha": 40186,
+          "production_tonnes": 24446
+        },
+        "2022": {
+          "area_ha": 49800,
+          "production_tonnes": 9960
+        },
+        "2023": {
+          "area_ha": 52656,
+          "production_tonnes": 23552
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 20470,
+          "production_tonnes": 7190
+        },
+        "2020": {
+          "area_ha": 19216,
+          "production_tonnes": 8994
+        },
+        "2021": {
+          "area_ha": 19943,
+          "production_tonnes": 6850
+        },
+        "2022": {
+          "area_ha": 24431,
+          "production_tonnes": 6790
+        },
+        "2023": {
+          "area_ha": 21816,
+          "production_tonnes": 23335
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 33575,
+          "production_tonnes": 24198
+        },
+        "2020": {
+          "area_ha": 37995,
+          "production_tonnes": 27609
+        },
+        "2021": {
+          "area_ha": 39279,
+          "production_tonnes": 28594
+        },
+        "2022": {
+          "area_ha": 33548,
+          "production_tonnes": 32630
+        },
+        "2023": {
+          "area_ha": 36199,
+          "production_tonnes": 23267
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 26243,
+          "production_tonnes": 19753
+        },
+        "2020": {
+          "area_ha": 22551,
+          "production_tonnes": 14748
+        },
+        "2021": {
+          "area_ha": 25130,
+          "production_tonnes": 10167
+        },
+        "2022": {
+          "area_ha": 26980,
+          "production_tonnes": 10873
+        },
+        "2023": {
+          "area_ha": 30755,
+          "production_tonnes": 23247
+        }
+      }
+    },
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 21020,
+          "production_tonnes": 19977
+        },
+        "2020": {
+          "area_ha": 20914,
+          "production_tonnes": 24647
+        },
+        "2021": {
+          "area_ha": 19669,
+          "production_tonnes": 16240
+        },
+        "2022": {
+          "area_ha": 23804,
+          "production_tonnes": 21616
+        },
+        "2023": {
+          "area_ha": 23677,
+          "production_tonnes": 22501
+        }
+      }
+    },
+    "029": {
+      "county": "Nandi",
+      "years": {
+        "2019": {
+          "area_ha": 32088,
+          "production_tonnes": 23179
+        },
+        "2020": {
+          "area_ha": 25116,
+          "production_tonnes": 18295
+        },
+        "2021": {
+          "area_ha": 19998,
+          "production_tonnes": 16278
+        },
+        "2022": {
+          "area_ha": 32840,
+          "production_tonnes": 27519
+        },
+        "2023": {
+          "area_ha": 30277,
+          "production_tonnes": 21830
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 48558,
+          "production_tonnes": 29696
+        },
+        "2020": {
+          "area_ha": 49900,
+          "production_tonnes": 32850
+        },
+        "2021": {
+          "area_ha": 43074,
+          "production_tonnes": 30340
+        },
+        "2022": {
+          "area_ha": 38739,
+          "production_tonnes": 25436
+        },
+        "2023": {
+          "area_ha": 28052,
+          "production_tonnes": 20308
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 15696,
+          "production_tonnes": 10992
+        },
+        "2020": {
+          "area_ha": 17261,
+          "production_tonnes": 7644
+        },
+        "2021": {
+          "area_ha": 15900,
+          "production_tonnes": 5317
+        },
+        "2022": {
+          "area_ha": 14843,
+          "production_tonnes": 4295
+        },
+        "2023": {
+          "area_ha": 25166,
+          "production_tonnes": 19962
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 46997,
+          "production_tonnes": 16606
+        },
+        "2020": {
+          "area_ha": 46011,
+          "production_tonnes": 17417
+        },
+        "2021": {
+          "area_ha": 44757,
+          "production_tonnes": 21205
+        },
+        "2022": {
+          "area_ha": 96203,
+          "production_tonnes": 19967
+        },
+        "2023": {
+          "area_ha": 46051,
+          "production_tonnes": 18186
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 21083,
+          "production_tonnes": 21412
+        },
+        "2020": {
+          "area_ha": 31065,
+          "production_tonnes": 24034
+        },
+        "2021": {
+          "area_ha": 22314,
+          "production_tonnes": 13309
+        },
+        "2022": {
+          "area_ha": 21528,
+          "production_tonnes": 16583
+        },
+        "2023": {
+          "area_ha": 23069,
+          "production_tonnes": 18090
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 33194,
+          "production_tonnes": 17197
+        },
+        "2020": {
+          "area_ha": 31942,
+          "production_tonnes": 17286
+        },
+        "2021": {
+          "area_ha": 39931,
+          "production_tonnes": 18844
+        },
+        "2022": {
+          "area_ha": 35005,
+          "production_tonnes": 16747
+        },
+        "2023": {
+          "area_ha": 36840,
+          "production_tonnes": 14100
+        }
+      }
+    },
+    "036": {
+      "county": "Bomet",
+      "years": {
+        "2019": {
+          "area_ha": 32273,
+          "production_tonnes": 42592
+        },
+        "2020": {
+          "area_ha": 30570,
+          "production_tonnes": 41923
+        },
+        "2021": {
+          "area_ha": 29255,
+          "production_tonnes": 28179
+        },
+        "2022": {
+          "area_ha": 29891,
+          "production_tonnes": 30320
+        },
+        "2023": {
+          "area_ha": 12803,
+          "production_tonnes": 12377
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 34938,
+          "production_tonnes": 33498
+        },
+        "2020": {
+          "area_ha": 32298,
+          "production_tonnes": 16044
+        },
+        "2021": {
+          "area_ha": 34320,
+          "production_tonnes": 6106
+        },
+        "2022": {
+          "area_ha": 33539,
+          "production_tonnes": 10822
+        },
+        "2023": {
+          "area_ha": 33024,
+          "production_tonnes": 10948
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 33090,
+          "production_tonnes": 23150
+        },
+        "2020": {
+          "area_ha": 31830,
+          "production_tonnes": 26574
+        },
+        "2021": {
+          "area_ha": 31435,
+          "production_tonnes": 19162
+        },
+        "2022": {
+          "area_ha": 31182,
+          "production_tonnes": 30168
+        },
+        "2023": {
+          "area_ha": 30021,
+          "production_tonnes": 10684
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 22758,
+          "production_tonnes": 13402
+        },
+        "2020": {
+          "area_ha": 20376,
+          "production_tonnes": 14143
+        },
+        "2021": {
+          "area_ha": 21360,
+          "production_tonnes": 13800
+        },
+        "2022": {
+          "area_ha": 21280,
+          "production_tonnes": 18151
+        },
+        "2023": {
+          "area_ha": 21380,
+          "production_tonnes": 10308
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 25926,
+          "production_tonnes": 19538
+        },
+        "2020": {
+          "area_ha": 26284,
+          "production_tonnes": 27700
+        },
+        "2021": {
+          "area_ha": 24911,
+          "production_tonnes": 13343
+        },
+        "2022": {
+          "area_ha": 24263,
+          "production_tonnes": 10819
+        },
+        "2023": {
+          "area_ha": 24288,
+          "production_tonnes": 10007
+        }
+      }
+    },
+    "019": {
+      "county": "Nyeri",
+      "years": {
+        "2019": {
+          "area_ha": 21675,
+          "production_tonnes": 8950
+        },
+        "2020": {
+          "area_ha": 20525,
+          "production_tonnes": 11214
+        },
+        "2021": {
+          "area_ha": 18773,
+          "production_tonnes": 7865
+        },
+        "2022": {
+          "area_ha": 16994,
+          "production_tonnes": 5378
+        },
+        "2023": {
+          "area_ha": 18340,
+          "production_tonnes": 6464
+        }
+      }
+    },
+    "031": {
+      "county": "Laikipia",
+      "years": {
+        "2019": {
+          "area_ha": 15962,
+          "production_tonnes": 11698
+        },
+        "2020": {
+          "area_ha": 14535,
+          "production_tonnes": 13331
+        },
+        "2021": {
+          "area_ha": 14935,
+          "production_tonnes": 3609
+        },
+        "2022": {
+          "area_ha": 8802,
+          "production_tonnes": 2913
+        },
+        "2023": {
+          "area_ha": 11975,
+          "production_tonnes": 6252
+        }
+      }
+    },
+    "038": {
+      "county": "Vihiga",
+      "years": {
+        "2019": {
+          "area_ha": 23680,
+          "production_tonnes": 17605
+        },
+        "2020": {
+          "area_ha": 20260,
+          "production_tonnes": 16657
+        },
+        "2021": {
+          "area_ha": 19378,
+          "production_tonnes": 12420
+        },
+        "2022": {
+          "area_ha": 19378,
+          "production_tonnes": 18308
+        },
+        "2023": {
+          "area_ha": 18918,
+          "production_tonnes": 6172
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 4817,
+          "production_tonnes": 724
+        },
+        "2020": {
+          "area_ha": 4854,
+          "production_tonnes": 842
+        },
+        "2021": {
+          "area_ha": 3244,
+          "production_tonnes": 3625
+        },
+        "2022": {
+          "area_ha": 5380,
+          "production_tonnes": 1735
+        },
+        "2023": {
+          "area_ha": 4897,
+          "production_tonnes": 4615
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 2600,
+          "production_tonnes": 1383
+        },
+        "2020": {
+          "area_ha": 2687,
+          "production_tonnes": 2224
+        },
+        "2021": {
+          "area_ha": 3481,
+          "production_tonnes": 3531
+        },
+        "2022": {
+          "area_ha": 2942,
+          "production_tonnes": 3036
+        },
+        "2023": {
+          "area_ha": 3837,
+          "production_tonnes": 3332
+        }
+      }
+    },
+    "018": {
+      "county": "Nyandarua",
+      "years": {
+        "2019": {
+          "area_ha": 6505,
+          "production_tonnes": 4174
+        },
+        "2020": {
+          "area_ha": 8822,
+          "production_tonnes": 7188
+        },
+        "2021": {
+          "area_ha": 7000,
+          "production_tonnes": 6017
+        },
+        "2022": {
+          "area_ha": 1655,
+          "production_tonnes": 1337
+        },
+        "2023": {
+          "area_ha": 5542,
+          "production_tonnes": 3183
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 308,
+          "production_tonnes": 98
+        },
+        "2020": {
+          "area_ha": 299,
+          "production_tonnes": 116
+        },
+        "2021": {
+          "area_ha": 299,
+          "production_tonnes": 116
+        },
+        "2022": {
+          "area_ha": 299,
+          "production_tonnes": 2914
+        },
+        "2023": {
+          "area_ha": 324,
+          "production_tonnes": 227
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 508,
+          "production_tonnes": 281
+        },
+        "2020": {
+          "area_ha": 518,
+          "production_tonnes": 331
+        },
+        "2021": {
+          "area_ha": 549,
+          "production_tonnes": 287
+        },
+        "2022": {
+          "area_ha": 533,
+          "production_tonnes": 232
+        },
+        "2023": {
+          "area_ha": 588,
+          "production_tonnes": 227
+        }
+      }
+    },
+    "010": {
+      "county": "Marsabit",
+      "years": {
+        "2019": {
+          "area_ha": 450,
+          "production_tonnes": 155
+        },
+        "2020": {
+          "area_ha": 521,
+          "production_tonnes": 173
+        },
+        "2021": {
+          "area_ha": 534,
+          "production_tonnes": 199
+        },
+        "2022": {
+          "area_ha": 310,
+          "production_tonnes": 3
+        },
+        "2023": {
+          "area_ha": 476,
+          "production_tonnes": 226
+        }
+      }
+    },
+    "011": {
+      "county": "Isiolo",
+      "years": {
+        "2019": {
+          "area_ha": 314,
+          "production_tonnes": 79
+        },
+        "2020": {
+          "area_ha": 90,
+          "production_tonnes": 7
+        },
+        "2021": {
+          "area_ha": 155,
+          "production_tonnes": 115
+        },
+        "2022": {
+          "area_ha": 134,
+          "production_tonnes": 74
+        },
+        "2023": {
+          "area_ha": 114,
+          "production_tonnes": 42
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 52,
+          "production_tonnes": 31
+        },
+        "2020": {
+          "area_ha": 50,
+          "production_tonnes": 18
+        },
+        "2021": {
+          "area_ha": 50,
+          "production_tonnes": 18
+        },
+        "2022": {
+          "area_ha": 58,
+          "production_tonnes": 35
+        },
+        "2023": {
+          "area_ha": 57,
+          "production_tonnes": 19
+        }
+      }
+    },
+    "004": {
+      "county": "Tana River",
+      "years": {
+        "2019": {
+          "area_ha": 52,
+          "production_tonnes": 45
+        },
+        "2020": {
+          "area_ha": 3,
+          "production_tonnes": 3
+        },
+        "2021": {
+          "area_ha": 3,
+          "production_tonnes": 3
+        },
+        "2022": {
+          "area_ha": 3,
+          "production_tonnes": 2
+        },
+        "2023": {
+          "area_ha": 4,
+          "production_tonnes": 2
+        }
+      }
+    }
+  },
+  "cowpeas": {
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 58448,
+          "production_tonnes": 44031
+        },
+        "2020": {
+          "area_ha": 68115,
+          "production_tonnes": 56426
+        },
+        "2021": {
+          "area_ha": 63808,
+          "production_tonnes": 64510
+        },
+        "2022": {
+          "area_ha": 41959,
+          "production_tonnes": 25175
+        },
+        "2023": {
+          "area_ha": 68023,
+          "production_tonnes": 52059
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 86314,
+          "production_tonnes": 70295
+        },
+        "2020": {
+          "area_ha": 83661,
+          "production_tonnes": 70111
+        },
+        "2021": {
+          "area_ha": 80938,
+          "production_tonnes": 17868
+        },
+        "2022": {
+          "area_ha": 79018,
+          "production_tonnes": 53972
+        },
+        "2023": {
+          "area_ha": 79095,
+          "production_tonnes": 50587
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 30127,
+          "production_tonnes": 13342
+        },
+        "2020": {
+          "area_ha": 22726,
+          "production_tonnes": 13432
+        },
+        "2021": {
+          "area_ha": 26359,
+          "production_tonnes": 10611
+        },
+        "2022": {
+          "area_ha": 19142,
+          "production_tonnes": 6229
+        },
+        "2023": {
+          "area_ha": 27263,
+          "production_tonnes": 15766
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 8404,
+          "production_tonnes": 4967
+        },
+        "2020": {
+          "area_ha": 6930,
+          "production_tonnes": 5407
+        },
+        "2021": {
+          "area_ha": 7686,
+          "production_tonnes": 2433
+        },
+        "2022": {
+          "area_ha": 9455,
+          "production_tonnes": 3722
+        },
+        "2023": {
+          "area_ha": 9302,
+          "production_tonnes": 9142
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 7770,
+          "production_tonnes": 2651
+        },
+        "2020": {
+          "area_ha": 10403,
+          "production_tonnes": 2966
+        },
+        "2021": {
+          "area_ha": 7117,
+          "production_tonnes": 1674
+        },
+        "2022": {
+          "area_ha": 8040,
+          "production_tonnes": 1714
+        },
+        "2023": {
+          "area_ha": 10007,
+          "production_tonnes": 5725
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 6200,
+          "production_tonnes": 4575
+        },
+        "2020": {
+          "area_ha": 6950,
+          "production_tonnes": 9630
+        },
+        "2021": {
+          "area_ha": 5100,
+          "production_tonnes": 2260
+        },
+        "2022": {
+          "area_ha": 9370,
+          "production_tonnes": 5720
+        },
+        "2023": {
+          "area_ha": 9350,
+          "production_tonnes": 5708
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 7132,
+          "production_tonnes": 4398
+        },
+        "2020": {
+          "area_ha": 8023,
+          "production_tonnes": 2853
+        },
+        "2021": {
+          "area_ha": 5279,
+          "production_tonnes": 4601
+        },
+        "2022": {
+          "area_ha": 5307,
+          "production_tonnes": 3154
+        },
+        "2023": {
+          "area_ha": 8993,
+          "production_tonnes": 3893
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 3534,
+          "production_tonnes": 1080
+        },
+        "2020": {
+          "area_ha": 5034,
+          "production_tonnes": 1736
+        },
+        "2021": {
+          "area_ha": 8411,
+          "production_tonnes": 4206
+        },
+        "2022": {
+          "area_ha": 4560,
+          "production_tonnes": 2450
+        },
+        "2023": {
+          "area_ha": 5687,
+          "production_tonnes": 3396
+        }
+      }
+    },
+    "004": {
+      "county": "Tana River",
+      "years": {
+        "2019": {
+          "area_ha": 947,
+          "production_tonnes": 808
+        },
+        "2020": {
+          "area_ha": 1602,
+          "production_tonnes": 1544
+        },
+        "2021": {
+          "area_ha": 811,
+          "production_tonnes": 920
+        },
+        "2022": {
+          "area_ha": 2058,
+          "production_tonnes": 2516
+        },
+        "2023": {
+          "area_ha": 2080,
+          "production_tonnes": 2809
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 805,
+          "production_tonnes": 804
+        },
+        "2020": {
+          "area_ha": 2106,
+          "production_tonnes": 1458
+        },
+        "2021": {
+          "area_ha": 631,
+          "production_tonnes": 396
+        },
+        "2022": {
+          "area_ha": 661,
+          "production_tonnes": 664
+        },
+        "2023": {
+          "area_ha": 1438,
+          "production_tonnes": 1378
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 3725,
+          "production_tonnes": 4081
+        },
+        "2020": {
+          "area_ha": 1586,
+          "production_tonnes": 2471
+        },
+        "2021": {
+          "area_ha": 4543,
+          "production_tonnes": 3853
+        },
+        "2022": {
+          "area_ha": 1340,
+          "production_tonnes": 481
+        },
+        "2023": {
+          "area_ha": 1762,
+          "production_tonnes": 1291
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 5026,
+          "production_tonnes": 3497
+        },
+        "2020": {
+          "area_ha": 4916,
+          "production_tonnes": 2807
+        },
+        "2021": {
+          "area_ha": 3505,
+          "production_tonnes": 2245
+        },
+        "2022": {
+          "area_ha": 3828,
+          "production_tonnes": 2235
+        },
+        "2023": {
+          "area_ha": 6140,
+          "production_tonnes": 1257
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 1662,
+          "production_tonnes": 765
+        },
+        "2020": {
+          "area_ha": 2005,
+          "production_tonnes": 1253
+        },
+        "2021": {
+          "area_ha": 1628,
+          "production_tonnes": 979
+        },
+        "2022": {
+          "area_ha": 1851,
+          "production_tonnes": 940
+        },
+        "2023": {
+          "area_ha": 2009,
+          "production_tonnes": 925
+        }
+      }
+    },
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 632,
+          "production_tonnes": 398
+        },
+        "2020": {
+          "area_ha": 761,
+          "production_tonnes": 900
+        },
+        "2021": {
+          "area_ha": 701,
+          "production_tonnes": 580
+        },
+        "2022": {
+          "area_ha": 946,
+          "production_tonnes": 993
+        },
+        "2023": {
+          "area_ha": 919,
+          "production_tonnes": 860
+        }
+      }
+    },
+    "009": {
+      "county": "Mandera",
+      "years": {
+        "2019": {
+          "area_ha": 1161,
+          "production_tonnes": 258
+        },
+        "2020": {
+          "area_ha": 1267,
+          "production_tonnes": 385
+        },
+        "2021": {
+          "area_ha": 1253,
+          "production_tonnes": 493
+        },
+        "2022": {
+          "area_ha": 1263,
+          "production_tonnes": 499
+        },
+        "2023": {
+          "area_ha": 1134,
+          "production_tonnes": 607
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 679,
+          "production_tonnes": 820
+        },
+        "2020": {
+          "area_ha": 889,
+          "production_tonnes": 807
+        },
+        "2021": {
+          "area_ha": 639,
+          "production_tonnes": 751
+        },
+        "2022": {
+          "area_ha": 649,
+          "production_tonnes": 541
+        },
+        "2023": {
+          "area_ha": 558,
+          "production_tonnes": 411
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 647,
+          "production_tonnes": 242
+        },
+        "2020": {
+          "area_ha": 653,
+          "production_tonnes": 295
+        },
+        "2021": {
+          "area_ha": 646,
+          "production_tonnes": 330
+        },
+        "2022": {
+          "area_ha": 662,
+          "production_tonnes": 291
+        },
+        "2023": {
+          "area_ha": 663,
+          "production_tonnes": 280
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 617,
+          "production_tonnes": 326
+        },
+        "2020": {
+          "area_ha": 589,
+          "production_tonnes": 420
+        },
+        "2021": {
+          "area_ha": 260,
+          "production_tonnes": 160
+        },
+        "2022": {
+          "area_ha": 240,
+          "production_tonnes": 115
+        },
+        "2023": {
+          "area_ha": 164,
+          "production_tonnes": 231
+        }
+      }
+    },
+    "023": {
+      "county": "Turkana",
+      "years": {
+        "2019": {
+          "area_ha": 22,
+          "production_tonnes": 17
+        },
+        "2020": {
+          "area_ha": 6,
+          "production_tonnes": 6
+        },
+        "2021": {
+          "area_ha": 69,
+          "production_tonnes": 57
+        },
+        "2022": {
+          "area_ha": 260,
+          "production_tonnes": 235
+        },
+        "2023": {
+          "area_ha": 318,
+          "production_tonnes": 215
+        }
+      }
+    },
+    "001": {
+      "county": "Mombasa",
+      "years": {
+        "2019": {
+          "area_ha": 122,
+          "production_tonnes": 67
+        },
+        "2020": {
+          "area_ha": 154,
+          "production_tonnes": 139
+        },
+        "2021": {
+          "area_ha": 148,
+          "production_tonnes": 32
+        },
+        "2022": {
+          "area_ha": 173,
+          "production_tonnes": 42
+        },
+        "2023": {
+          "area_ha": 193,
+          "production_tonnes": 163
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 182,
+          "production_tonnes": 99
+        },
+        "2020": {
+          "area_ha": 179,
+          "production_tonnes": 98
+        },
+        "2021": {
+          "area_ha": 169,
+          "production_tonnes": 142
+        },
+        "2022": {
+          "area_ha": 162,
+          "production_tonnes": 163
+        },
+        "2023": {
+          "area_ha": 160,
+          "production_tonnes": 159
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 497,
+          "production_tonnes": 320
+        },
+        "2020": {
+          "area_ha": 525,
+          "production_tonnes": 361
+        },
+        "2021": {
+          "area_ha": 310,
+          "production_tonnes": 225
+        },
+        "2022": {
+          "area_ha": 219,
+          "production_tonnes": 191
+        },
+        "2023": {
+          "area_ha": 151,
+          "production_tonnes": 126
+        }
+      }
+    },
+    "008": {
+      "county": "Wajir",
+      "years": {
+        "2019": {
+          "area_ha": 56,
+          "production_tonnes": 25
+        },
+        "2020": {
+          "area_ha": 58,
+          "production_tonnes": 30
+        },
+        "2021": {
+          "area_ha": 54,
+          "production_tonnes": 20
+        },
+        "2022": {
+          "area_ha": 37,
+          "production_tonnes": 16
+        },
+        "2023": {
+          "area_ha": 62,
+          "production_tonnes": 109
+        }
+      }
+    },
+    "038": {
+      "county": "Vihiga",
+      "years": {
+        "2019": {
+          "area_ha": 13,
+          "production_tonnes": 20
+        },
+        "2020": {
+          "area_ha": 10,
+          "production_tonnes": 16
+        },
+        "2021": {
+          "area_ha": 20,
+          "production_tonnes": 12
+        },
+        "2022": {
+          "area_ha": 18,
+          "production_tonnes": 12
+        },
+        "2023": {
+          "area_ha": 64,
+          "production_tonnes": 100
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 78,
+          "production_tonnes": 45
+        },
+        "2020": {
+          "area_ha": 50,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 40,
+          "production_tonnes": 40
+        },
+        "2022": {
+          "area_ha": 66,
+          "production_tonnes": 39
+        },
+        "2023": {
+          "area_ha": 98,
+          "production_tonnes": 97
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 45,
+          "production_tonnes": 21
+        },
+        "2020": {
+          "area_ha": 42,
+          "production_tonnes": 20
+        },
+        "2021": {
+          "area_ha": 9,
+          "production_tonnes": 3
+        },
+        "2022": {
+          "area_ha": 82,
+          "production_tonnes": 635
+        },
+        "2023": {
+          "area_ha": 64,
+          "production_tonnes": 77
+        }
+      }
+    },
+    "010": {
+      "county": "Marsabit",
+      "years": {
+        "2019": {
+          "area_ha": 106,
+          "production_tonnes": 26
+        },
+        "2020": {
+          "area_ha": 75,
+          "production_tonnes": 20
+        },
+        "2021": {
+          "area_ha": 70,
+          "production_tonnes": 4
+        },
+        "2022": {
+          "area_ha": 72,
+          "production_tonnes": 1
+        },
+        "2023": {
+          "area_ha": 112,
+          "production_tonnes": 60
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 291,
+          "production_tonnes": 168
+        },
+        "2020": {
+          "area_ha": 226,
+          "production_tonnes": 246
+        },
+        "2021": {
+          "area_ha": 142,
+          "production_tonnes": 52
+        },
+        "2022": {
+          "area_ha": 180,
+          "production_tonnes": 57
+        },
+        "2023": {
+          "area_ha": 105,
+          "production_tonnes": 47
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 55,
+          "production_tonnes": 83
+        },
+        "2020": {
+          "area_ha": 80,
+          "production_tonnes": 128
+        },
+        "2021": {
+          "area_ha": 60,
+          "production_tonnes": 108
+        },
+        "2022": {
+          "area_ha": 61,
+          "production_tonnes": 83
+        },
+        "2023": {
+          "area_ha": 70,
+          "production_tonnes": 46
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 31,
+          "production_tonnes": 22
+        },
+        "2020": {
+          "area_ha": 32,
+          "production_tonnes": 25
+        },
+        "2021": {
+          "area_ha": 82,
+          "production_tonnes": 48
+        },
+        "2022": {
+          "area_ha": 65,
+          "production_tonnes": 26
+        },
+        "2023": {
+          "area_ha": 60,
+          "production_tonnes": 42
+        }
+      }
+    },
+    "007": {
+      "county": "Garissa",
+      "years": {
+        "2019": {
+          "area_ha": 112,
+          "production_tonnes": 61
+        },
+        "2020": {
+          "area_ha": 80,
+          "production_tonnes": 117
+        },
+        "2021": {
+          "area_ha": 93,
+          "production_tonnes": 87
+        },
+        "2022": {
+          "area_ha": 68,
+          "production_tonnes": 66
+        },
+        "2023": {
+          "area_ha": 48,
+          "production_tonnes": 25
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 91,
+          "production_tonnes": 62
+        },
+        "2020": {
+          "area_ha": 91,
+          "production_tonnes": 93
+        },
+        "2021": {
+          "area_ha": 71,
+          "production_tonnes": 57
+        },
+        "2022": {
+          "area_ha": 36,
+          "production_tonnes": 21
+        },
+        "2023": {
+          "area_ha": 28,
+          "production_tonnes": 25
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 197,
+          "production_tonnes": 60
+        },
+        "2020": {
+          "area_ha": 225,
+          "production_tonnes": 50
+        },
+        "2021": {
+          "area_ha": 86,
+          "production_tonnes": 26
+        },
+        "2022": {
+          "area_ha": 10,
+          "production_tonnes": 6
+        },
+        "2023": {
+          "area_ha": 48,
+          "production_tonnes": 21
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 390,
+          "production_tonnes": 361
+        },
+        "2020": {
+          "area_ha": 185,
+          "production_tonnes": 434
+        },
+        "2021": {
+          "area_ha": 191,
+          "production_tonnes": 189
+        },
+        "2022": {
+          "area_ha": 87,
+          "production_tonnes": 57
+        },
+        "2023": {
+          "area_ha": 25,
+          "production_tonnes": 20
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 13,
+          "production_tonnes": 15
+        },
+        "2020": {
+          "area_ha": 31,
+          "production_tonnes": 29
+        },
+        "2021": {
+          "area_ha": 27,
+          "production_tonnes": 25
+        },
+        "2022": {
+          "area_ha": 20,
+          "production_tonnes": 14
+        },
+        "2023": {
+          "area_ha": 24,
+          "production_tonnes": 17
+        }
+      }
+    },
+    "011": {
+      "county": "Isiolo",
+      "years": {
+        "2019": {
+          "area_ha": 101,
+          "production_tonnes": 135
+        },
+        "2020": {
+          "area_ha": 41,
+          "production_tonnes": 1
+        },
+        "2021": {
+          "area_ha": 40,
+          "production_tonnes": 32
+        },
+        "2022": {
+          "area_ha": 20,
+          "production_tonnes": 10
+        },
+        "2023": {
+          "area_ha": 27,
+          "production_tonnes": 8
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 20,
+          "production_tonnes": 13
+        },
+        "2020": {
+          "area_ha": 19,
+          "production_tonnes": 43
+        },
+        "2021": {
+          "area_ha": 16,
+          "production_tonnes": 14
+        },
+        "2022": {
+          "area_ha": 12,
+          "production_tonnes": 6
+        },
+        "2023": {
+          "area_ha": 12,
+          "production_tonnes": 7
+        }
+      }
+    }
+  },
+  "green_grams": {
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 122902,
+          "production_tonnes": 86323
+        },
+        "2020": {
+          "area_ha": 93851,
+          "production_tonnes": 87448
+        },
+        "2021": {
+          "area_ha": 94415,
+          "production_tonnes": 31691
+        },
+        "2022": {
+          "area_ha": 94836,
+          "production_tonnes": 43625
+        },
+        "2023": {
+          "area_ha": 113479,
+          "production_tonnes": 79435
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 76436,
+          "production_tonnes": 50009
+        },
+        "2020": {
+          "area_ha": 80286,
+          "production_tonnes": 58625
+        },
+        "2021": {
+          "area_ha": 69955,
+          "production_tonnes": 42610
+        },
+        "2022": {
+          "area_ha": 75559,
+          "production_tonnes": 26446
+        },
+        "2023": {
+          "area_ha": 76212,
+          "production_tonnes": 39903
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 20597,
+          "production_tonnes": 8771
+        },
+        "2020": {
+          "area_ha": 19612,
+          "production_tonnes": 10522
+        },
+        "2021": {
+          "area_ha": 20245,
+          "production_tonnes": 9352
+        },
+        "2022": {
+          "area_ha": 16571,
+          "production_tonnes": 8664
+        },
+        "2023": {
+          "area_ha": 24280,
+          "production_tonnes": 11265
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 9760,
+          "production_tonnes": 9760
+        },
+        "2020": {
+          "area_ha": 9383,
+          "production_tonnes": 7882
+        },
+        "2021": {
+          "area_ha": 6450,
+          "production_tonnes": 2395
+        },
+        "2022": {
+          "area_ha": 8796,
+          "production_tonnes": 7477
+        },
+        "2023": {
+          "area_ha": 10555,
+          "production_tonnes": 10027
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 5907,
+          "production_tonnes": 2191
+        },
+        "2020": {
+          "area_ha": 7570,
+          "production_tonnes": 6054
+        },
+        "2021": {
+          "area_ha": 8017,
+          "production_tonnes": 4454
+        },
+        "2022": {
+          "area_ha": 5138,
+          "production_tonnes": 4233
+        },
+        "2023": {
+          "area_ha": 13561,
+          "production_tonnes": 7323
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 12008,
+          "production_tonnes": 5622
+        },
+        "2020": {
+          "area_ha": 12248,
+          "production_tonnes": 7552
+        },
+        "2021": {
+          "area_ha": 11537,
+          "production_tonnes": 4634
+        },
+        "2022": {
+          "area_ha": 11667,
+          "production_tonnes": 4710
+        },
+        "2023": {
+          "area_ha": 12042,
+          "production_tonnes": 6025
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 6525,
+          "production_tonnes": 1737
+        },
+        "2020": {
+          "area_ha": 6777,
+          "production_tonnes": 2396
+        },
+        "2021": {
+          "area_ha": 6028,
+          "production_tonnes": 3052
+        },
+        "2022": {
+          "area_ha": 6472,
+          "production_tonnes": 3132
+        },
+        "2023": {
+          "area_ha": 6539,
+          "production_tonnes": 3335
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 4632,
+          "production_tonnes": 2274
+        },
+        "2020": {
+          "area_ha": 3890,
+          "production_tonnes": 2497
+        },
+        "2021": {
+          "area_ha": 3990,
+          "production_tonnes": 1697
+        },
+        "2022": {
+          "area_ha": 4155,
+          "production_tonnes": 2129
+        },
+        "2023": {
+          "area_ha": 4220,
+          "production_tonnes": 2827
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 5857,
+          "production_tonnes": 2890
+        },
+        "2020": {
+          "area_ha": 7819,
+          "production_tonnes": 2581
+        },
+        "2021": {
+          "area_ha": 9307,
+          "production_tonnes": 1910
+        },
+        "2022": {
+          "area_ha": 8046,
+          "production_tonnes": 2111
+        },
+        "2023": {
+          "area_ha": 9260,
+          "production_tonnes": 2778
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 3037,
+          "production_tonnes": 2803
+        },
+        "2020": {
+          "area_ha": 3527,
+          "production_tonnes": 3462
+        },
+        "2021": {
+          "area_ha": 2942,
+          "production_tonnes": 3043
+        },
+        "2022": {
+          "area_ha": 2954,
+          "production_tonnes": 1329
+        },
+        "2023": {
+          "area_ha": 3305,
+          "production_tonnes": 2280
+        }
+      }
+    },
+    "004": {
+      "county": "Tana River",
+      "years": {
+        "2019": {
+          "area_ha": 1453,
+          "production_tonnes": 1368
+        },
+        "2020": {
+          "area_ha": 1220,
+          "production_tonnes": 1391
+        },
+        "2021": {
+          "area_ha": 1260,
+          "production_tonnes": 1260
+        },
+        "2022": {
+          "area_ha": 1268,
+          "production_tonnes": 1522
+        },
+        "2023": {
+          "area_ha": 1300,
+          "production_tonnes": 1690
+        }
+      }
+    },
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 684,
+          "production_tonnes": 494
+        },
+        "2020": {
+          "area_ha": 1055,
+          "production_tonnes": 980
+        },
+        "2021": {
+          "area_ha": 659,
+          "production_tonnes": 732
+        },
+        "2022": {
+          "area_ha": 739,
+          "production_tonnes": 530
+        },
+        "2023": {
+          "area_ha": 751,
+          "production_tonnes": 901
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 667,
+          "production_tonnes": 426
+        },
+        "2020": {
+          "area_ha": 738,
+          "production_tonnes": 518
+        },
+        "2021": {
+          "area_ha": 603,
+          "production_tonnes": 675
+        },
+        "2022": {
+          "area_ha": 612,
+          "production_tonnes": 574
+        },
+        "2023": {
+          "area_ha": 936,
+          "production_tonnes": 885
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 673,
+          "production_tonnes": 429
+        },
+        "2020": {
+          "area_ha": 669,
+          "production_tonnes": 360
+        },
+        "2021": {
+          "area_ha": 773,
+          "production_tonnes": 255
+        },
+        "2022": {
+          "area_ha": 665,
+          "production_tonnes": 194
+        },
+        "2023": {
+          "area_ha": 695,
+          "production_tonnes": 334
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 1220,
+          "production_tonnes": 893
+        },
+        "2020": {
+          "area_ha": 294,
+          "production_tonnes": 199
+        },
+        "2021": {
+          "area_ha": 259,
+          "production_tonnes": 130
+        },
+        "2022": {
+          "area_ha": 168,
+          "production_tonnes": 130
+        },
+        "2023": {
+          "area_ha": 221,
+          "production_tonnes": 213
+        }
+      }
+    },
+    "023": {
+      "county": "Turkana",
+      "years": {
+        "2019": {
+          "area_ha": 148,
+          "production_tonnes": 151
+        },
+        "2020": {
+          "area_ha": 4,
+          "production_tonnes": 4
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 190,
+          "production_tonnes": 47
+        },
+        "2023": {
+          "area_ha": 292,
+          "production_tonnes": 204
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 281,
+          "production_tonnes": 110
+        },
+        "2020": {
+          "area_ha": 202,
+          "production_tonnes": 53
+        },
+        "2021": {
+          "area_ha": 162,
+          "production_tonnes": 29
+        },
+        "2022": {
+          "area_ha": 121,
+          "production_tonnes": 10
+        },
+        "2023": {
+          "area_ha": 210,
+          "production_tonnes": 162
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 222,
+          "production_tonnes": 243
+        },
+        "2020": {
+          "area_ha": 349,
+          "production_tonnes": 339
+        },
+        "2021": {
+          "area_ha": 250,
+          "production_tonnes": 258
+        },
+        "2022": {
+          "area_ha": 165,
+          "production_tonnes": 84
+        },
+        "2023": {
+          "area_ha": 237,
+          "production_tonnes": 135
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 245,
+          "production_tonnes": 146
+        },
+        "2020": {
+          "area_ha": 228,
+          "production_tonnes": 97
+        },
+        "2021": {
+          "area_ha": 209,
+          "production_tonnes": 90
+        },
+        "2022": {
+          "area_ha": 219,
+          "production_tonnes": 107
+        },
+        "2023": {
+          "area_ha": 225,
+          "production_tonnes": 104
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2023": {
+          "area_ha": 100,
+          "production_tonnes": 104
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 166,
+          "production_tonnes": 64
+        },
+        "2020": {
+          "area_ha": 164,
+          "production_tonnes": 92
+        },
+        "2021": {
+          "area_ha": 177,
+          "production_tonnes": 113
+        },
+        "2022": {
+          "area_ha": 350,
+          "production_tonnes": 187
+        },
+        "2023": {
+          "area_ha": 175,
+          "production_tonnes": 97
+        }
+      }
+    },
+    "009": {
+      "county": "Mandera",
+      "years": {
+        "2019": {
+          "area_ha": 86,
+          "production_tonnes": 41
+        },
+        "2020": {
+          "area_ha": 87,
+          "production_tonnes": 71
+        },
+        "2021": {
+          "area_ha": 94,
+          "production_tonnes": 28
+        },
+        "2022": {
+          "area_ha": 118,
+          "production_tonnes": 86
+        },
+        "2023": {
+          "area_ha": 94,
+          "production_tonnes": 91
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 175,
+          "production_tonnes": 108
+        },
+        "2020": {
+          "area_ha": 90,
+          "production_tonnes": 57
+        },
+        "2021": {
+          "area_ha": 123,
+          "production_tonnes": 69
+        },
+        "2022": {
+          "area_ha": 81,
+          "production_tonnes": 41
+        },
+        "2023": {
+          "area_ha": 125,
+          "production_tonnes": 81
+        }
+      }
+    },
+    "010": {
+      "county": "Marsabit",
+      "years": {
+        "2019": {
+          "area_ha": 95,
+          "production_tonnes": 16
+        },
+        "2020": {
+          "area_ha": 77,
+          "production_tonnes": 17
+        },
+        "2021": {
+          "area_ha": 91,
+          "production_tonnes": 11
+        },
+        "2022": {
+          "area_ha": 91,
+          "production_tonnes": 4
+        },
+        "2023": {
+          "area_ha": 146,
+          "production_tonnes": 78
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 134,
+          "production_tonnes": 67
+        },
+        "2020": {
+          "area_ha": 39,
+          "production_tonnes": 28
+        },
+        "2021": {
+          "area_ha": 20,
+          "production_tonnes": 28
+        },
+        "2022": {
+          "area_ha": 38,
+          "production_tonnes": 18
+        },
+        "2023": {
+          "area_ha": 87,
+          "production_tonnes": 48
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2023": {
+          "area_ha": 53,
+          "production_tonnes": 44
+        }
+      }
+    },
+    "001": {
+      "county": "Mombasa",
+      "years": {
+        "2019": {
+          "area_ha": 45,
+          "production_tonnes": 24
+        },
+        "2020": {
+          "area_ha": 46,
+          "production_tonnes": 33
+        },
+        "2021": {
+          "area_ha": 58,
+          "production_tonnes": 7
+        },
+        "2022": {
+          "area_ha": 50,
+          "production_tonnes": 10
+        },
+        "2023": {
+          "area_ha": 57,
+          "production_tonnes": 39
+        }
+      }
+    },
+    "007": {
+      "county": "Garissa",
+      "years": {
+        "2019": {
+          "area_ha": 82,
+          "production_tonnes": 61
+        },
+        "2020": {
+          "area_ha": 18,
+          "production_tonnes": 27
+        },
+        "2021": {
+          "area_ha": 28,
+          "production_tonnes": 37
+        },
+        "2022": {
+          "area_ha": 21,
+          "production_tonnes": 23
+        },
+        "2023": {
+          "area_ha": 77,
+          "production_tonnes": 34
+        }
+      }
+    },
+    "011": {
+      "county": "Isiolo",
+      "years": {
+        "2019": {
+          "area_ha": 115,
+          "production_tonnes": 44
+        },
+        "2020": {
+          "area_ha": 16,
+          "production_tonnes": 9
+        },
+        "2021": {
+          "area_ha": 44,
+          "production_tonnes": 17
+        },
+        "2022": {
+          "area_ha": 22,
+          "production_tonnes": 18
+        },
+        "2023": {
+          "area_ha": 47,
+          "production_tonnes": 27
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 2,
+          "production_tonnes": 1
+        },
+        "2020": {
+          "area_ha": 4,
+          "production_tonnes": 2
+        },
+        "2021": {
+          "area_ha": 69,
+          "production_tonnes": 8
+        },
+        "2022": {
+          "area_ha": 110,
+          "production_tonnes": 41
+        },
+        "2023": {
+          "area_ha": 30,
+          "production_tonnes": 22
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 22,
+          "production_tonnes": 17
+        },
+        "2020": {
+          "area_ha": 16,
+          "production_tonnes": 16
+        },
+        "2021": {
+          "area_ha": 16,
+          "production_tonnes": 14
+        },
+        "2022": {
+          "area_ha": 16,
+          "production_tonnes": 8
+        },
+        "2023": {
+          "area_ha": 20,
+          "production_tonnes": 13
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 15,
+          "production_tonnes": 3
+        },
+        "2020": {
+          "area_ha": 10,
+          "production_tonnes": 2
+        },
+        "2021": {
+          "area_ha": 8,
+          "production_tonnes": 2
+        },
+        "2022": {
+          "area_ha": 9,
+          "production_tonnes": 3
+        },
+        "2023": {
+          "area_ha": 10,
+          "production_tonnes": 4
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 5,
+          "production_tonnes": 4
+        },
+        "2020": {
+          "area_ha": 9,
+          "production_tonnes": 11
+        },
+        "2021": {
+          "area_ha": 5,
+          "production_tonnes": 4
+        },
+        "2022": {
+          "area_ha": 6,
+          "production_tonnes": 3
+        },
+        "2023": {
+          "area_ha": 4,
+          "production_tonnes": 3
+        }
+      }
+    }
+  },
+  "pigeon_peas": {
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 58511,
+          "production_tonnes": 48770
+        },
+        "2020": {
+          "area_ha": 70394,
+          "production_tonnes": 65056
+        },
+        "2021": {
+          "area_ha": 65279,
+          "production_tonnes": 62800
+        },
+        "2022": {
+          "area_ha": 119976,
+          "production_tonnes": 77679
+        },
+        "2023": {
+          "area_ha": 133334,
+          "production_tonnes": 91932
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 16024,
+          "production_tonnes": 17450
+        },
+        "2020": {
+          "area_ha": 5574,
+          "production_tonnes": 5352
+        },
+        "2021": {
+          "area_ha": 5584,
+          "production_tonnes": 5152
+        },
+        "2022": {
+          "area_ha": 26364,
+          "production_tonnes": 25890
+        },
+        "2023": {
+          "area_ha": 39702,
+          "production_tonnes": 30929
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 23008,
+          "production_tonnes": 10675
+        },
+        "2020": {
+          "area_ha": 18441,
+          "production_tonnes": 12037
+        },
+        "2021": {
+          "area_ha": 18120,
+          "production_tonnes": 12659
+        },
+        "2022": {
+          "area_ha": 56914,
+          "production_tonnes": 27051
+        },
+        "2023": {
+          "area_ha": 59450,
+          "production_tonnes": 24514
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 23004,
+          "production_tonnes": 23123
+        },
+        "2020": {
+          "area_ha": 26082,
+          "production_tonnes": 32807
+        },
+        "2021": {
+          "area_ha": 25355,
+          "production_tonnes": 17215
+        },
+        "2022": {
+          "area_ha": 41406,
+          "production_tonnes": 20392
+        },
+        "2023": {
+          "area_ha": 42870,
+          "production_tonnes": 21680
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 172,
+          "production_tonnes": 65
+        },
+        "2020": {
+          "area_ha": 144,
+          "production_tonnes": 78
+        },
+        "2021": {
+          "area_ha": 263,
+          "production_tonnes": 24
+        },
+        "2022": {
+          "area_ha": 768,
+          "production_tonnes": 158
+        },
+        "2023": {
+          "area_ha": 992,
+          "production_tonnes": 670
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 530,
+          "production_tonnes": 318
+        },
+        "2023": {
+          "area_ha": 500,
+          "production_tonnes": 300
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 2409,
+          "production_tonnes": 334
+        },
+        "2020": {
+          "area_ha": 1013,
+          "production_tonnes": 724
+        },
+        "2021": {
+          "area_ha": 1035,
+          "production_tonnes": 497
+        },
+        "2022": {
+          "area_ha": 2280,
+          "production_tonnes": 1341
+        },
+        "2023": {
+          "area_ha": 1720,
+          "production_tonnes": 282
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 191,
+          "production_tonnes": 152
+        },
+        "2020": {
+          "area_ha": 198,
+          "production_tonnes": 125
+        },
+        "2021": {
+          "area_ha": 198,
+          "production_tonnes": 158
+        },
+        "2022": {
+          "area_ha": 558,
+          "production_tonnes": 413
+        },
+        "2023": {
+          "area_ha": 379,
+          "production_tonnes": 227
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 244,
+          "production_tonnes": 190
+        },
+        "2020": {
+          "area_ha": 168,
+          "production_tonnes": 50
+        },
+        "2021": {
+          "area_ha": 161,
+          "production_tonnes": 71
+        },
+        "2022": {
+          "area_ha": 190,
+          "production_tonnes": 300
+        },
+        "2023": {
+          "area_ha": 155,
+          "production_tonnes": 124
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 69,
+          "production_tonnes": 64
+        },
+        "2020": {
+          "area_ha": 72,
+          "production_tonnes": 90
+        },
+        "2021": {
+          "area_ha": 72,
+          "production_tonnes": 88
+        },
+        "2022": {
+          "area_ha": 138,
+          "production_tonnes": 126
+        },
+        "2023": {
+          "area_ha": 158,
+          "production_tonnes": 87
+        }
+      }
+    },
+    "031": {
+      "county": "Laikipia",
+      "years": {
+        "2019": {
+          "area_ha": 30,
+          "production_tonnes": 18
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 35
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 28
+        },
+        "2022": {
+          "area_ha": 0,
+          "production_tonnes": 32
+        },
+        "2023": {
+          "area_ha": 172,
+          "production_tonnes": 70
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 46,
+          "production_tonnes": 45
+        },
+        "2020": {
+          "area_ha": 51,
+          "production_tonnes": 62
+        },
+        "2021": {
+          "area_ha": 34,
+          "production_tonnes": 25
+        },
+        "2022": {
+          "area_ha": 71,
+          "production_tonnes": 60
+        },
+        "2023": {
+          "area_ha": 68,
+          "production_tonnes": 63
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 42,
+          "production_tonnes": 38
+        },
+        "2020": {
+          "area_ha": 82,
+          "production_tonnes": 30
+        },
+        "2021": {
+          "area_ha": 40,
+          "production_tonnes": 96
+        },
+        "2022": {
+          "area_ha": 202,
+          "production_tonnes": 84
+        },
+        "2023": {
+          "area_ha": 100,
+          "production_tonnes": 62
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 88,
+          "production_tonnes": 28
+        },
+        "2020": {
+          "area_ha": 127,
+          "production_tonnes": 71
+        },
+        "2021": {
+          "area_ha": 36,
+          "production_tonnes": 17
+        },
+        "2022": {
+          "area_ha": 107,
+          "production_tonnes": 43
+        },
+        "2023": {
+          "area_ha": 117,
+          "production_tonnes": 47
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 50,
+          "production_tonnes": 8
+        },
+        "2020": {
+          "area_ha": 92,
+          "production_tonnes": 28
+        },
+        "2021": {
+          "area_ha": 75,
+          "production_tonnes": 22
+        },
+        "2022": {
+          "area_ha": 86,
+          "production_tonnes": 24
+        },
+        "2023": {
+          "area_ha": 165,
+          "production_tonnes": 35
+        }
+      }
+    },
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 6,
+          "production_tonnes": 12
+        },
+        "2020": {
+          "area_ha": 6,
+          "production_tonnes": 3
+        },
+        "2021": {
+          "area_ha": 6,
+          "production_tonnes": 4
+        },
+        "2022": {
+          "area_ha": 7,
+          "production_tonnes": 5
+        },
+        "2023": {
+          "area_ha": 14,
+          "production_tonnes": 15
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 8,
+          "production_tonnes": 4
+        },
+        "2020": {
+          "area_ha": 5,
+          "production_tonnes": 10
+        },
+        "2021": {
+          "area_ha": 5,
+          "production_tonnes": 6
+        },
+        "2022": {
+          "area_ha": 14,
+          "production_tonnes": 12
+        },
+        "2023": {
+          "area_ha": 10,
+          "production_tonnes": 10
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 6,
+          "production_tonnes": 5
+        },
+        "2020": {
+          "area_ha": 8,
+          "production_tonnes": 9
+        },
+        "2021": {
+          "area_ha": 6,
+          "production_tonnes": 1
+        },
+        "2022": {
+          "area_ha": 13,
+          "production_tonnes": 9
+        },
+        "2023": {
+          "area_ha": 9,
+          "production_tonnes": 8
+        }
+      }
+    }
+  },
+  "irish_potatoes": {
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 39195,
+          "production_tonnes": 431145
+        },
+        "2020": {
+          "area_ha": 29868,
+          "production_tonnes": 372103
+        },
+        "2021": {
+          "area_ha": 40285,
+          "production_tonnes": 422207
+        },
+        "2022": {
+          "area_ha": 46731,
+          "production_tonnes": 523324
+        },
+        "2023": {
+          "area_ha": 49981,
+          "production_tonnes": 657091
+        }
+      }
+    },
+    "018": {
+      "county": "Nyandarua",
+      "years": {
+        "2019": {
+          "area_ha": 38130,
+          "production_tonnes": 423490
+        },
+        "2020": {
+          "area_ha": 38805,
+          "production_tonnes": 428269
+        },
+        "2021": {
+          "area_ha": 37590,
+          "production_tonnes": 384323
+        },
+        "2022": {
+          "area_ha": 19590,
+          "production_tonnes": 101099
+        },
+        "2023": {
+          "area_ha": 43587,
+          "production_tonnes": 437748
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 17441,
+          "production_tonnes": 130185
+        },
+        "2020": {
+          "area_ha": 21017,
+          "production_tonnes": 141926
+        },
+        "2021": {
+          "area_ha": 17392,
+          "production_tonnes": 224747
+        },
+        "2022": {
+          "area_ha": 20520,
+          "production_tonnes": 185731
+        },
+        "2023": {
+          "area_ha": 24604,
+          "production_tonnes": 236407
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 12077,
+          "production_tonnes": 138388
+        },
+        "2020": {
+          "area_ha": 15236,
+          "production_tonnes": 150536
+        },
+        "2021": {
+          "area_ha": 14560,
+          "production_tonnes": 135176
+        },
+        "2022": {
+          "area_ha": 12742,
+          "production_tonnes": 87981
+        },
+        "2023": {
+          "area_ha": 14975,
+          "production_tonnes": 140615
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 19740,
+          "production_tonnes": 90000
+        },
+        "2020": {
+          "area_ha": 16403,
+          "production_tonnes": 112743
+        },
+        "2021": {
+          "area_ha": 18955,
+          "production_tonnes": 123904
+        },
+        "2022": {
+          "area_ha": 19156,
+          "production_tonnes": 97539
+        },
+        "2023": {
+          "area_ha": 19206,
+          "production_tonnes": 102645
+        }
+      }
+    },
+    "019": {
+      "county": "Nyeri",
+      "years": {
+        "2019": {
+          "area_ha": 16118,
+          "production_tonnes": 123280
+        },
+        "2020": {
+          "area_ha": 16358,
+          "production_tonnes": 95994
+        },
+        "2021": {
+          "area_ha": 16469,
+          "production_tonnes": 94420
+        },
+        "2022": {
+          "area_ha": 14711,
+          "production_tonnes": 97669
+        },
+        "2023": {
+          "area_ha": 16447,
+          "production_tonnes": 97975
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 1800,
+          "production_tonnes": 26563
+        },
+        "2020": {
+          "area_ha": 1750,
+          "production_tonnes": 17500
+        },
+        "2021": {
+          "area_ha": 2517,
+          "production_tonnes": 24365
+        },
+        "2022": {
+          "area_ha": 1858,
+          "production_tonnes": 16135
+        },
+        "2023": {
+          "area_ha": 8009,
+          "production_tonnes": 96109
+        }
+      }
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "years": {
+        "2019": {
+          "area_ha": 4053,
+          "production_tonnes": 40000
+        },
+        "2020": {
+          "area_ha": 7189,
+          "production_tonnes": 54367
+        },
+        "2021": {
+          "area_ha": 7237,
+          "production_tonnes": 56659
+        },
+        "2022": {
+          "area_ha": 6856,
+          "production_tonnes": 50853
+        },
+        "2023": {
+          "area_ha": 7699,
+          "production_tonnes": 55590
+        }
+      }
+    },
+    "031": {
+      "county": "Laikipia",
+      "years": {
+        "2019": {
+          "area_ha": 9373,
+          "production_tonnes": 50283
+        },
+        "2020": {
+          "area_ha": 5136,
+          "production_tonnes": 36876
+        },
+        "2021": {
+          "area_ha": 8480,
+          "production_tonnes": 40270
+        },
+        "2022": {
+          "area_ha": 19258,
+          "production_tonnes": 53762
+        },
+        "2023": {
+          "area_ha": 6099,
+          "production_tonnes": 47857
+        }
+      }
+    },
+    "036": {
+      "county": "Bomet",
+      "years": {
+        "2019": {
+          "area_ha": 4193,
+          "production_tonnes": 41468
+        },
+        "2020": {
+          "area_ha": 3505,
+          "production_tonnes": 35504
+        },
+        "2021": {
+          "area_ha": 3526,
+          "production_tonnes": 36320
+        },
+        "2022": {
+          "area_ha": 6680,
+          "production_tonnes": 78135
+        },
+        "2023": {
+          "area_ha": 3935,
+          "production_tonnes": 37383
+        }
+      }
+    },
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 3733,
+          "production_tonnes": 39084
+        },
+        "2020": {
+          "area_ha": 3597,
+          "production_tonnes": 39207
+        },
+        "2021": {
+          "area_ha": 3363,
+          "production_tonnes": 45215
+        },
+        "2022": {
+          "area_ha": 3504,
+          "production_tonnes": 29998
+        },
+        "2023": {
+          "area_ha": 3565,
+          "production_tonnes": 37205
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 3164,
+          "production_tonnes": 31643
+        },
+        "2020": {
+          "area_ha": 1946,
+          "production_tonnes": 19734
+        },
+        "2021": {
+          "area_ha": 1883,
+          "production_tonnes": 24936
+        },
+        "2022": {
+          "area_ha": 9436,
+          "production_tonnes": 100694
+        },
+        "2023": {
+          "area_ha": 2153,
+          "production_tonnes": 27217
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 6642,
+          "production_tonnes": 22753
+        },
+        "2020": {
+          "area_ha": 6548,
+          "production_tonnes": 22484
+        },
+        "2021": {
+          "area_ha": 6314,
+          "production_tonnes": 32708
+        },
+        "2022": {
+          "area_ha": 14949,
+          "production_tonnes": 66314
+        },
+        "2023": {
+          "area_ha": 7470,
+          "production_tonnes": 26037
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 1653,
+          "production_tonnes": 15000
+        },
+        "2020": {
+          "area_ha": 1675,
+          "production_tonnes": 9750
+        },
+        "2021": {
+          "area_ha": 1758,
+          "production_tonnes": 9940
+        },
+        "2022": {
+          "area_ha": 2765,
+          "production_tonnes": 33180
+        },
+        "2023": {
+          "area_ha": 1635,
+          "production_tonnes": 13181
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 1028,
+          "production_tonnes": 4335
+        },
+        "2020": {
+          "area_ha": 1378,
+          "production_tonnes": 6845
+        },
+        "2021": {
+          "area_ha": 1073,
+          "production_tonnes": 4431
+        },
+        "2022": {
+          "area_ha": 1459,
+          "production_tonnes": 14119
+        },
+        "2023": {
+          "area_ha": 1699,
+          "production_tonnes": 10874
+        }
+      }
+    },
+    "035": {
+      "county": "Kericho",
+      "years": {
+        "2019": {
+          "area_ha": 559,
+          "production_tonnes": 5031
+        },
+        "2020": {
+          "area_ha": 595,
+          "production_tonnes": 4601
+        },
+        "2021": {
+          "area_ha": 618,
+          "production_tonnes": 6798
+        },
+        "2022": {
+          "area_ha": 546,
+          "production_tonnes": 6006
+        },
+        "2023": {
+          "area_ha": 704,
+          "production_tonnes": 8518
+        }
+      }
+    },
+    "029": {
+      "county": "Nandi",
+      "years": {
+        "2019": {
+          "area_ha": 480,
+          "production_tonnes": 6010
+        },
+        "2020": {
+          "area_ha": 518,
+          "production_tonnes": 6509
+        },
+        "2021": {
+          "area_ha": 483,
+          "production_tonnes": 6085
+        },
+        "2022": {
+          "area_ha": 629,
+          "production_tonnes": 7548
+        },
+        "2023": {
+          "area_ha": 644,
+          "production_tonnes": 6611
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 504,
+          "production_tonnes": 3442
+        },
+        "2020": {
+          "area_ha": 505,
+          "production_tonnes": 5845
+        },
+        "2021": {
+          "area_ha": 579,
+          "production_tonnes": 5565
+        },
+        "2022": {
+          "area_ha": 219,
+          "production_tonnes": 460
+        },
+        "2023": {
+          "area_ha": 352,
+          "production_tonnes": 3001
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 33,
+          "production_tonnes": 561
+        },
+        "2020": {
+          "area_ha": 36,
+          "production_tonnes": 578
+        },
+        "2021": {
+          "area_ha": 738,
+          "production_tonnes": 1360
+        },
+        "2022": {
+          "area_ha": 739,
+          "production_tonnes": 619
+        },
+        "2023": {
+          "area_ha": 553,
+          "production_tonnes": 2467
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 80,
+          "production_tonnes": 480
+        },
+        "2020": {
+          "area_ha": 40,
+          "production_tonnes": 325
+        },
+        "2021": {
+          "area_ha": 20,
+          "production_tonnes": 160
+        },
+        "2022": {
+          "area_ha": 50,
+          "production_tonnes": 450
+        },
+        "2023": {
+          "area_ha": 322,
+          "production_tonnes": 2355
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 236,
+          "production_tonnes": 2270
+        },
+        "2020": {
+          "area_ha": 268,
+          "production_tonnes": 1995
+        },
+        "2021": {
+          "area_ha": 274,
+          "production_tonnes": 2057
+        },
+        "2022": {
+          "area_ha": 281,
+          "production_tonnes": 2592
+        },
+        "2023": {
+          "area_ha": 295,
+          "production_tonnes": 2101
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 53,
+          "production_tonnes": 438
+        },
+        "2020": {
+          "area_ha": 34,
+          "production_tonnes": 510
+        },
+        "2021": {
+          "area_ha": 43,
+          "production_tonnes": 595
+        },
+        "2022": {
+          "area_ha": 24,
+          "production_tonnes": 152
+        },
+        "2023": {
+          "area_ha": 46,
+          "production_tonnes": 382
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 11,
+          "production_tonnes": 110
+        },
+        "2020": {
+          "area_ha": 11,
+          "production_tonnes": 110
+        },
+        "2021": {
+          "area_ha": 46,
+          "production_tonnes": 262
+        },
+        "2022": {
+          "area_ha": 45,
+          "production_tonnes": 270
+        },
+        "2023": {
+          "area_ha": 75,
+          "production_tonnes": 330
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 23,
+          "production_tonnes": 161
+        },
+        "2020": {
+          "area_ha": 10,
+          "production_tonnes": 69
+        },
+        "2021": {
+          "area_ha": 35,
+          "production_tonnes": 246
+        },
+        "2022": {
+          "area_ha": 19,
+          "production_tonnes": 99
+        },
+        "2023": {
+          "area_ha": 26,
+          "production_tonnes": 135
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 22,
+          "production_tonnes": 255
+        },
+        "2020": {
+          "area_ha": 13,
+          "production_tonnes": 141
+        },
+        "2021": {
+          "area_ha": 18,
+          "production_tonnes": 190
+        },
+        "2022": {
+          "area_ha": 22,
+          "production_tonnes": 220
+        },
+        "2023": {
+          "area_ha": 20,
+          "production_tonnes": 122
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 22,
+          "production_tonnes": 143
+        },
+        "2020": {
+          "area_ha": 17,
+          "production_tonnes": 135
+        },
+        "2021": {
+          "area_ha": 23,
+          "production_tonnes": 196
+        },
+        "2022": {
+          "area_ha": 14,
+          "production_tonnes": 125
+        },
+        "2023": {
+          "area_ha": 8,
+          "production_tonnes": 90
+        }
+      }
+    },
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 3,
+          "production_tonnes": 9
+        },
+        "2023": {
+          "area_ha": 13,
+          "production_tonnes": 79
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 30,
+          "production_tonnes": 22
+        },
+        "2021": {
+          "area_ha": 30,
+          "production_tonnes": 22
+        },
+        "2022": {
+          "area_ha": 30,
+          "production_tonnes": 22
+        },
+        "2023": {
+          "area_ha": 10,
+          "production_tonnes": 0
+        }
+      }
+    }
+  },
+  "sweet_potatoes": {
+    "043": {
+      "county": "Homa Bay",
+      "years": {
+        "2019": {
+          "area_ha": 15151,
+          "production_tonnes": 198363
+        },
+        "2020": {
+          "area_ha": 14384,
+          "production_tonnes": 198744
+        },
+        "2021": {
+          "area_ha": 14009,
+          "production_tonnes": 185282
+        },
+        "2022": {
+          "area_ha": 12807,
+          "production_tonnes": 169767
+        },
+        "2023": {
+          "area_ha": 13483,
+          "production_tonnes": 164545
+        }
+      }
+    },
+    "044": {
+      "county": "Migori",
+      "years": {
+        "2019": {
+          "area_ha": 8952,
+          "production_tonnes": 119105
+        },
+        "2020": {
+          "area_ha": 3698,
+          "production_tonnes": 62796
+        },
+        "2021": {
+          "area_ha": 10616,
+          "production_tonnes": 109679
+        },
+        "2022": {
+          "area_ha": 7685,
+          "production_tonnes": 126705
+        },
+        "2023": {
+          "area_ha": 10078,
+          "production_tonnes": 152024
+        }
+      }
+    },
+    "041": {
+      "county": "Siaya",
+      "years": {
+        "2019": {
+          "area_ha": 4113,
+          "production_tonnes": 63130
+        },
+        "2020": {
+          "area_ha": 5154,
+          "production_tonnes": 71504
+        },
+        "2021": {
+          "area_ha": 4935,
+          "production_tonnes": 60938
+        },
+        "2022": {
+          "area_ha": 6345,
+          "production_tonnes": 59070
+        },
+        "2023": {
+          "area_ha": 6918,
+          "production_tonnes": 82794
+        }
+      }
+    },
+    "040": {
+      "county": "Busia",
+      "years": {
+        "2019": {
+          "area_ha": 3101,
+          "production_tonnes": 86356
+        },
+        "2020": {
+          "area_ha": 3388,
+          "production_tonnes": 62297
+        },
+        "2021": {
+          "area_ha": 1980,
+          "production_tonnes": 39600
+        },
+        "2022": {
+          "area_ha": 3073,
+          "production_tonnes": 46485
+        },
+        "2023": {
+          "area_ha": 3938,
+          "production_tonnes": 59325
+        }
+      }
+    },
+    "042": {
+      "county": "Kisumu",
+      "years": {
+        "2019": {
+          "area_ha": 2314,
+          "production_tonnes": 33735
+        },
+        "2020": {
+          "area_ha": 2365,
+          "production_tonnes": 35475
+        },
+        "2021": {
+          "area_ha": 2682,
+          "production_tonnes": 22500
+        },
+        "2022": {
+          "area_ha": 2654,
+          "production_tonnes": 22597
+        },
+        "2023": {
+          "area_ha": 2951,
+          "production_tonnes": 28969
+        }
+      }
+    },
+    "039": {
+      "county": "Bungoma",
+      "years": {
+        "2019": {
+          "area_ha": 6262,
+          "production_tonnes": 86356
+        },
+        "2020": {
+          "area_ha": 5659,
+          "production_tonnes": 76609
+        },
+        "2021": {
+          "area_ha": 5443,
+          "production_tonnes": 88994
+        },
+        "2022": {
+          "area_ha": 1789,
+          "production_tonnes": 28808
+        },
+        "2023": {
+          "area_ha": 1613,
+          "production_tonnes": 21612
+        }
+      }
+    },
+    "037": {
+      "county": "Kakamega",
+      "years": {
+        "2019": {
+          "area_ha": 3769,
+          "production_tonnes": 16001
+        },
+        "2020": {
+          "area_ha": 4018,
+          "production_tonnes": 17802
+        },
+        "2021": {
+          "area_ha": 3345,
+          "production_tonnes": 22031
+        },
+        "2022": {
+          "area_ha": 2966,
+          "production_tonnes": 22138
+        },
+        "2023": {
+          "area_ha": 2996,
+          "production_tonnes": 20729
+        }
+      }
+    },
+    "012": {
+      "county": "Meru",
+      "years": {
+        "2019": {
+          "area_ha": 1093,
+          "production_tonnes": 9698
+        },
+        "2020": {
+          "area_ha": 1118,
+          "production_tonnes": 10314
+        },
+        "2021": {
+          "area_ha": 865,
+          "production_tonnes": 7458
+        },
+        "2022": {
+          "area_ha": 997,
+          "production_tonnes": 14386
+        },
+        "2023": {
+          "area_ha": 1308,
+          "production_tonnes": 18099
+        }
+      }
+    },
+    "033": {
+      "county": "Narok",
+      "years": {
+        "2019": {
+          "area_ha": 1146,
+          "production_tonnes": 13155
+        },
+        "2020": {
+          "area_ha": 1420,
+          "production_tonnes": 15503
+        },
+        "2021": {
+          "area_ha": 1186,
+          "production_tonnes": 11982
+        },
+        "2022": {
+          "area_ha": 994,
+          "production_tonnes": 17900
+        },
+        "2023": {
+          "area_ha": 1214,
+          "production_tonnes": 14069
+        }
+      }
+    },
+    "022": {
+      "county": "Kiambu",
+      "years": {
+        "2019": {
+          "area_ha": 1153,
+          "production_tonnes": 9833
+        },
+        "2020": {
+          "area_ha": 1175,
+          "production_tonnes": 11516
+        },
+        "2021": {
+          "area_ha": 1119,
+          "production_tonnes": 9473
+        },
+        "2022": {
+          "area_ha": 855,
+          "production_tonnes": 8348
+        },
+        "2023": {
+          "area_ha": 880,
+          "production_tonnes": 9919
+        }
+      }
+    },
+    "005": {
+      "county": "Lamu",
+      "years": {
+        "2019": {
+          "area_ha": 509,
+          "production_tonnes": 1018
+        },
+        "2020": {
+          "area_ha": 516,
+          "production_tonnes": 764
+        },
+        "2021": {
+          "area_ha": 2,
+          "production_tonnes": 10
+        },
+        "2022": {
+          "area_ha": 268,
+          "production_tonnes": 7722
+        },
+        "2023": {
+          "area_ha": 284,
+          "production_tonnes": 8961
+        }
+      }
+    },
+    "006": {
+      "county": "Taita Taveta",
+      "years": {
+        "2019": {
+          "area_ha": 193,
+          "production_tonnes": 3470
+        },
+        "2020": {
+          "area_ha": 190,
+          "production_tonnes": 4350
+        },
+        "2021": {
+          "area_ha": 190,
+          "production_tonnes": 4413
+        },
+        "2022": {
+          "area_ha": 164,
+          "production_tonnes": 3510
+        },
+        "2023": {
+          "area_ha": 376,
+          "production_tonnes": 6191
+        }
+      }
+    },
+    "021": {
+      "county": "Murang'A",
+      "years": {
+        "2019": {
+          "area_ha": 383,
+          "production_tonnes": 4231
+        },
+        "2020": {
+          "area_ha": 408,
+          "production_tonnes": 3978
+        },
+        "2021": {
+          "area_ha": 502,
+          "production_tonnes": 6471
+        },
+        "2022": {
+          "area_ha": 506,
+          "production_tonnes": 3574
+        },
+        "2023": {
+          "area_ha": 557,
+          "production_tonnes": 6063
+        }
+      }
+    },
+    "045": {
+      "county": "Kisii",
+      "years": {
+        "2019": {
+          "area_ha": 630,
+          "production_tonnes": 9536
+        },
+        "2020": {
+          "area_ha": 869,
+          "production_tonnes": 13299
+        },
+        "2021": {
+          "area_ha": 565,
+          "production_tonnes": 7295
+        },
+        "2022": {
+          "area_ha": 586,
+          "production_tonnes": 5795
+        },
+        "2023": {
+          "area_ha": 550,
+          "production_tonnes": 6046
+        }
+      }
+    },
+    "024": {
+      "county": "West Pokot",
+      "years": {
+        "2019": {
+          "area_ha": 38,
+          "production_tonnes": 388
+        },
+        "2020": {
+          "area_ha": 15,
+          "production_tonnes": 170
+        },
+        "2021": {
+          "area_ha": 18,
+          "production_tonnes": 132
+        },
+        "2022": {
+          "area_ha": 3,
+          "production_tonnes": 15
+        },
+        "2023": {
+          "area_ha": 431,
+          "production_tonnes": 5903
+        }
+      }
+    },
+    "026": {
+      "county": "Trans Nzoia",
+      "years": {
+        "2019": {
+          "area_ha": 432,
+          "production_tonnes": 6386
+        },
+        "2020": {
+          "area_ha": 501,
+          "production_tonnes": 5491
+        },
+        "2021": {
+          "area_ha": 480,
+          "production_tonnes": 6062
+        },
+        "2022": {
+          "area_ha": 401,
+          "production_tonnes": 4997
+        },
+        "2023": {
+          "area_ha": 422,
+          "production_tonnes": 5362
+        }
+      }
+    },
+    "020": {
+      "county": "Kirinyaga",
+      "years": {
+        "2019": {
+          "area_ha": 556,
+          "production_tonnes": 5418
+        },
+        "2020": {
+          "area_ha": 656,
+          "production_tonnes": 5632
+        },
+        "2021": {
+          "area_ha": 1033,
+          "production_tonnes": 12806
+        },
+        "2022": {
+          "area_ha": 371,
+          "production_tonnes": 2641
+        },
+        "2023": {
+          "area_ha": 409,
+          "production_tonnes": 5117
+        }
+      }
+    },
+    "002": {
+      "county": "Kwale",
+      "years": {
+        "2019": {
+          "area_ha": 1050,
+          "production_tonnes": 6077
+        },
+        "2020": {
+          "area_ha": 1229,
+          "production_tonnes": 5656
+        },
+        "2021": {
+          "area_ha": 1092,
+          "production_tonnes": 4900
+        },
+        "2022": {
+          "area_ha": 996,
+          "production_tonnes": 4918
+        },
+        "2023": {
+          "area_ha": 869,
+          "production_tonnes": 4358
+        }
+      }
+    },
+    "038": {
+      "county": "Vihiga",
+      "years": {
+        "2019": {
+          "area_ha": 395,
+          "production_tonnes": 2975
+        },
+        "2020": {
+          "area_ha": 316,
+          "production_tonnes": 2380
+        },
+        "2021": {
+          "area_ha": 320,
+          "production_tonnes": 3729
+        },
+        "2022": {
+          "area_ha": 298,
+          "production_tonnes": 3267
+        },
+        "2023": {
+          "area_ha": 353,
+          "production_tonnes": 4300
+        }
+      }
+    },
+    "019": {
+      "county": "Nyeri",
+      "years": {
+        "2019": {
+          "area_ha": 144,
+          "production_tonnes": 943
+        },
+        "2020": {
+          "area_ha": 142,
+          "production_tonnes": 1724
+        },
+        "2021": {
+          "area_ha": 132,
+          "production_tonnes": 1752
+        },
+        "2022": {
+          "area_ha": 158,
+          "production_tonnes": 1068
+        },
+        "2023": {
+          "area_ha": 232,
+          "production_tonnes": 4286
+        }
+      }
+    },
+    "014": {
+      "county": "Embu",
+      "years": {
+        "2019": {
+          "area_ha": 277,
+          "production_tonnes": 2858
+        },
+        "2020": {
+          "area_ha": 308,
+          "production_tonnes": 4206
+        },
+        "2021": {
+          "area_ha": 342,
+          "production_tonnes": 4321
+        },
+        "2022": {
+          "area_ha": 236,
+          "production_tonnes": 1239
+        },
+        "2023": {
+          "area_ha": 397,
+          "production_tonnes": 4247
+        }
+      }
+    },
+    "036": {
+      "county": "Bomet",
+      "years": {
+        "2019": {
+          "area_ha": 1054,
+          "production_tonnes": 19380
+        },
+        "2020": {
+          "area_ha": 1117,
+          "production_tonnes": 22540
+        },
+        "2021": {
+          "area_ha": 1223,
+          "production_tonnes": 24810
+        },
+        "2022": {
+          "area_ha": 1287,
+          "production_tonnes": 23152
+        },
+        "2023": {
+          "area_ha": 782,
+          "production_tonnes": 4152
+        }
+      }
+    },
+    "030": {
+      "county": "Baringo",
+      "years": {
+        "2019": {
+          "area_ha": 97,
+          "production_tonnes": 630
+        },
+        "2020": {
+          "area_ha": 96,
+          "production_tonnes": 966
+        },
+        "2021": {
+          "area_ha": 25,
+          "production_tonnes": 463
+        },
+        "2022": {
+          "area_ha": 18,
+          "production_tonnes": 302
+        },
+        "2023": {
+          "area_ha": 152,
+          "production_tonnes": 4004
+        }
+      }
+    },
+    "035": {
+      "county": "Kericho",
+      "years": {
+        "2019": {
+          "area_ha": 258,
+          "production_tonnes": 2322
+        },
+        "2020": {
+          "area_ha": 299,
+          "production_tonnes": 2530
+        },
+        "2021": {
+          "area_ha": 497,
+          "production_tonnes": 5467
+        },
+        "2022": {
+          "area_ha": 447,
+          "production_tonnes": 4710
+        },
+        "2023": {
+          "area_ha": 311,
+          "production_tonnes": 3958
+        }
+      }
+    },
+    "016": {
+      "county": "Machakos",
+      "years": {
+        "2019": {
+          "area_ha": 1843,
+          "production_tonnes": 4811
+        },
+        "2020": {
+          "area_ha": 2368,
+          "production_tonnes": 10945
+        },
+        "2021": {
+          "area_ha": 2216,
+          "production_tonnes": 8397
+        },
+        "2022": {
+          "area_ha": 1312,
+          "production_tonnes": 663
+        },
+        "2023": {
+          "area_ha": 813,
+          "production_tonnes": 3426
+        }
+      }
+    },
+    "046": {
+      "county": "Nyamira",
+      "years": {
+        "2019": {
+          "area_ha": 372,
+          "production_tonnes": 10100
+        },
+        "2020": {
+          "area_ha": 324,
+          "production_tonnes": 3525
+        },
+        "2021": {
+          "area_ha": 320,
+          "production_tonnes": 3530
+        },
+        "2022": {
+          "area_ha": 289,
+          "production_tonnes": 2995
+        },
+        "2023": {
+          "area_ha": 298,
+          "production_tonnes": 3410
+        }
+      }
+    },
+    "004": {
+      "county": "Tana River",
+      "years": {
+        "2019": {
+          "area_ha": 71,
+          "production_tonnes": 710
+        },
+        "2020": {
+          "area_ha": 48,
+          "production_tonnes": 720
+        },
+        "2021": {
+          "area_ha": 46,
+          "production_tonnes": 39
+        },
+        "2022": {
+          "area_ha": 69,
+          "production_tonnes": 1241
+        },
+        "2023": {
+          "area_ha": 133,
+          "production_tonnes": 2801
+        }
+      }
+    },
+    "029": {
+      "county": "Nandi",
+      "years": {
+        "2019": {
+          "area_ha": 275,
+          "production_tonnes": 4066
+        },
+        "2020": {
+          "area_ha": 166,
+          "production_tonnes": 2407
+        },
+        "2021": {
+          "area_ha": 133,
+          "production_tonnes": 2080
+        },
+        "2022": {
+          "area_ha": 170,
+          "production_tonnes": 2447
+        },
+        "2023": {
+          "area_ha": 166,
+          "production_tonnes": 2389
+        }
+      }
+    },
+    "023": {
+      "county": "Turkana",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 18,
+          "production_tonnes": 85
+        },
+        "2023": {
+          "area_ha": 145,
+          "production_tonnes": 2281
+        }
+      }
+    },
+    "015": {
+      "county": "Kitui",
+      "years": {
+        "2019": {
+          "area_ha": 353,
+          "production_tonnes": 2425
+        },
+        "2020": {
+          "area_ha": 295,
+          "production_tonnes": 1629
+        },
+        "2021": {
+          "area_ha": 126,
+          "production_tonnes": 226
+        },
+        "2022": {
+          "area_ha": 180,
+          "production_tonnes": 326
+        },
+        "2023": {
+          "area_ha": 450,
+          "production_tonnes": 2062
+        }
+      }
+    },
+    "017": {
+      "county": "Makueni",
+      "years": {
+        "2019": {
+          "area_ha": 550,
+          "production_tonnes": 5890
+        },
+        "2020": {
+          "area_ha": 735,
+          "production_tonnes": 6517
+        },
+        "2021": {
+          "area_ha": 589,
+          "production_tonnes": 4870
+        },
+        "2022": {
+          "area_ha": 404,
+          "production_tonnes": 3787
+        },
+        "2023": {
+          "area_ha": 190,
+          "production_tonnes": 1380
+        }
+      }
+    },
+    "013": {
+      "county": "Tharaka Nithi",
+      "years": {
+        "2019": {
+          "area_ha": 269,
+          "production_tonnes": 2840
+        },
+        "2020": {
+          "area_ha": 300,
+          "production_tonnes": 2399
+        },
+        "2021": {
+          "area_ha": 298,
+          "production_tonnes": 2252
+        },
+        "2022": {
+          "area_ha": 95,
+          "production_tonnes": 390
+        },
+        "2023": {
+          "area_ha": 116,
+          "production_tonnes": 1032
+        }
+      }
+    },
+    "025": {
+      "county": "Samburu",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2021": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2022": {
+          "area_ha": 19,
+          "production_tonnes": 143
+        },
+        "2023": {
+          "area_ha": 58,
+          "production_tonnes": 693
+        }
+      }
+    },
+    "027": {
+      "county": "Uasin Gishu",
+      "years": {
+        "2019": {
+          "area_ha": 104,
+          "production_tonnes": 1203
+        },
+        "2020": {
+          "area_ha": 93,
+          "production_tonnes": 1124
+        },
+        "2021": {
+          "area_ha": 20,
+          "production_tonnes": 216
+        },
+        "2022": {
+          "area_ha": 28,
+          "production_tonnes": 319
+        },
+        "2023": {
+          "area_ha": 40,
+          "production_tonnes": 646
+        }
+      }
+    },
+    "032": {
+      "county": "Nakuru",
+      "years": {
+        "2019": {
+          "area_ha": 133,
+          "production_tonnes": 1023
+        },
+        "2020": {
+          "area_ha": 127,
+          "production_tonnes": 1609
+        },
+        "2021": {
+          "area_ha": 153,
+          "production_tonnes": 1586
+        },
+        "2022": {
+          "area_ha": 93,
+          "production_tonnes": 416
+        },
+        "2023": {
+          "area_ha": 97,
+          "production_tonnes": 529
+        }
+      }
+    },
+    "003": {
+      "county": "Kilifi",
+      "years": {
+        "2019": {
+          "area_ha": 152,
+          "production_tonnes": 1890
+        },
+        "2020": {
+          "area_ha": 171,
+          "production_tonnes": 1200
+        },
+        "2021": {
+          "area_ha": 94,
+          "production_tonnes": 267
+        },
+        "2022": {
+          "area_ha": 59,
+          "production_tonnes": 332
+        },
+        "2023": {
+          "area_ha": 121,
+          "production_tonnes": 491
+        }
+      }
+    },
+    "001": {
+      "county": "Mombasa",
+      "years": {
+        "2019": {
+          "area_ha": 26,
+          "production_tonnes": 260
+        },
+        "2020": {
+          "area_ha": 73,
+          "production_tonnes": 730
+        },
+        "2021": {
+          "area_ha": 20,
+          "production_tonnes": 150
+        },
+        "2022": {
+          "area_ha": 23,
+          "production_tonnes": 195
+        },
+        "2023": {
+          "area_ha": 30,
+          "production_tonnes": 331
+        }
+      }
+    },
+    "031": {
+      "county": "Laikipia",
+      "years": {
+        "2019": {
+          "area_ha": 152,
+          "production_tonnes": 1087
+        },
+        "2020": {
+          "area_ha": 70,
+          "production_tonnes": 338
+        },
+        "2021": {
+          "area_ha": 140,
+          "production_tonnes": 429
+        },
+        "2022": {
+          "area_ha": 40,
+          "production_tonnes": 149
+        },
+        "2023": {
+          "area_ha": 60,
+          "production_tonnes": 313
+        }
+      }
+    },
+    "011": {
+      "county": "Isiolo",
+      "years": {
+        "2019": {
+          "area_ha": 0,
+          "production_tonnes": 0
+        },
+        "2020": {
+          "area_ha": 8,
+          "production_tonnes": 2
+        },
+        "2021": {
+          "area_ha": 16,
+          "production_tonnes": 280
+        },
+        "2022": {
+          "area_ha": 20,
+          "production_tonnes": 87
+        },
+        "2023": {
+          "area_ha": 32,
+          "production_tonnes": 253
+        }
+      }
+    },
+    "047": {
+      "county": "Nairobi",
+      "years": {
+        "2019": {
+          "area_ha": 31,
+          "production_tonnes": 267
+        },
+        "2020": {
+          "area_ha": 24,
+          "production_tonnes": 130
+        },
+        "2021": {
+          "area_ha": 36,
+          "production_tonnes": 221
+        },
+        "2022": {
+          "area_ha": 20,
+          "production_tonnes": 130
+        },
+        "2023": {
+          "area_ha": 30,
+          "production_tonnes": 223
+        }
+      }
+    },
+    "034": {
+      "county": "Kajiado",
+      "years": {
+        "2019": {
+          "area_ha": 44,
+          "production_tonnes": 146
+        },
+        "2020": {
+          "area_ha": 42,
+          "production_tonnes": 140
+        },
+        "2021": {
+          "area_ha": 22,
+          "production_tonnes": 38
+        },
+        "2022": {
+          "area_ha": 27,
+          "production_tonnes": 49
+        },
+        "2023": {
+          "area_ha": 27,
+          "production_tonnes": 88
+        }
+      }
+    },
+    "018": {
+      "county": "Nyandarua",
+      "years": {
+        "2019": {
+          "area_ha": 4,
+          "production_tonnes": 10
+        },
+        "2020": {
+          "area_ha": 6,
+          "production_tonnes": 45
+        },
+        "2021": {
+          "area_ha": 6,
+          "production_tonnes": 45
+        },
+        "2022": {
+          "area_ha": 5,
+          "production_tonnes": 34
+        },
+        "2023": {
+          "area_ha": 6,
+          "production_tonnes": 47
+        }
+      }
+    }
+  }
+}

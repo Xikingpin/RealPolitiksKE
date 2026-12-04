@@ -1,0 +1,5 @@
+metric,period,value_ksh_million,ratio_pct_gdp_reported,source_document,source_locator,source_status,notes
+Actual fiscal deficit including grants,FY2013/14,309400,6.1,National Treasury Annual Public Debt Report 2013-2014,"Chapter 1, Financing of Budget Deficit",OFFICIAL_REPORTED_OUTTURN,Rounded report summary; not the budget estimate or revised budget deficit.
+Net domestic borrowing,FY2013/14,201700,,National Treasury Annual Public Debt Report 2013-2014,"Chapter 1, Financing of Budget Deficit",OFFICIAL_REPORTED_OUTTURN,Rounded report narrative value.
+Net foreign financing,FY2013/14,106400,,National Treasury Annual Public Debt Report 2013-2014,"Chapter 1, Financing of Budget Deficit",OFFICIAL_REPORTED_OUTTURN,Rounded report narrative value.
+Domestic loan receipts,FY2013/14,1300,,National Treasury Annual Public Debt Report 2013-2014,"Chapter 1, Financing of Budget Deficit",OFFICIAL_REPORTED_OUTTURN,Rounded report narrative value.

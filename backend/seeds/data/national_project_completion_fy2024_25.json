@@ -1,0 +1,38 @@
+[
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "1,848 housing units, Shauri Moyo A, Nairobi", "indicator": "% completion of works", "target": 20, "achieved": 29, "variance": 9},
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "3,006 housing units, Shauri Moyo B, Nairobi", "indicator": "% completion of works", "target": 30, "achieved": 13, "variance": -17},
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "5,360 housing units, Mavoko", "indicator": "% completion of works", "target": 20, "achieved": 11, "variance": -9},
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "1,050 housing units, Ruiru", "indicator": "% completion of works", "target": 75, "achieved": 75, "variance": 0},
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "100,000 constituency affordable housing units (national programme)", "indicator": "% completion of works", "target": 15, "achieved": 13.4, "variance": -1.6},
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "1,710 housing units, Starehe, Nairobi", "indicator": "% completion of works", "target": 40, "achieved": 5, "variance": -35},
+  {"state_department": "Housing and Urban Development", "programme": "Housing Development", "sub_programme": "Affordable Housing", "key_output": "975 housing units, Thika", "indicator": "% completion of works", "target": 30, "achieved": 48, "variance": 18},
+
+  {"state_department": "Information Communications Technology & Digital Economy", "programme": "ICT Infrastructure Connectivity", "sub_programme": "ICT and BPO Development", "key_output": "Konza Complex", "indicator": "% Completion", "target": 70, "achieved": 76, "variance": 6},
+
+  {"state_department": "Energy", "programme": "Geothermal Development", "sub_programme": "Geothermal Development", "key_output": "Geothermal skills and human resource capacity", "indicator": "% Completion of KenGen Geothermal capacity programme", "target": 80, "achieved": 80, "variance": 0},
+
+  {"state_department": "Water and Sanitation", "programme": "General Administration, Planning and Support Services", "sub_programme": "Water Policy Management", "key_output": "Construction of Angololo multipurpose dam", "indicator": "% completion of the new infrastructure project", "target": 4, "achieved": 3.14, "variance": -0.86},
+  {"state_department": "Water and Sanitation", "programme": "Water and Sewerage Infrastructure Development", "sub_programme": "National Water and Sanitation Investment", "key_output": "Water supply and sewerage services", "indicator": "% completion of project", "target": 40, "achieved": 35, "variance": -5},
+  {"state_department": "Water and Sanitation", "programme": "Water and Sewerage Infrastructure Development", "sub_programme": "Sanitation Infrastructure Development", "key_output": "Kipkarren Dam — water services to Eldoret", "indicator": "% completion", "target": 70, "achieved": 50, "variance": -20},
+
+  {"state_department": "Irrigation and Land Reclamation", "programme": "Irrigation and Drainage", "sub_programme": "Irrigation and Drainage", "key_output": "Bura Gravity Canal", "indicator": "% completion", "target": 100, "achieved": 94, "variance": -6},
+  {"state_department": "Irrigation and Land Reclamation", "programme": "Water Harvesting and Storage for Irrigation and Flood Control", "sub_programme": "Water Harvesting for Irrigation", "key_output": "Drought Mitigation projects developed", "indicator": "% Completion of projects", "target": 100, "achieved": 100, "variance": 0},
+  {"state_department": "Irrigation and Land Reclamation", "programme": "Water Harvesting and Storage for Irrigation and Flood Control", "sub_programme": "Water Storage for Irrigation", "key_output": "Siyoi-Muruny Dam and Water Supply", "indicator": "% completion", "target": 93.5, "achieved": 91, "variance": -2.5},
+
+  {"state_department": "Forestry", "programme": "Forest Management and Water Towers Conservation", "sub_programme": "Conservation and Management", "key_output": "National Commercial Forestry Strategy", "indicator": "% completion", "target": 100, "achieved": 50, "variance": -50, "note": "source shows achieved as '5O' (OCR-ambiguous letter O vs zero) — read as 50, worth verifying against the source PDF page directly"},
+
+  {"state_department": "Wildlife", "programme": "Wildlife Conservation and Management", "sub_programme": "Wildlife Security, Conservation and Management", "key_output": "Wildlife Resource centres", "indicator": "% Completion of Learning Resource centres", "target": 73, "achieved": 73, "variance": 0},
+  {"state_department": "Wildlife", "programme": "Wildlife Research and Training Institute", "sub_programme": "Wildlife Research and Training", "key_output": "Wildlife Research Training Facilities", "indicator": "% Completion status", "target": 25, "achieved": 0, "variance": -25},
+
+  {"state_department": "East African Community / Regional Development", "programme": "Integrated regional development", "sub_programme": "Integrated Basin-based Development", "key_output": "The National Regional Development Strategy 2033", "indicator": "% Completion", "target": 30, "achieved": 5, "variance": -25},
+
+  {"state_department": "State House / Public Administration", "programme": "General Administration and Support Services", "sub_programme": "Administration and Planning", "key_output": "Nyayo House Refurbishment", "indicator": "Percentage Completion of funded refurbishment phases", "target": 100, "achieved": 25, "variance": -75},
+
+  {"state_department": "Parliamentary Service Commission", "programme": "unspecified (Legislative Support)", "sub_programme": "unspecified", "key_output": "Parliamentary Liaison framework", "indicator": "% Completion", "target": 100, "achieved": 90, "variance": -10},
+  {"state_department": "Parliamentary Service Commission", "programme": "unspecified (Legislative Support)", "sub_programme": "unspecified", "key_output": "National Government guidelines (GLA)", "indicator": "% Completion of guidelines", "target": 100, "achieved": 100, "variance": 0},
+  {"state_department": "Parliamentary Service Commission", "programme": "unspecified (Legislative Support)", "sub_programme": "unspecified", "key_output": "Bills module — Legislative Agenda Tracking Information System (LATIS)", "indicator": "% Completion of Bills module", "target": 80, "achieved": 90, "variance": 10},
+  {"state_department": "Parliamentary Service Commission", "programme": "unspecified (Legislative Support)", "sub_programme": "unspecified", "key_output": "Public Policy Handbook for Kenya", "indicator": "% Completion", "target": 100, "achieved": 100, "variance": 0},
+  {"state_department": "Parliamentary Service Commission", "programme": "Policy Advisory Services", "sub_programme": "Policy Advisory Services", "key_output": "Policy module of LATIS", "indicator": "% completion of the Policy module", "target": 80, "achieved": 70, "variance": -10},
+
+  {"state_department": "State House / Administration", "programme": "Administration of State Lodges", "sub_programme": "unspecified", "key_output": "State Lodge refurbished and maintained", "indicator": "% completion rate of targeted works", "target": 100, "achieved": 100, "variance": 0}
+]

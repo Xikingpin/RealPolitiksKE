@@ -1,0 +1,18 @@
+indicator,value,unit,period,period_basis,source_note,status
+Real GDP growth,5.5,percent,Q2 2015,quarter,Q2 2014 comparable: 6.0%,official_statistical_release
+Average inflation,6.99,percent,Q2 2015,quarter,Q2 2014 comparable: 7.03%,official_statistical_release
+Agriculture sector growth,5.4,percent,Q2 2015,quarter,Q2 2014 comparable: 2.1%,official_statistical_release
+Electricity and water supply growth,10.2,percent,Q2 2015,quarter,,official_statistical_release
+Construction growth,9.9,percent,Q2 2015,quarter,,official_statistical_release
+Manufacturing growth,4.5,percent,Q2 2015,quarter,,official_statistical_release
+Transport and storage growth,6.2,percent,Q2 2015,quarter,,official_statistical_release
+Communication growth,7.6,percent,Q2 2015,quarter,,official_statistical_release
+Accommodation and food services growth,-0.8,percent,Q2 2015,quarter,,official_statistical_release
+Financial and insurance activities growth,6.0,percent,Q2 2015,quarter,,official_statistical_release
+Fruit exports,12080,metric tonnes,Q2 2015,quarter,Export volume; +22.2% year-on-year,official_statistical_release
+Cut flower exports,29357,metric tonnes,Q2 2015,quarter,Export volume; -4.2% year-on-year,official_statistical_release
+Vegetable exports,16023,metric tonnes,Q2 2015,quarter,Export volume,official_statistical_release
+Tea production,93646,metric tonnes,Q2 2015,quarter,Reported production; -17.2% year-on-year,official_statistical_release
+Current account deficit,151209,KES million,Q2 2015,quarter,,official_statistical_release
+Merchandise imports,402014,KES million,Q2 2015,quarter,,official_statistical_release
+Domestic exports,114075,KES million,Q2 2015,quarter,,official_statistical_release

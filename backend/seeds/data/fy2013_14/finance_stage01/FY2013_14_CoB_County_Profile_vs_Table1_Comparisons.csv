@@ -1,0 +1,153 @@
+county_name,indicator,profile_value_kes_million,table1_value_kes_million,difference_profile_minus_table1_kes_million,comparison,review_status
+Baringo,Personnel emoluments,1420.0,1419.592987,0.4070130000000063,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Baringo,Operations and maintenance,1020.0,1024.653957,-4.653956999999991,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Baringo,Development expenditure,366.0,366.484041,-0.4840409999999906,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Baringo,Total expenditure,2800.0,2810.730985,-10.730985000000146,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bomet,Personnel emoluments,970.5,970.528038,-0.028038000000037755,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bomet,Operations and maintenance,863.9,863.890672,0.00932799999998224,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bomet,Development expenditure,1760.0,1718.490824,41.509176000000025,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bomet,Total expenditure,3600.0,3552.909534,47.090466000000106,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bungoma,Personnel emoluments,1750.0,1751.377167,-1.3771670000000995,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bungoma,Operations and maintenance,1770.0,1771.080297,-1.0802969999999732,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bungoma,Development expenditure,562.1,562.121484,-0.021483999999986736,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Bungoma,Total expenditure,4200.0,4160.879324,39.12067599999955,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Busia,Development expenditure,311.8,311.797277,0.0027230000000031396,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Busia,Total expenditure,2500.0,2472.864986,27.135013999999956,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Embu,Personnel emoluments,1920.0,1917.778503,2.2214969999999994,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Embu,Operations and maintenance,679.7,679.655007,0.04499300000009043,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Embu,Development expenditure,148.0,148.017477,-0.01747700000001373,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Embu,Total expenditure,2750.0,2745.450987,4.549012999999832,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Garissa,Personnel emoluments,1050.0,1045.790303,4.209697000000006,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Garissa,Operations and maintenance,636.8,636.766101,0.033898999999905755,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Garissa,Development expenditure,486.8,486.754736,0.0452640000000315,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Garissa,Total expenditure,2170.0,2169.31114,0.6888600000002043,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Homa Bay,Personnel emoluments,1260.0,1257.800744,2.199256000000105,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Homa Bay,Operations and maintenance,1400.0,1403.196945,-3.196944999999914,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Homa Bay,Development expenditure,1300.0,1371.523738,-71.5237380000001,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Homa Bay,Total expenditure,4000.0,4032.521427,-32.52142700000013,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Isiolo,Personnel emoluments,778.6,778.606885,-0.006885000000011132,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Isiolo,Operations and maintenance,757.0,757.177254,-0.17725399999994806,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Isiolo,Development expenditure,500.0,532.265308,-32.265308000000005,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Isiolo,Total expenditure,2000.0,2068.049447,-68.04944699999987,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kakamega,Personnel emoluments,2610.0,2611.749297,-1.7492969999998422,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kakamega,Operations and maintenance,1070.0,1074.528995,-4.528994999999895,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kakamega,Development expenditure,1520.0,1518.854584,1.1454160000000684,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kakamega,Total expenditure,5220.0,5218.632876,1.3671240000003309,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kericho,Personnel emoluments,1400.0,1412.961759,-12.96175900000003,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kericho,Operations and maintenance,739.3,739.281232,0.01876799999990908,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kericho,Development expenditure,642.0,642.35464,-0.3546400000000176,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kiambu,Personnel emoluments,3700.0,3657.124834,42.87516599999981,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kiambu,Development expenditure,1200.0,1155.146706,44.853294000000005,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kilifi,Personnel emoluments,1700.0,1704.790219,-4.790218999999979,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kilifi,Operations and maintenance,1900.0,1882.132694,17.8673060000001,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kirinyaga,Personnel emoluments,935.2,935.175825,0.024175000000013824,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kirinyaga,Operations and maintenance,557.9,557.871371,0.028629000000023552,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kirinyaga,Development expenditure,308.8,308.825637,-0.025636999999960608,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kirinyaga,Total expenditure,1800.0,1801.872833,-1.8728329999999005,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisii,Personnel emoluments,2200.0,2180.529367,19.470632999999907,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisii,Operations and maintenance,1000.0,996.891594,3.1084059999999454,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisii,Development expenditure,1500.0,1575.673962,-75.67396200000007,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisii,Total expenditure,4800.0,4768.837893,31.162107000000105,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisumu,Personnel emoluments,3070.0,3072.293896,-2.2938960000001316,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisumu,Operations and maintenance,1350.0,1300.505318,49.49468200000001,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisumu,Development expenditure,98.9,98.9359,-0.035899999999998045,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kisumu,Total expenditure,4530.0,4526.461462,3.5385379999997895,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kitui,Personnel emoluments,1840.0,1836.140279,3.859721000000036,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kitui,Operations and maintenance,1100.0,1099.475994,0.5240060000000994,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kitui,Total expenditure,3400.0,3441.897729,-41.8977289999998,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kwale,Personnel emoluments,824.9,824.890239,0.009761000000025888,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kwale,Operations and maintenance,2100.0,1239.068352,860.931648,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kwale,Development expenditure,865.3,865.328422,-0.02842200000009143,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Kwale,Total expenditure,2930.0,2929.287013,0.7129869999998846,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Laikipia,Personnel emoluments,1600.0,1606.327134,-6.327133999999887,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Laikipia,Operations and maintenance,705.0,685.584935,19.415065000000027,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Laikipia,Total expenditure,2600.0,2628.711608,-28.71160800000007,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Lamu,Personnel emoluments,384.1,384.1185705,-0.018570499999952972,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Lamu,Operations and maintenance,225.1,225.061859,0.038140999999995984,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Lamu,Development expenditure,119.9,119.86597,0.03403000000000134,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Lamu,Total expenditure,729.0,729.046399,-0.04639899999995123,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Machakos,Total expenditure,6100.0,6069.062423,30.937576999999692,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Makueni,Personnel emoluments,1400.0,1433.0122,-33.01219999999989,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Makueni,Operations and maintenance,1100.0,1103.463526,-3.4635260000000017,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Mandera,Personnel emoluments,1200.0,1223.986235,-23.98623500000008,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Mandera,Operations and maintenance,1300.0,1279.590636,20.409364000000096,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Mandera,Total expenditure,3500.0,3464.067241,35.932758999999805,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Marsabit,Personnel emoluments,594.8,594.821535,-0.021535000000085347,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Marsabit,Operations and maintenance,1300.0,1312.972645,-12.972645000000057,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Marsabit,Total expenditure,2500.0,2508.093389,-8.093389000000116,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Meru,Personnel emoluments,2400.0,2429.135399,-29.13539899999978,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Meru,Operations and maintenance,827.0,827.467128,-0.46712800000000243,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Meru,Total expenditure,3800.0,3822.661756,-22.66175599999997,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Migori,Personnel emoluments,1300.0,1327.4524303599999,-27.45243035999988,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Migori,Operations and maintenance,1900.0,1911.221271,-11.221270999999888,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Migori,Total expenditure,4200.0,4247.332907,-47.33290699999998,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Mombasa,Personnel emoluments,3200.0,3153.76329,46.23671000000013,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Mombasa,Operations and maintenance,1950.0,1948.1793,1.820699999999988,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Mombasa,Total expenditure,5200.0,5209.822896,-9.822895999999673,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Murang’a,Personnel emoluments,1900.0,1877.122206,22.877793999999994,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Murang’a,Operations and maintenance,597.0,597.114071,-0.11407099999996717,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nakuru,Personnel emoluments,3000.0,2956.420377,43.57962300000008,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nakuru,Operations and maintenance,2400.0,2384.919359,15.080641000000014,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nakuru,Development expenditure,477.0,477.640712,-0.6407120000000077,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nakuru,Total expenditure,5900.0,5863.995855,36.00414499999988,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nandi,Personnel emoluments,882.8,882.818223,-0.018223000000034517,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nandi,Operations and maintenance,989.2,989.173341,0.026658999999995103,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nandi,Development expenditure,551.8,551.763788,0.036211999999977706,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nandi,Total expenditure,2400.0,2423.755352,-23.75535200000013,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Narok,Personnel emoluments,1800.0,1752.161428,47.83857200000011,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Narok,Operations and maintenance,1980.0,1975.764009,4.235991000000013,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Narok,Development expenditure,457.6,457.592397,0.007603000000017346,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Narok,Total expenditure,4200.0,4232.737427,-32.737427000000025,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyamira,Personnel emoluments,305.3,305.546675,-0.246674999999982,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyamira,Operations and maintenance,1400.0,1375.28849,24.71151000000009,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyamira,Development expenditure,726.1,726.081528,0.018471999999974287,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyamira,Total expenditure,2400.0,2406.916693,-6.916693000000123,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyandarua,Personnel emoluments,1300.0,1290.632088,9.367911999999933,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyandarua,Operations and maintenance,1030.0,1029.272345,0.7276549999999133,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyandarua,Development expenditure,569.9,569.860854,0.03914599999995971,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyandarua,Total expenditure,2900.0,2889.765287,10.234712999999829,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyeri,Personnel emoluments,2600.0,2567.61143,32.38857000000007,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyeri,Operations and maintenance,772.8,735.991488,36.80851199999995,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyeri,Development expenditure,934.0,934.085484,-0.08548399999995127,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Nyeri,Total expenditure,4270.0,4274.564744,-4.564744000000246,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Samburu,Personnel emoluments,614.0,614.094242,-0.09424200000000837,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Samburu,Operations and maintenance,902.0,902.014848,-0.01484800000002906,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Samburu,Development expenditure,574.4,574.446854,-0.04685400000005302,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Samburu,Total expenditure,2100.0,2090.555944,9.444055999999819,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Siaya,Personnel emoluments,1100.0,1137.240156,-37.24015600000007,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Siaya,Operations and maintenance,945.0,945.242137,-0.24213699999995697,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Siaya,Development expenditure,380.4,380.425747,-0.025747000000023945,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Siaya,Total expenditure,2500.0,2462.90804,37.0919600000002,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Taita Taveta,Personnel emoluments,963.0,963.114162,-0.11416199999996479,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Taita Taveta,Operations and maintenance,529.0,529.312374,-0.31237399999997706,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Taita Taveta,Development expenditure,518.5,518.462646,0.03735400000005029,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Taita Taveta,Total expenditure,2000.0,2010.889182,-10.889181999999892,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tana River,Personnel emoluments,391.8,391.788208,0.011792000000014013,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tana River,Operations and maintenance,901.0,901.0,0.0,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tana River,Development expenditure,32.0,32.240971,-0.24097100000000182,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tana River,Total expenditure,1320.0,1325.029179,-5.029179000000113,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tharaka Nithi,Personnel emoluments,1200.0,1159.434876,40.56512399999997,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tharaka Nithi,Operations and maintenance,506.0,505.996371,0.0036289999999894462,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tharaka Nithi,Development expenditure,532.7,532.702194,-0.0021939999999176507,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Tharaka Nithi,Total expenditure,2200.0,2198.133441,1.866559000000052,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Trans Nzoia,Personnel emoluments,1120.0,1125.788406,-5.788405999999895,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Trans Nzoia,Operations and maintenance,888.0,698.947888,189.05211199999997,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Trans Nzoia,Development expenditure,1010.0,1007.479718,2.520281999999952,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Trans Nzoia,Total expenditure,3020.0,3021.643466,-1.6434659999999894,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Turkana,Personnel emoluments,542.0,542.50069,-0.5006899999999632,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Turkana,Operations and maintenance,942.0,941.699963,0.3000369999999748,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Turkana,Development expenditure,1920.0,1925.118346,-5.118345999999974,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Turkana,Total expenditure,3400.0,3409.318999,-9.318999000000076,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Uasin Gishu,Personnel emoluments,1700.0,1681.530021,18.469978999999967,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Uasin Gishu,Operations and maintenance,847.3,797.264864,50.035135999999966,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Uasin Gishu,Development expenditure,203.8,203.769554,0.030446000000011963,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Uasin Gishu,Total expenditure,2700.0,2732.564439,-32.56443900000022,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Vihiga,Personnel emoluments,997.3,997.273237,0.026762999999959902,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Vihiga,Operations and maintenance,1100.0,1122.78155,-22.781549999999925,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Vihiga,Development expenditure,366.9,366.885671,0.014328999999975167,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Vihiga,Total expenditure,2500.0,2486.940458,13.059541999999965,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+Wajir,Total expenditure,4400.0,4429.045221,-29.04522100000031,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+West Pokot,Personnel emoluments,918.0,918.614293,-0.6142929999999751,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+West Pokot,Operations and maintenance,994.0,994.785551,-0.785551000000055,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+West Pokot,Development expenditure,984.0,984.76381,-0.763810000000035,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check
+West Pokot,Total expenditure,2890.0,2898.163654,-8.163653999999951,"Narrative/profile figures are rounded; compare as approximate, not exact",rounding/definition check

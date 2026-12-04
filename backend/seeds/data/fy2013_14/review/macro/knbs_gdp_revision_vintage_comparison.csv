@@ -1,0 +1,10 @@
+metric,year,value,unit,publication,series_vintage,source_table,notes
+GDP at market prices,2013,3797988,KSh million,KNBS Economic Survey 2014,2014 publication (pre/revised national accounts vintage),Table 2.1,Not directly comparable to later 2009-base revised series without following KNBS revision history.
+GDP at market prices,2013,4730800.5,KSh million,KNBS Economic Survey 2015,"2015 publication, 2009 base/rebased national accounts",Table 0 / Table 2.1,Later publication vintage; preserve separately.
+GDP at market prices,2013,4745100,KSh million,KNBS Economic Survey 2018,2018 publication,Table 0,"Later revision/vintage; source table reports KSh 4,745.1 billion."
+GDP at market prices,2014,5357671.7,KSh million,KNBS Economic Survey 2015,"2015 publication, 2009 base/rebased national accounts",Table 0 / Table 2.1,2014 value in this publication is marked provisional in the source.
+GDP at market prices,2014,5402600,KSh million,KNBS Economic Survey 2018,2018 publication,Table 0,"Later revision/vintage; source table reports KSh 5,402.6 billion."
+Real GDP growth,2013,5.7,percent,KNBS Economic Survey 2015,2015 publication,Table 0,Publication vintage retained.
+Real GDP growth,2013,5.9,percent,KNBS Economic Survey 2018,2018 publication,Table 0,Later publication vintage; not silently substituted.
+Real GDP growth,2014,5.3,percent,KNBS Economic Survey 2015,2015 publication,Table 0,2014 provisional value in source.
+Real GDP growth,2014,5.4,percent,KNBS Economic Survey 2018,2018 publication,Table 0,Later publication vintage.

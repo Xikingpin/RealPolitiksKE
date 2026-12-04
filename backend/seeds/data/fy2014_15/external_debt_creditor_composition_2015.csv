@@ -1,0 +1,10 @@
+as_at,creditor_category,value_kes_million,is_subtotal,source_table
+2015-06-30,Bilateral public external debt,405562,False,Treasury Table 1-2 and Table 3-1
+2015-06-30,Multilateral public external debt,680192,False,Treasury Table 1-2 and Table 3-1
+2015-06-30,Commercial banks,276937,False,Treasury Table 1-2 and Table 3-1
+2015-06-30,Supplier credits,16628,False,Treasury Table 1-2 and Table 3-1
+2015-06-30,Public external debt subtotal,1379319,True,Treasury Table 1-2 and Table 3-1
+2015-06-30,Guaranteed bilateral,39495,False,Treasury Table 1-2 and Table 3-1
+2015-06-30,Guaranteed multilateral,4439,False,Treasury Table 1-2 and Table 3-1
+2015-06-30,Publicly guaranteed external debt subtotal,43934,True,Treasury Table 1-2 and Table 3-1
+2015-06-30,Total external debt including publicly guaranteed,1423252,True,Treasury Table 1-2 and Table 3-1

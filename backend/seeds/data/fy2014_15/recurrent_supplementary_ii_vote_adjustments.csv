@@ -1,0 +1,39 @@
+fiscal_year,round,expenditure_type,vote_code,mda,adjustment_section,net_adjustment_kes,appropriations_in_aid_adjustment_kes,adjustment_direction,source_status
+2014/15,Supplementary II,Recurrent,1011,The Presidency,increase,1777760000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1031,State Department for Planning,increase,706229375,79900000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1032,State Department for Devolution,increase,866812200,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1062,State Department for Science and Technology,increase,3023600000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1081,Ministry of Health,increase,840916096,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1101,State Department for Environment And Natural Resources,increase,288314682,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1111,Ministry of Land Housing and Urban Development,increase,226736215,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1121,"Ministry of Information, Communications and Technology",increase,,200000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1131,Ministry of Sports Culture and Arts,increase,273000000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1151,Ministry of Energy and Petroleum,increase,18222003,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1161,State Department for Agriculture.,increase,1940000000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1162,State Department for Livestock.,increase,5000000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1163,State Department for Fisheries.,increase,12500000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1171,Ministry of Industrialization and Enterprise Development,increase,178200000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1181,State Department for Commerce and Tourism,increase,254351155,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1191,Ministry of Mining,increase,45484107,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1271,Ethics and Anti-Corruption Commission,increase,200000000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1311,Office of the Registrar of Political Parties,increase,9000051,200000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2031,Independent Electoral and Boundaries Commission,increase,681703665,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2081,Salaries and Remuneration Commission,increase,399300000,200000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2091,Teachers Service Commission,increase,3581000000,100000000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2111,Auditor General,increase,120000000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1061,State Department for Education,increase,70664441,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1071,The National Treasury,increase,14632474398,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1091,State Department of Infrastructure,increase,72478701,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1092,State Department of Transport,increase,7927223,15000000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1102,State Department for Water and Regional Authorities,increase,50000000,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1141,Ministry of Labour Social Security and Services,increase,30000000,86750000,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1251,Office of The Attorney General and Department of Justice,increase,250999991,,increase,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1261,The Judiciary,reduction,-1135000000,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,1291,Office of the Director of Public Prosecutions,reduction,-5589991,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2021,National Land Commission,reduction,-62500000,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2041,Parliamentary Service Commission,reduction,-80000000,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2051,Judicial Service Commission,reduction,-100000000,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2061,The Commission on Revenue Allocation,reduction,-7500000,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2071,Public Service Commission,reduction,-25000000,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2121,Controller of Budget,reduction,-34000001,,reduction,Official supplementary estimate
+2014/15,Supplementary II,Recurrent,2131,The Commission on Administrative Justice,reduction,-10500000,518319,reduction,Official supplementary estimate

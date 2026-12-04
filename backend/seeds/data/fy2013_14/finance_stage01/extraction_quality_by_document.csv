@@ -1,0 +1,7 @@
+document,stage,budget_type,pdf_pages,original_head_records,original_item_records,supplementary_code_records,supplementary_vote_records,unparsed_item_rows
+FY-2013-14-Recurrent-Budget.txt,original,recurrent,899,728,11821,0,0,0
+FY-2013-14-Development-Budget.txt,original,development,269,474,1951,0,0,0
+FY-2013-14-Recurrent-Budget-Supplementary-I.txt,supplementary_1,recurrent,365,0,0,143,0,0
+FY-2013-14-Development-Budget-Supplementary-I.txt,supplementary_1,development,212,0,0,46,0,0
+FY-2013-14-Recurrent-Budget-Supplementary-II.txt,supplementary_2,recurrent,297,0,0,864,35,0
+FY-2013-14-Development-Budget-Supplementary-II.txt,supplementary_2,development,192,0,0,46,22,0

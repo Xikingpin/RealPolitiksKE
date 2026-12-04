@@ -1,0 +1,13 @@
+month,period_basis,overall_cpi_index,annual_inflation_pct,cpi_base,source_table,status
+2014-07,calendar_month,150.6,7.67,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2014-08,calendar_month,152.02,8.36,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2014-09,calendar_month,152.24,6.6,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2014-10,calendar_month,151.92,6.43,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2014-11,calendar_month,151.85,6.09,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2014-12,calendar_month,152.51,6.02,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2015-01,calendar_month,153.43,5.53,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2015-02,calendar_month,154.14,5.61,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2015-03,calendar_month,155.86,6.31,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2015-04,calendar_month,158.7,7.08,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2015-05,calendar_month,159.98,6.87,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release
+2015-06,calendar_month,160.46,7.03,February 2009=100,"KNBS CPI and Inflation Rates June 2015, Table 2",official_monthly_release

@@ -1,0 +1,8 @@
+as_at,holder,value_kes_million,share_of_total_pct,is_subcomponent,source_table
+2015-06-30,Banks,793754,55.9,False,Treasury Table 2-2
+2015-06-30,Central Bank,63335,4.5,True,Treasury Table 2-2
+2015-06-30,Commercial banks,730419,51.4,True,Treasury Table 2-2
+2015-06-30,Non-banks,626689,44.1,False,Treasury Table 2-2
+2015-06-30,Non-bank financial institutions,10664,0.8,True,Treasury Table 2-2
+2015-06-30,Other non-bank sources,616025,43.3,True,Treasury Table 2-2
+2015-06-30,Total,1420444,100.0,False,Treasury Table 2-2

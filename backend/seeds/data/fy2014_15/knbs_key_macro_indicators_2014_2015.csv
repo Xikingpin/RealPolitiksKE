@@ -1,0 +1,81 @@
+metric,period_type,period,value,unit,source_table,data_status,publication_vintage,period_basis,year_status
+Population,calendar_year,2014,43.0,million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Population,calendar_year,2015,44.2,million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Real GDP growth,calendar_year,2014,5.3,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Real GDP growth,calendar_year,2015,5.6,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+GDP at market prices,calendar_year,2014,5398020.7,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+GDP at market prices,calendar_year,2015,6224369.9,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Total value of petroleum products,calendar_year,2014,335671.3,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Total value of petroleum products,calendar_year,2015,226125.7,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Trade balance,calendar_year,2014,-1081085.3,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Trade balance,calendar_year,2015,-996511.7,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Money supply M3,calendar_year,2014,2329978.6,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Money supply M3,calendar_year,2015,2658165.5,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Total domestic credit,calendar_year,2014,2375288.9,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Total domestic credit,calendar_year,2015,2830471.9,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Balance of payments current account balance,calendar_year,2014,-527535.7,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Balance of payments current account balance,calendar_year,2015,-424610.2,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Coffee marketed production,calendar_year,2014,42.5,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Coffee marketed production,calendar_year,2015,32.2,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Tea marketed production,calendar_year,2014,445.1,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Tea marketed production,calendar_year,2015,399.2,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Fresh horticultural exports,calendar_year,2014,220.2,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Fresh horticultural exports,calendar_year,2015,238.7,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Maize marketed production,calendar_year,2014,289.4,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Maize marketed production,calendar_year,2015,295.3,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Wheat marketed production,calendar_year,2014,218.0,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Wheat marketed production,calendar_year,2015,227.3,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Sugarcane production,calendar_year,2014,6477.7,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Sugarcane production,calendar_year,2015,6849.2,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Milk sold centrally,calendar_year,2014,541.3,million litres,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Milk sold centrally,calendar_year,2015,600.4,million litres,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Manufacturing output,calendar_year,2014,1831071.0,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Manufacturing output,calendar_year,2015,1986733.0,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Construction output,calendar_year,2014,689649.6,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Construction output,calendar_year,2015,797310.3,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Cement consumption,calendar_year,2014,5196.7,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Cement consumption,calendar_year,2015,5708.8,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Petroleum consumption,calendar_year,2014,3937.9,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Petroleum consumption,calendar_year,2015,4738.5,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Electricity consumption,calendar_year,2014,7415.4,GWh,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Electricity consumption,calendar_year,2015,7826.4,GWh,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Tourism earnings,calendar_year,2014,87080.0,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Tourism earnings,calendar_year,2015,84600.0,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+New motor vehicle and cycle registrations,calendar_year,2014,218057.0,number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+New motor vehicle and cycle registrations,calendar_year,2015,247181.0,number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Rail freight,calendar_year,2014,1509.0,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Rail freight,calendar_year,2015,1575.0,000 tonnes,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Air passengers handled,calendar_year,2014,8882.0,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Air passengers handled,calendar_year,2015,8993.2,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Mobile subscriptions,calendar_year,2014,33632.6,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Mobile subscriptions,calendar_year,2015,37716.0,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Estimated internet users,calendar_year,2014,26163.6,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Estimated internet users,calendar_year,2015,35550.0,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Wage employment,calendar_year,2014,2370.2,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Wage employment,calendar_year,2015,2478.0,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Primary enrolment,calendar_year,2014,9951.0,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Primary enrolment,calendar_year,2015,10090.8,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Secondary enrolment,calendar_year,2014,2309.9,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Secondary enrolment,calendar_year,2015,2559.0,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+University enrolment,calendar_year,2014,443.8,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+University enrolment,calendar_year,2015,507.7,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+TIVET and TTC enrolment,calendar_year,2014,148.1,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+TIVET and TTC enrolment,calendar_year,2015,155.2,000 number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Registered doctors and dentists,calendar_year,2014,10239.0,number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Registered doctors and dentists,calendar_year,2015,10883.0,number,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+GDP per capita current,calendar_year,2014,124710.0,KES/person,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+GDP per capita current,calendar_year,2015,140961.0,KES/person,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+GDP per capita constant,calendar_year,2014,89240.5,KES/person,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+GDP per capita constant,calendar_year,2015,91738.0,KES/person,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Net lending/borrowing percent GDP,calendar_year,2014,-9.3,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Net lending/borrowing percent GDP,calendar_year,2015,-7.6,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Net lending/borrowing,calendar_year,2014,-541270.2,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Net lending/borrowing,calendar_year,2015,-472565.0,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Recurrent revenue and grants,calendar_year,2014,1134495.5,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Recurrent revenue and grants,calendar_year,2015,1474604.7,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+Total expenditure,calendar_year,2014,1950709.1,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+Total expenditure,calendar_year,2015,2223980.0,KSh million,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+External debt service charge percent GDP,calendar_year,2014,1.8,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+External debt service charge percent GDP,calendar_year,2015,1.8,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
+External debt service percent exports goods services,calendar_year,2014,9.9,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,as_published
+External debt service percent exports goods services,calendar_year,2015,11.0,percent,"KNBS Economic Survey 2016, Table 0",as_published,KNBS Economic Survey 2016,calendar_year,provisional
