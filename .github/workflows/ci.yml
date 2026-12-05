@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, 'feature/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Backend tests + data validation
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: backend/package-lock.json }
+      - run: npm ci
+      - name: Syntax-check migrations and scripts
+        run: |
+          for f in $(find src scripts seeds -name '*.js' -o -name '*.cjs') clean_migrations/*.cjs; do node --check "$f"; done
+      - name: Unit + API contract tests (no database is contacted)
+        run: npm test
+        env: { NODE_ENV: test }
+      - name: Validate the FY2013/14 + FY2014/15 data bundle (SHA-256, rows, columns; DB-free)
+        run: npm run validate:data
+
+  frontend:
+    name: Frontend tests + build
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+  schema-smoke:
+    name: Migrations apply to a disposable PostGIS database
+    runs-on: ubuntu-latest
+    needs: backend
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env: { POSTGRES_PASSWORD: ci_only_password, POSTGRES_DB: kfc_ci_test }
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults: { run: { working-directory: backend } }
+    env:
+      DATABASE_URL: postgresql://postgres:ci_only_password@localhost:5432/kfc_ci_test
+      NODE_ENV: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: backend/package-lock.json }
+      - run: npm ci
+      - name: Refuse to continue unless the target is a *_test / *_ci database on localhost
+        run: node -e "import('./src/config/dbSafety.js').then(m => { const t = m.assertSafeTestDatabase(process.env.DATABASE_URL); console.log('safe test target:', t.database) })"
+      - name: Apply clean migrations
+        run: npm run migrate
