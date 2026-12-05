@@ -1,5 +1,6 @@
 import * as macroRepository from '../repositories/macroRepository.js';
 import * as fiscalYearRepository from '../repositories/fiscalYearRepository.js';
+import { classifyStatus } from '../domain/evidence.js';
 
 export const getMacroByYear = async (yearCode) => {
   const fiscalYear = await fiscalYearRepository.getByCode(yearCode);
@@ -19,6 +20,8 @@ export const getMacroByYear = async (yearCode) => {
       source_name: indicator.source_name,
       source_url: indicator.source_url,
       notes: indicator.notes,
+      // macro_data records no source_status, so no classification can be assigned (never guessed).
+      evidence: classifyStatus(null),
     };
   }
 
