@@ -82,7 +82,7 @@ Expected post-load checks include 47 counties, 3 arms, 2 fiscal years, 2 nationa
 The seed recreates the PostGIS extension, which removes county boundary geometries. Load them again with:
 
 ```bash
-npm run load:geojson     # reads etl/data/reference/counties.geojson into counties.boundary
+npm run load:geojson     # reads the per-county GeoJSON files in etl/data/reference/counties/ into counties.boundary
 ```
 
 Without this step the map has no county shapes. This step is non-destructive for fiscal data (it only updates `counties.boundary`).
