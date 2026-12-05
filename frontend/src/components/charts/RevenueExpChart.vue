@@ -2,6 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { Chart, LineController, CategoryScale, LinearScale, PointElement, LineElement, Tooltip, Legend, Filler } from 'chart.js'
 import { useFiscalStore } from '../../stores/fiscalStore.js'
+import { toNumber } from '../../utils/valueState.js'
 
 Chart.register(LineController, CategoryScale, LinearScale, PointElement, LineElement, Tooltip, Legend, Filler)
 const canvas = ref(null)
@@ -9,7 +10,7 @@ const fiscal = useFiscalStore()
 let chart
 const rows = computed(() => fiscal.budgetHistory || [])
 const labels = computed(() => rows.value.map((r) => r.fiscal_year))
-const toTrillions = (value) => Number(value || 0) / 1e12
+const toTrillions = (value) => { const n = toNumber(value); return n === null ? null : n / 1e12 }
 
 const render = async () => {
   await nextTick()

@@ -8,7 +8,7 @@ export const useUiStore = defineStore('ui', {
     playbackMs: 2000,
     mobileNav: false,
     compactMode: false,
-    mapLayer: 'allocation', // allocation | disbursed | execution
+    mapLayer: 'cgbirr_execution', // default is a layer backed by loaded, source-referenced data
     dockOpen: true,
     commandPaletteOpen: false,
   }),

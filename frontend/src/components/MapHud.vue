@@ -16,7 +16,12 @@ const BASE_LAYERS = [
   ['execution', 'Execution rate'],
 ]
 const ENRICHMENT_ENTRIES = Object.entries(ENRICHMENT_LAYERS).map(([key, cfg]) => [key, cfg.label])
-const CROP_OPTIONS = ['maize', 'sorghum', 'finger_millet', 'pearl_millet', 'dry_beans', 'cowpeas', 'green_grams', 'pigeon_peas', 'irish_potatoes', 'sweet_potatoes']
+// Only maize is loaded in this build; other crops would return no data and are not offered.
+const CROP_OPTIONS = ['maize']
+const DEFAULT_LAYER = 'cgbirr_execution'
+const hasAllocationData = computed(() => countyStore.counties.some((c) => Number(c.allocation_records) > 0))
+const visibleBaseLayers = computed(() => (hasAllocationData.value ? BASE_LAYERS : []))
+
 
 const isEnrichmentLayer = (key) => key in ENRICHMENT_LAYERS
 const financeMapBasisNote = computed(() => fiscal.currentYear === '2013/14'
@@ -32,6 +37,13 @@ const calendarYear = computed(() => {
   const start = Number.parseInt(String(fiscal.currentYear || '2014/15').slice(0, 4), 10)
   return Number.isFinite(start) ? start + 1 : 2015
 })
+
+// Fall back to a layer backed by loaded data whenever the chosen fiscal layer has none for this year.
+watch([() => countyStore.counties, () => ui.mapLayer], () => {
+  if (countyStore.counties.length && !hasAllocationData.value && BASE_LAYERS.some(([k]) => k === ui.mapLayer)) ui.setMapLayer(DEFAULT_LAYER)
+}, { immediate: true })
+const calendarMappingNote = computed(() => (isEnrichmentLayer(ui.mapLayer) && ui.mapLayer !== DEFAULT_LAYER && fiscal.currentYear)
+  ? `Calendar year ${calendarYear.value} is used for FY ${fiscal.currentYear} (the year in which the fiscal year ends, 30 June). Values are not re-labelled as fiscal-year totals.` : '')
 
 function selectLayer(key) {
   ui.setMapLayer(key)
@@ -51,9 +63,9 @@ watch([() => ui.mapLayer, calendarYear, () => fiscal.currentYear, () => enrichme
       <div class="map-caption">{{ countyStore.counties.length || 0 }}/47 jurisdictions · FY {{ countyStore.year || '—' }}</div>
     </div>
     <div class="map-overlay map-layers">
-      <div class="map-layers-group-label">FISCAL</div>
-      <button v-for="[key, label] in BASE_LAYERS" :key="key" :class="{ active: ui.mapLayer === key }" @click="selectLayer(key)">{{ label }}</button>
-      <div class="map-layers-group-label">ENRICHMENT</div>
+      <template v-if="visibleBaseLayers.length"><div class="map-layers-group-label">FISCAL</div>
+      <button v-for="[key, label] in visibleBaseLayers" :key="key" :class="{ active: ui.mapLayer === key }" @click="selectLayer(key)">{{ label }}</button></template>
+      <div class="map-layers-group-label">DATA LAYERS</div>
       <button v-for="[key, label] in ENRICHMENT_ENTRIES" :key="key" :class="{ active: ui.mapLayer === key }" @click="selectLayer(key)">{{ label }}</button>
       <select v-if="ui.mapLayer === 'crop_yield'" v-model="enrichment.mapCropSelection" class="crop-select">
         <option v-for="c in CROP_OPTIONS" :key="c" :value="c">{{ c.replace(/_/g,' ') }}</option>
@@ -68,6 +80,8 @@ watch([() => ui.mapLayer, calendarYear, () => fiscal.currentYear, () => enrichme
         <span v-else-if="!Object.keys(enrichment.mapMetricValues).length">No data for this year</span>
         <span v-else-if="ui.mapLayer === 'cgbirr_execution'">{{ financeMapBasisNote }}</span>
         <span v-else>Hatched counties = estimated, not source data</span>
+        <span v-if="calendarMappingNote" class="legend-mapping" data-test="calendar-mapping"> {{ calendarMappingNote }}</span>
+        <span class="legend-mapping"> Grey = no data for that county.</span>
       </div>
     </div>
   </div>

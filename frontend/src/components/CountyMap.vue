@@ -2,7 +2,8 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import L from 'leaflet'
 import { useCountyStore } from '../stores/countyStore.js'
-import { formatCompactKES, formatCompactNumber, formatPercent, numberOrZero } from '../utils/formatters.js'
+import { formatCompactKES, formatCompactNumber, formatPercent,  } from '../utils/formatters.js'
+import { toNumber, maxKnown } from '../utils/valueState.js'
 
 const ENRICHMENT_KEYS = ['population', 'gdp_per_capita', 'poverty', 'health_facilities', 'crop_yield', 'cgbirr_execution']
 
@@ -23,7 +24,9 @@ const geoJson = computed(() => countyStore.featureCollection)
 const isEnrichment = computed(() => ENRICHMENT_KEYS.includes(props.layer))
 
 const lerp = (a, b, t) => Math.round(a + (b - a) * t)
+const NO_DATA_FILL = '#2A3647'
 const colorFor = (value, max) => {
+  if (value === null || value === undefined) return NO_DATA_FILL
   const t = max ? Math.min(1, Math.max(0, value / max)) : 0
   if (t <= 0.5) { const p = t * 2; return `rgb(${lerp(78, 240, p)},${lerp(240, 209, p)},${lerp(200, 102, p)})` }
   const p = (t - 0.5) * 2
@@ -35,20 +38,20 @@ function enrichmentEntry(code) {
 }
 
 const metricFor = (rowProps) => {
-  if (isEnrichment.value) return enrichmentEntry(rowProps.county_code)?.value ?? 0
+  if (isEnrichment.value) return toNumber(enrichmentEntry(rowProps.county_code)?.value)
   if (Number(rowProps.allocation_records || 0) === 0) return null
-  const allocation = numberOrZero(rowProps.total_allocation)
-  const disbursed = numberOrZero(rowProps.total_disbursed)
+  const allocation = toNumber(rowProps.total_allocation)
+  const disbursed = toNumber(rowProps.total_disbursed)
   if (rowProps.__layer === 'disbursed') return disbursed
-  if (rowProps.__layer === 'execution') return allocation > 0 ? (disbursed / allocation) * 100 : 0
+  if (rowProps.__layer === 'execution') return allocation !== null && disbursed !== null && allocation > 0 ? (disbursed / allocation) * 100 : null
   return allocation
 }
 const maxFor = () => {
   if (isEnrichment.value) {
-    const values = Object.values(props.enrichmentData || {}).map((v) => v.value)
-    return values.length ? Math.max(...values, 1) : 1
+    const top = maxKnown(Object.values(props.enrichmentData || {}).map((v) => v.value))
+    return top === null ? 1 : Math.max(top, 1)
   }
-  if (props.layer === 'disbursed') return Math.max(0, ...countyStore.counties.map((c) => numberOrZero(c.total_disbursed)))
+  if (props.layer === 'disbursed') return maxKnown(countyStore.counties.map((c) => c.total_disbursed)) ?? 0
   if (props.layer === 'execution') return 100
   return countyStore.maxAllocation
 }
@@ -75,15 +78,17 @@ function tooltipFor(p) {
   if (isEnrichment.value) {
     const entry = enrichmentEntry(p.county_code)
     const tag = !entry ? 'no data' : entry.is_estimated ? 'estimated' : 'source data'
-    const val = !entry ? '—' : props.layer === 'crop_yield' ? `${Number(entry.value).toFixed(2)} t/ha` : formatCompactNumber(entry.value)
-    return `<div class="map-tooltip"><b>${p.county_name || 'County'}</b><small>${p.county_code || ''}</small><em>${val} · ${tag}</em></div>`
+    const known = toNumber(entry?.value) !== null
+    const tag2 = !entry ? 'no data' : !known ? 'not reported' : tag
+    const val = !known ? '—' : props.layer === 'crop_yield' ? `${Number(entry.value).toFixed(2)} t/ha` : formatCompactNumber(entry.value)
+    return `<div class="map-tooltip"><b>${p.county_name || 'County'}</b><small>${p.county_code || ''}</small><em>${val} · ${tag2}</em></div>`
   }
   if (Number(p.allocation_records || 0) === 0) {
     return `<div class="map-tooltip"><b>${p.county_name || 'County'}</b><small>${p.county_code || ''}</small><em>— · no FY allocation data</em></div>`
   }
-  const allocation = numberOrZero(p.total_allocation)
-  const disbursed = numberOrZero(p.total_disbursed)
-  const rate = allocation > 0 ? formatPercent((disbursed / allocation) * 100, 0) : '—'
+  const allocation = toNumber(p.total_allocation)
+  const disbursed = toNumber(p.total_disbursed)
+  const rate = allocation !== null && disbursed !== null && allocation > 0 ? formatPercent((disbursed / allocation) * 100, 0) : '—'
   return `<div class="map-tooltip"><b>${p.county_name || 'County'}</b><small>${p.county_code || ''}</small><em>${formatCompactKES(p.total_allocation)} · ${rate} disbursed</em></div>`
 }
 

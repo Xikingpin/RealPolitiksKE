@@ -200,3 +200,33 @@ $bg:#0A1128;$navy:#101A34;$slate:#1C2541;$panel:#111B33;$panel2:#0D162B;$border:
 .record-detail-row strong{color:#8FA3C0;text-transform:capitalize;font-weight:600}
 .record-detail-row span{color:#DCE7F2;white-space:pre-wrap}
 @media(max-width:720px){.archive-stamp{display:none}.record-detail-row{grid-template-columns:1fr;gap:4px}}
+
+/* ───────── M1: truthful presentation components ───────── */
+.archive-pill { display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border:1px solid rgba(255,209,102,.45); border-radius:999px; color:#FFD166; font-size:11px; letter-spacing:.08em; }
+.status-dot.dot-checking { background:#7a8699; }
+.status-dot.dot-connected { background:#4EF0C8; }
+.status-dot.dot-unreachable { background:#FF4D5E; }
+.metric-button { background:transparent; border:0; color:inherit; font:inherit; cursor:pointer; text-align:left; }
+.metric-button:focus-visible { outline:2px solid #00D4FF; outline-offset:2px; border-radius:6px; }
+.metric-popover { padding:14px 16px; background:#101a2b; border:1px solid #24364B; color:#D6DEEB; }
+.metric-popover .metric-def { margin:6px 0 10px; font-size:13px; line-height:1.45; }
+.metric-facts { display:grid; grid-template-columns:84px 1fr; gap:4px 10px; font-size:12px; margin:8px 0; }
+.metric-facts dt { color:#7F8FA4; text-transform:uppercase; letter-spacing:.06em; font-size:10.5px; padding-top:1px; }
+.metric-facts dd { margin:0; word-break:break-word; }
+.metric-note { font-size:11px; color:#7F8FA4; margin:8px 0 0; }
+.evidence-badge { display:inline-flex; flex-wrap:wrap; gap:6px; }
+.evidence-chip { font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; padding:2px 8px; border-radius:4px; border:1px solid #33465c; color:#A8B2C8; }
+.ev-official { border-color:#4EF0C8; color:#4EF0C8; } .ev-derived { border-color:#00D4FF; color:#00D4FF; }
+.ev-official_estimate { border-color:#FFD166; color:#FFD166; } .ev-modelled { border-color:#B692FF; color:#B692FF; } .ev-demo { border-color:#FF8A5C; color:#FF8A5C; }
+.vr-pending_review { border-color:#FFD166; color:#FFD166; } .vr-source_checked, .vr-cross_checked { border-color:#4EF0C8; color:#4EF0C8; }
+.vr-disputed { border-color:#FF4D5E; color:#FF4D5E; } .vr-superseded { border-color:#7a8699; color:#7a8699; }
+.ev-unmapped { border-style:dashed; color:#7F8FA4; }
+.derived-card { padding:12px 14px; margin:10px 0; border:1px dashed rgba(0,212,255,.45); border-radius:8px; }
+.derived-card .derived-value { font-size:22px; margin:4px 0 8px; }
+.section-evidence { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:6px 0 10px; }
+.variance-measure { font-size:12px; color:#A8B2C8; margin:4px 0 10px; }
+.variance-row { cursor:pointer; font-size:13px; }
+.variance-row:focus-visible { outline:2px solid #00D4FF; }
+.data-availability { padding:16px 18px; border:1px dashed #33465c; border-radius:10px; margin:12px 0; }
+.data-availability h3 { margin:2px 0 6px; font-size:16px; }
+.data-availability ul { margin:8px 0 0 18px; font-size:13px; }

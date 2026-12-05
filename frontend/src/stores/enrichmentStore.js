@@ -1,4 +1,5 @@
 import { defineStore } from 'pinia'
+import { toNumber } from '../utils/valueState.js'
 import {
   getCountyEconomy, getCountyEconomyMap, getCountyHealth, getCountyHealthMap,
   getCountyCrops, getCountyCropMap, getCountyLivestock,
@@ -53,7 +54,7 @@ export const useEnrichmentStore = defineStore('enrichment', {
           rows = (r.data.data || []).map((d) => ({ county_code: d.county_code, value: d.value, is_estimated: d.is_estimated }))
         }
         const lookup = {}
-        for (const row of rows) lookup[row.county_code] = { value: Number(row.value) || 0, is_estimated: !!row.is_estimated }
+        for (const row of rows) lookup[row.county_code] = { value: toNumber(row.value), is_estimated: !!row.is_estimated }
         this.mapMetricValues = lookup
       } catch (e) {
         this.mapMetricValues = {}

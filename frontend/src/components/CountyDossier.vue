@@ -6,7 +6,6 @@ import DossierEconomy from './dossier/DossierEconomy.vue'
 import DossierHealth from './dossier/DossierHealth.vue'
 import DossierAgriculture from './dossier/DossierAgriculture.vue'
 import DossierBudget from './dossier/DossierBudget.vue'
-import DossierIntegrity from './dossier/DossierIntegrity.vue'
 
 
 const countyStore = useCountyStore()
@@ -14,7 +13,6 @@ const county = computed(() => countyStore.selectedCounty || {})
 
 const TABS = [
   ['overview', 'Overview', DossierOverview],
-  ['integrity', 'Integrity', DossierIntegrity],   // ← new
   ['economy', 'Economy', DossierEconomy],
   ['health', 'Health', DossierHealth],
   ['agriculture', 'Agriculture', DossierAgriculture],

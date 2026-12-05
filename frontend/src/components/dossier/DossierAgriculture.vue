@@ -1,4 +1,5 @@
 <script setup>
+import { sumKnown } from '../../utils/valueState.js'
 import { computed, ref, watch } from 'vue'
 import { useCountyStore } from '../../stores/countyStore.js'
 import { useEnrichmentStore } from '../../stores/enrichmentStore.js'
@@ -42,7 +43,7 @@ function livestockGroup(key) {
 const csg = computed(() => livestockGroup('cattle_sheep_goats')?.metrics || {})
 const dch = computed(() => livestockGroup('donkeys_camels_hives')?.metrics || {})
 const poultry = computed(() => livestockGroup('pigs_rabbits_poultry')?.metrics || {})
-const sum = (obj, keys) => keys.reduce((s, k) => s + (Number(obj?.[k]) || 0), 0)
+const sum = (obj, keys) => sumKnown(keys.map((k) => obj?.[k])).total // null when nothing is reported (never 0)
 </script>
 <template>
   <div class="dossier-stack">

@@ -1,4 +1,5 @@
 <script setup>
+import { toNumber, maxKnown, sumKnown } from '../../utils/valueState.js'
 import { computed, onMounted, ref, watch } from 'vue'
 import { useFiscalStore } from '../../stores/fiscalStore.js'
 import { useUiStore } from '../../stores/uiStore.js'
@@ -54,14 +55,14 @@ function showOnMap() {
   ui.setMapLayer('crop_yield')
 }
 
-const points = computed(() => series.value.map((r) => ({ year: r.data_year, value: Number(r.production_tonnes), is_estimated: !!r.any_estimated })))
+const points = computed(() => series.value.map((r) => ({ year: r.data_year, value: toNumber(r.production_tonnes), is_estimated: !!r.any_estimated })))
 const current = computed(() => series.value.find((r) => Number(r.data_year) === year.value) || null)
-const peak = computed(() => Math.max(0, ...points.value.map((p) => p.value || 0)))
+const peak = computed(() => maxKnown(points.value.map((p) => p.value)) ?? 0)
 const growers = computed(() => countyRows.value.filter((r) => Number(r.production_tonnes) > 0).length)
 const topCounties = computed(() => {
   const rows = countyRows.value
-    .map((r) => ({ code: r.county_code, name: r.county_name, value: Number(r.production_tonnes) || 0 }))
-    .filter((r) => r.value > 0)
+    .map((r) => ({ code: r.county_code, name: r.county_name, value: toNumber(r.production_tonnes) }))
+    .filter((r) => r.value !== null && r.value > 0)
     .sort((a, b) => b.value - a.value)
     .slice(0, 8)
   const max = Math.max(1, ...rows.map((r) => r.value))
@@ -71,8 +72,8 @@ const topCounties = computed(() => {
 const livestockEstimated = computed(() => livestockRows.value.some((r) => r.any_estimated))
 const livestockTotals = computed(() => {
   const m = {}
-  for (const r of livestockRows.value) m[`${r.species_group}.${r.metric}`] = Number(r.total) || 0
-  const sum = (keys) => keys.reduce((acc, k) => acc + (m[k] || 0), 0)
+  for (const r of livestockRows.value) m[`${r.species_group}.${r.metric}`] = toNumber(r.total)
+  const sum = (keys) => sumKnown(keys.map((k) => m[k])).total
   const rows = [
     ['Cattle', sum(['cattle_sheep_goats.cattle_dairy', 'cattle_sheep_goats.cattle_beef'])],
     ['Goats', sum(['cattle_sheep_goats.goats_dairy', 'cattle_sheep_goats.goats_meat'])],
@@ -83,7 +84,7 @@ const livestockTotals = computed(() => {
     ['Pigs', sum(['pigs_rabbits_poultry.pigs'])],
     ['Rabbits', sum(['pigs_rabbits_poultry.rabbits'])],
     ['Beehives', sum(['donkeys_camels_hives.hives_log', 'donkeys_camels_hives.hives_ktbh', 'donkeys_camels_hives.hives_lang', 'donkeys_camels_hives.hives_box'])],
-  ].filter(([, v]) => v > 0)
+  ].filter(([, v]) => v !== null && v > 0)
   const max = Math.max(1, ...rows.map(([, v]) => v))
   return rows.map(([label, value]) => ({ label, value, pct: (value / max) * 100 }))
 })
