@@ -230,3 +230,29 @@ $bg:#0A1128;$navy:#101A34;$slate:#1C2541;$panel:#111B33;$panel2:#0D162B;$border:
 .data-availability { padding:16px 18px; border:1px dashed #33465c; border-radius:10px; margin:12px 0; }
 .data-availability h3 { margin:2px 0 6px; font-size:16px; }
 .data-availability ul { margin:8px 0 0 18px; font-size:13px; }
+
+/* ───────── M3: county budget drill-down ───────── */
+.cbd-head h3 { margin: 2px 0 2px; font-size: 18px; }
+.cbd-period { font-size: 12px; color: #A8B2C8; }
+.cbd-banner { margin: 8px 0 12px; padding: 8px 10px; border: 1px dashed rgba(255,209,102,.5); border-radius: 8px; color: #FFD166; font-size: 12px; line-height: 1.4; }
+.cbd-class { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.cbd-class .metric-note { flex-basis: 100%; margin: 2px 0 0; }
+.cbd-section { margin: 14px 0; }
+.cbd-section h4 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #7F8FA4; margin: 0 0 6px; }
+.cbd-check, .cbd-source { padding: 8px 10px; border: 1px solid #24364B; border-radius: 8px; margin-bottom: 8px; font-size: 13px; }
+.cbd-check p { margin: 4px 0 6px; color: #A8B2C8; }
+.bn-list, .bn-children { list-style: none; margin: 0; padding: 0; }
+.bn { border-bottom: 1px solid rgba(36,54,75,.6); }
+.bn-row { display: grid; grid-template-columns: 24px 1fr auto auto auto; align-items: center; gap: 6px; padding: 6px 4px 6px calc(var(--depth, 0) * 14px); min-height: 34px; }
+.bn-toggle { width: 24px; height: 24px; background: transparent; border: 0; color: #A8B2C8; cursor: pointer; border-radius: 4px; }
+.bn-toggle:focus-visible, .bn-evidence-btn:focus-visible, .bn-archive-btn:focus-visible { outline: 2px solid #00D4FF; outline-offset: 2px; }
+.bn-toggle-spacer { cursor: default; }
+.bn-label { font-size: 13px; line-height: 1.3; }
+.bn-chip { margin-left: 6px; }
+.bn-amount { font-size: 13px; text-align: right; white-space: nowrap; }
+.bn-missing .bn-amount { color: #7F8FA4; }
+.bn-state { font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; color: #7F8FA4; }
+.bn-evidence-btn, .bn-archive-btn { font-size: 11px; background: transparent; border: 1px solid #33465c; color: #A8B2C8; border-radius: 4px; padding: 2px 8px; cursor: pointer; }
+.bn-evidence { margin: 2px 4px 10px 28px; padding: 10px 12px; background: rgba(16,26,43,.7); border: 1px solid #24364B; border-radius: 8px; }
+.bn-excerpt { font-size: 11px; word-break: break-word; }
+@media (max-width: 600px) { .bn-row { grid-template-columns: 24px 1fr auto; } .bn-state, .bn-evidence-btn { grid-column: 2 / -1; justify-self: start; } }

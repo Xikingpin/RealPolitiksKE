@@ -41,3 +41,4 @@ export const getFinanceArchiveOverview = (year) => api.get(`/finance-archive/${e
 export const getFinanceArchiveDatasets = (year) => api.get(`/finance-archive/${encodeURIComponent(year)}/datasets`)
 export const getFinanceArchiveDataset = (year, datasetKey, params = {}) => api.get(`/finance-archive/${encodeURIComponent(year)}/datasets/${encodeURIComponent(datasetKey)}`, { params })
 export const getFinanceArchiveSources = (year) => api.get(`/finance-archive/${encodeURIComponent(year)}/sources`)
+export const getCountyBudgetDrilldown = (countyCode, fiscalYear) => api.get(`/county-budget/${encodeURIComponent(countyCode)}/${encodeURIComponent(fiscalYear)}`)
