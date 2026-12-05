@@ -1,6 +1,7 @@
 <script setup>
 import FiscalYearSelector from './FiscalYearSelector.vue'
 import HeaderMetric from './HeaderMetric.vue'
+import CoatOfArmsWatermark from './CoatOfArmsWatermark.vue'
 import { computed } from 'vue'
 import { useDisplay } from 'vuetify'
 import { useFiscalStore } from '../stores/fiscalStore.js'
@@ -22,7 +23,8 @@ const archiveRange = computed(() => years.value.length ? `${years.value[0]}${yea
 const period = computed(() => formatFiscalPeriod(fiscal.currentFiscalYearRecord))
 </script>
 <template>
-  <header class="command-header">
+  <header class="command-header" :class="{ 'command-header--collapsed': ui.headerCollapsed }" role="banner">
+    <CoatOfArmsWatermark />
     <div class="header-brand">
       <v-btn v-if="!display.mdAndUp" icon variant="text" size="36" aria-label="Open navigation" @click="ui.mobileNav = !ui.mobileNav"><i class="mdi mdi-menu"/></v-btn>
       <div class="kenya-flag"><span class="flag-black"/><span class="flag-red"/><span class="flag-green"/></div>
@@ -30,12 +32,13 @@ const period = computed(() => formatFiscalPeriod(fiscal.currentFiscalYearRecord)
     </div>
     <div class="header-center">
       <span class="archive-pill" title="The loaded fiscal years are historical records, not current statistics."><i class="mdi mdi-archive-outline"/> HISTORICAL ARCHIVE · FY {{ archiveRange }}</span>
-      <span v-if="fiscal.currentYear" data-test="fy-period">FY {{ fiscal.currentYear }} · {{ period }}</span>
+      <span v-if="fiscal.currentYear" class="fy-period" data-test="fy-period">FY {{ fiscal.currentYear }} · {{ period }}</span>
     </div>
     <div class="header-metrics">
       <FiscalYearSelector />
       <HeaderMetric v-for="m in metrics" v-show="display.lgAndUp" :key="m.key" :label="DEF[m.key].label.toUpperCase()" :display="m.display" :tone="m.tone" :icon="m.icon" :definition="DEF[m.key].definition" :entry="m.entry" :basis="m.basis || null" />
-      <v-btn icon variant="text" size="34" class="header-tool" aria-label="Toggle compact mode" @click="ui.compactMode = !ui.compactMode"><i class="mdi" :class="ui.compactMode ? 'mdi-arrow-expand' : 'mdi-arrow-collapse'"/></v-btn>
+      <v-btn icon variant="text" size="34" class="header-tool" aria-label="Toggle compact side panel" @click="ui.compactMode = !ui.compactMode"><i class="mdi" :class="ui.compactMode ? 'mdi-arrow-expand' : 'mdi-arrow-collapse'"/></v-btn>
+      <v-btn icon variant="text" size="34" class="header-tool" :aria-expanded="!ui.headerCollapsed" :aria-label="ui.headerCollapsed ? 'Expand header' : 'Collapse header'" data-test="header-toggle" @click="ui.toggleHeader()"><i class="mdi" :class="ui.headerCollapsed ? 'mdi-chevron-down' : 'mdi-chevron-up'" aria-hidden="true"/></v-btn>
     </div>
   </header>
 </template>

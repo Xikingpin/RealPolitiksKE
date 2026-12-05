@@ -10,6 +10,8 @@ import AgricultureTab from './tabs/AgricultureTab.vue'
 import MiningEnergyTab from './tabs/MiningEnergyTab.vue'
 import ProjectsTab from './tabs/ProjectsTab.vue'
 import FinanceArchiveTab from './tabs/FinanceArchiveTab.vue'
+import EducationTab from './tabs/EducationTab.vue'
+import HealthTab from './tabs/HealthTab.vue'
 
 const ui = useUiStore()
 // Defence, Parliament and Gazette modules are quarantined in /legacy (decisions A3, A7).
@@ -23,6 +25,8 @@ const components = {
   'Mining & Energy': MiningEnergyTab,
   'National Projects': ProjectsTab,
   'Finance Archive': FinanceArchiveTab,
+  Education: EducationTab,
+  Health: HealthTab,
 }
 const active = computed(() => components[ui.activeTab] || OverviewTab)
 </script>

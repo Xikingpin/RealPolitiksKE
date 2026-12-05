@@ -1,4 +1,5 @@
 import { defineStore } from 'pinia'
+import { initialHeaderCollapsed } from '../utils/layout.js'
 
 export const useUiStore = defineStore('ui', {
   state: () => ({
@@ -8,6 +9,7 @@ export const useUiStore = defineStore('ui', {
     playbackMs: 2000,
     mobileNav: false,
     compactMode: false,
+    headerCollapsed: initialHeaderCollapsed(typeof window !== 'undefined' ? window.innerWidth : undefined),
     mapLayer: 'cgbirr_execution', // default is a layer backed by loaded, source-referenced data
     dockOpen: true,
     commandPaletteOpen: false,
@@ -20,6 +22,8 @@ export const useUiStore = defineStore('ui', {
     setPlaybackMs(value) { this.playbackMs = Number(value) || 2000 },
     setMapLayer(layer) { this.mapLayer = layer },
     toggleDock() { this.dockOpen = !this.dockOpen },
+    openDock() { this.dockOpen = true },
+    toggleHeader() { this.headerCollapsed = !this.headerCollapsed },
     openCommandPalette() { this.commandPaletteOpen = true },
     closeCommandPalette() { this.commandPaletteOpen = false },
   },

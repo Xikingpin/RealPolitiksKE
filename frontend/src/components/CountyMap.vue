@@ -4,6 +4,8 @@ import L from 'leaflet'
 import { useCountyStore } from '../stores/countyStore.js'
 import { formatCompactKES, formatCompactNumber, formatPercent,  } from '../utils/formatters.js'
 import { toNumber, maxKnown } from '../utils/valueState.js'
+import { countyMapPadding } from '../utils/layout.js'
+import { useUiStore } from '../stores/uiStore.js'
 
 const ENRICHMENT_KEYS = ['population', 'gdp_per_capita', 'poverty', 'health_facilities', 'crop_yield', 'cgbirr_execution']
 
@@ -16,6 +18,13 @@ const emit = defineEmits(['county-click'])
 const countyStore = useCountyStore()
 const mapEl = ref(null)
 let map = null
+const ui = useUiStore()
+// Keep a selected county to the LEFT of the floating dossier (or above the mobile bottom sheet).
+const countyFlyOptions = () => ({
+  ...countyMapPadding({ width: window.innerWidth, height: window.innerHeight, dockOpen: true, compact: ui.compactMode }),
+  maxZoom: 8.4,
+  duration: 0.75,
+})
 let geoLayer = null
 let tileLayer = null
 
@@ -105,7 +114,7 @@ function redraw() {
         mouseover: () => { if (p.county_code !== props.selectedCode) layer.setStyle({ weight: 2.5, color: '#00D4FF', fillOpacity: 0.9, opacity: 1 }) },
         mouseout: () => geoLayer.resetStyle(layer),
         click: () => {
-          map.flyToBounds(layer.getBounds(), { padding: [60, 60], maxZoom: 8.4, duration: 0.75 })
+          map.flyToBounds(layer.getBounds(), countyFlyOptions())
           emit('county-click', p)
         },
       })
@@ -142,7 +151,7 @@ watch(() => props.enrichmentData, restyleOnly, { deep: true })
 function flyToCounty(code) {
   if (!geoLayer || !map) return
   geoLayer.eachLayer((layer) => {
-    if (layer.feature?.properties?.county_code === code) map.flyToBounds(layer.getBounds(), { padding: [60, 60], maxZoom: 8.4, duration: 0.75 })
+    if (layer.feature?.properties?.county_code === code) map.flyToBounds(layer.getBounds(), countyFlyOptions())
   })
 }
 watch(() => props.selectedCode, (value) => { restyleOnly(); if (!value) resetView(); else flyToCounty(value) })
