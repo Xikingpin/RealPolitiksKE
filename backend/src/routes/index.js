@@ -10,6 +10,7 @@ import countyAgricultureRoutes from './countyAgricultureRoutes.js';
 import countyBudgetPerformanceRoutes from './countyBudgetPerformanceRoutes.js';
 import nationalProjectRoutes from './nationalProjectRoutes.js';
 import financeArchiveRoutes from './financeArchiveRoutes.js';
+import countyBudgetRoutes from './countyBudgetRoutes.js';
 
 const router = express.Router();
 
@@ -24,5 +25,6 @@ router.use('/county-agriculture', countyAgricultureRoutes);
 router.use('/county-budget-performance', countyBudgetPerformanceRoutes);
 router.use('/national-projects', nationalProjectRoutes);
 router.use('/finance-archive', financeArchiveRoutes);
+router.use('/county-budget', countyBudgetRoutes);
 
 export default router;
