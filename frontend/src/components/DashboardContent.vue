@@ -5,28 +5,28 @@ import OverviewTab from './tabs/OverviewTab.vue'
 import EconomyTab from './tabs/EconomyTab.vue'
 import BudgetTab from './tabs/BudgetTab.vue'
 import GovernmentTab from './tabs/GovernmentTab.vue'
-import ParliamentTab from './tabs/ParliamentTab.vue'
 import CountiesTab from './tabs/CountiesTab.vue'
 import AgricultureTab from './tabs/AgricultureTab.vue'
 import MiningEnergyTab from './tabs/MiningEnergyTab.vue'
 import ProjectsTab from './tabs/ProjectsTab.vue'
-import GazetteTab from './tabs/GazetteTab.vue'
 import FinanceArchiveTab from './tabs/FinanceArchiveTab.vue'
+import EducationTab from './tabs/EducationTab.vue'
+import HealthTab from './tabs/HealthTab.vue'
 
 const ui = useUiStore()
-// Defense is intentionally absent from the public product (DefenseTab.vue is kept on disk, unlinked).
+// Defence, Parliament and Gazette modules are quarantined in /legacy (decisions A3, A7).
 const components = {
   Overview: OverviewTab,
   Economy: EconomyTab,
   'National Budget': BudgetTab,
   Government: GovernmentTab,
-  Parliament: ParliamentTab,
   Counties: CountiesTab,
   Agriculture: AgricultureTab,
   'Mining & Energy': MiningEnergyTab,
   'National Projects': ProjectsTab,
-  Gazette: GazetteTab,
   'Finance Archive': FinanceArchiveTab,
+  Education: EducationTab,
+  Health: HealthTab,
 }
 const active = computed(() => components[ui.activeTab] || OverviewTab)
 </script>

@@ -1,0 +1,542 @@
+{
+  "success": true,
+  "data": {
+    "county": {
+      "code": "018",
+      "name": "Nyandarua"
+    },
+    "fiscal_year": "2014/15",
+    "period": {
+      "start": "2014-07-01",
+      "end": "2015-06-30"
+    },
+    "data_status": "HISTORICAL_RECORD_NOT_CURRENT_STATISTICS",
+    "review_notice": "Values are staged transcriptions from Controller of Budget reports and await independent review.",
+    "availability": "available",
+    "sections": [
+      {
+        "id": "budget",
+        "title": "Approved budget",
+        "nodes": [
+          {
+            "id": "fy14.budget_total_kes",
+            "label": "Approved budget (as reported)",
+            "amount": 4450000000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": [
+              {
+                "id": "fy14.budget_recurrent_kes",
+                "label": "Approved recurrent allocation (as reported)",
+                "amount": null,
+                "unit": "KES",
+                "state": "missing",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": [],
+                "missing_reason": "Not stated in the loaded source data for this county and year."
+              },
+              {
+                "id": "fy14.budget_development_kes",
+                "label": "Approved development allocation (as reported)",
+                "amount": null,
+                "unit": "KES",
+                "state": "missing",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": [],
+                "missing_reason": "Not stated in the loaded source data for this county and year."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "transfers_revenue",
+        "title": "Transfers and own-source revenue",
+        "nodes": [
+          {
+            "id": "fy14.national_transfers_received_kes",
+            "label": "National transfers received (as reported)",
+            "amount": 3410000000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": []
+          },
+          {
+            "id": "fy14.own_source_revenue_actual_kes",
+            "label": "Own-source revenue collected",
+            "amount": 240629472,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": [
+              {
+                "id": "fy14.osr.q1",
+                "label": "Own-source revenue, quarter 1",
+                "amount": 26862669,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_own_source_revenue_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": []
+              },
+              {
+                "id": "fy14.osr.q2",
+                "label": "Own-source revenue, quarter 2",
+                "amount": 25013247,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_own_source_revenue_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": []
+              },
+              {
+                "id": "fy14.osr.q3",
+                "label": "Own-source revenue, quarter 3",
+                "amount": 100705132,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_own_source_revenue_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": []
+              },
+              {
+                "id": "fy14.osr.q4",
+                "label": "Own-source revenue, quarter 4",
+                "amount": 88048424,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_own_source_revenue_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "fy14.own_source_revenue_target_kes",
+            "label": "Own-source revenue target",
+            "amount": 200000000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": []
+          },
+          {
+            "id": "fy14.own_source_revenue_to_target_pct",
+            "label": "Own-source revenue as % of target (as reported)",
+            "amount": 120.3,
+            "unit": "percent",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "expenditure",
+        "title": "Recurrent and development expenditure",
+        "nodes": [
+          {
+            "id": "fy14.total_county_expenditure_kes",
+            "label": "Total county expenditure (as reported)",
+            "amount": null,
+            "unit": "KES",
+            "state": "missing",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": [
+              {
+                "id": "fy14.recurrent_expenditure_kes",
+                "label": "Recurrent expenditure (as reported)",
+                "amount": null,
+                "unit": "KES",
+                "state": "missing",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": [],
+                "missing_reason": "Not stated in the loaded source data for this county and year."
+              },
+              {
+                "id": "fy14.development_expenditure_kes",
+                "label": "Development expenditure (as reported)",
+                "amount": null,
+                "unit": "KES",
+                "state": "missing",
+                "derived": false,
+                "evidence": {
+                  "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+                  "evidence_class": null,
+                  "verification_status": null,
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": false
+                  }
+                },
+                "source": {
+                  "document": "Controller of Budget Annual County BIRR FY2014/15",
+                  "pdf_page": "230",
+                  "printed_page": null,
+                  "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+                  "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+                  "dataset_key": null,
+                  "row_number": null,
+                  "excerpt": null
+                },
+                "children": [],
+                "missing_reason": "Not stated in the loaded source data for this county and year."
+              }
+            ],
+            "missing_reason": "Not stated in the loaded source data for this county and year."
+          },
+          {
+            "id": "fy14.recurrent_absorption_rate_pct",
+            "label": "Recurrent absorption rate (as reported)",
+            "amount": null,
+            "unit": "percent",
+            "state": "missing",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": [],
+            "missing_reason": "Not stated in the loaded source data for this county and year."
+          },
+          {
+            "id": "fy14.development_absorption_rate_pct",
+            "label": "Development absorption rate (as reported)",
+            "amount": null,
+            "unit": "percent",
+            "state": "missing",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": [],
+            "missing_reason": "Not stated in the loaded source data for this county and year."
+          },
+          {
+            "id": "fy14.expenditure_as_pct_of_released_funds",
+            "label": "Expenditure as % of released funds (as reported)",
+            "amount": null,
+            "unit": "percent",
+            "state": "missing",
+            "derived": false,
+            "evidence": {
+              "source_status": "controller_of_budget_reported_narrative; some fields unavailable in text pattern",
+              "evidence_class": null,
+              "verification_status": null,
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": false
+              }
+            },
+            "source": {
+              "document": "Controller of Budget Annual County BIRR FY2014/15",
+              "pdf_page": "230",
+              "printed_page": null,
+              "table": "CoB Annual County BIRR FY2014/15 – county narrative",
+              "dataset_file": "county_financial_performance_narrative_47_counties.csv",
+              "dataset_key": null,
+              "row_number": null,
+              "excerpt": null
+            },
+            "children": [],
+            "missing_reason": "Not stated in the loaded source data for this county and year."
+          }
+        ]
+      }
+    ],
+    "checks": [],
+    "notes": [
+      "FY2014/15 values are transcribed from narrative text; fields the extraction could not find are shown as not reported."
+    ],
+    "classification_availability": {
+      "economic": "not_available",
+      "programme": "not_available",
+      "note": "Economic and programme classifications are not present in the loaded FY2014/15 county sources and are not estimated."
+    },
+    "source_documents": [
+      "Controller of Budget Annual County BIRR FY2014/15"
+    ],
+    "sources": [
+      {
+        "file": "Controller of Budget Annual County BIRR FY2014/15",
+        "register_entry": "not found"
+      }
+    ]
+  }
+}

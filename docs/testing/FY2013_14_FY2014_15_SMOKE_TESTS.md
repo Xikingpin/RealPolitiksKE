@@ -1,6 +1,6 @@
 # Two-year local smoke test
 
-After setup and `npm run seed`, start the backend and frontend and test:
+After setup, seeding a **disposable** database and `npm run load:geojson` (county boundaries; the seed removes them), start the backend and frontend and test:
 
 1. `GET http://localhost:5000/health` returns healthy.
 2. `GET http://localhost:5000/api/fiscal-years` lists FY 2013/14 and FY 2014/15; FY 2014/15 is current.

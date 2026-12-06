@@ -5,7 +5,6 @@ import { formatCompactKES } from '../../utils/formatters.js'
 
 const fiscal = useFiscalStore()
 const b = computed(() => fiscal.currentBudget || {})
-const parliamentCount = computed(() => (fiscal.parliament || []).length)
 
 // Constitutional descriptions (structure of the state — not fiscal claims).
 const arms = [
@@ -43,7 +42,6 @@ const arms = [
         <p>{{ a.role }}</p>
         <div class="gov-arm-meta">
           <span class="status-badge status-unknown">Vote-level allocation not yet loaded</span>
-          <span v-if="a.key === 'legislature'" class="gov-fact"><i class="mdi mdi-file-document-outline" /> {{ parliamentCount }} parliamentary records for FY {{ fiscal.currentYear }}</span>
         </div>
       </article>
     </div>

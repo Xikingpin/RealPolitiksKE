@@ -7,16 +7,19 @@ import PieChart from '../charts/PieChart.vue'
 import GaugeChart from '../charts/GaugeChart.vue'
 import ChartContainer from '../charts/ChartContainer.vue'
 import { formatCompactKES, formatPercent } from '../../utils/formatters.js'
+import { toNumber } from '../../utils/valueState.js'
+import DerivedMetricCard from '../DerivedMetricCard.vue'
+import EvidenceBadge from '../EvidenceBadge.vue'
 
 const fiscal = useFiscalStore()
 const ui = useUiStore()
 const budget = computed(() => fiscal.currentBudget || {})
 const history = computed(() => fiscal.budgetHistory || [])
 const composition = computed(() => [budget.value.recurrent_expenditure, budget.value.development_expenditure].filter((v) => Number(v) > 0))
-const spend = computed(() => Number(budget.value.actual_expenditure) || 0)
-const share = (v) => (spend.value > 0 && v != null ? Math.min(100, (Number(v) / spend.value) * 100) : null)
-const fmtKES = (value) => value == null ? '—' : formatCompactKES(value)
-const fmtPct = (value, digits = 1) => value == null ? '—' : formatPercent(value, digits)
+const spend = computed(() => toNumber(budget.value.actual_expenditure))
+const share = (v) => (spend.value !== null && spend.value > 0 && toNumber(v) !== null ? Math.min(100, (toNumber(v) / spend.value) * 100) : null)
+const fmtKES = (value) => formatCompactKES(value)
+const fmtPct = (value, digits = 1) => formatPercent(value, digits)
 const rows = computed(() => [
   ['Tax + non-tax revenue forecast', budget.value.revenue_forecast, false],
   ['Tax + non-tax revenue receipts', budget.value.revenue_actual, false],
@@ -33,10 +36,12 @@ const rows = computed(() => [
   <div class="section-stack">
     <div class="hero-strip"><div><div class="eyebrow">NATIONAL BUDGET</div><h1>Appropriation &amp; Fiscal Position · {{ fiscal.currentYear }}</h1><p>National-government estimates and Controller of Budget outturn. The two fiscal years use their source-reported estimate bases; measurement notes are retained below.</p></div></div>
 
+    <div class="section-evidence"><EvidenceBadge :evidence="budget.evidence" /> <span class="metric-note">Source: {{ budget.source_document || '—' }}<template v-if="budget.source_table"> · {{ budget.source_table }}</template></span></div>
+    <DerivedMetricCard :derived="fiscal.derivedRevenueMinusExpenditure" />
     <div class="tile-grid">
       <div class="tile"><span class="eyebrow">TAX + NON-TAX REVENUE</span><strong class="mono">{{ fmtKES(budget.revenue_actual) }}</strong></div>
       <div class="tile"><span class="eyebrow">EXPENDITURE</span><strong class="mono">{{ fmtKES(budget.actual_expenditure) }}</strong></div>
-      <div class="tile"><span class="eyebrow">DEFICIT</span><strong class="mono red-accent">{{ fmtKES(budget.fiscal_deficit) }}</strong></div>
+      <div class="tile"><span class="eyebrow">DEFICIT</span><strong class="mono">{{ fmtKES(budget.fiscal_deficit) }}</strong></div>
       <div class="tile"><span class="eyebrow">EXECUTION RATE</span><strong class="mono">{{ fmtPct(fiscal.executionRate, 1) }}</strong></div>
     </div>
 

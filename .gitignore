@@ -58,3 +58,7 @@ venv/
 *.pfx
 
 # Keep source data and documentation; do not ignore ETL reference files.
+
+# Verified database dumps (may contain valuable data; never commit)
+backend/backups/*
+!backend/backups/.gitkeep

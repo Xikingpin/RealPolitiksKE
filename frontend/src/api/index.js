@@ -15,10 +15,6 @@ export const getMacroHistory = (indicator) => api.get(`/macro/indicators/${encod
 export const getCounties = (year) => api.get('/counties', { params: year ? { year } : {} })
 export const getCounty = (code, year) => api.get(`/counties/${encodeURIComponent(code)}`, { params: year ? { year } : {} })
 export const getCountyAllocations = (year) => api.get(`/county-allocations/year/${encodeURIComponent(year)}`)
-export const getGazette = (year) => api.get(`/gazette/year/${encodeURIComponent(year)}`)
-export const getDefense = (year) => api.get(`/defense/${encodeURIComponent(year)}`)
-export const getDefenseHistory = () => api.get('/defense/history')
-export const getParliament = (year) => api.get(`/parliament/year/${encodeURIComponent(year)}`)
 
 // Enrichment layers (population, GDP, poverty, health, agriculture, budget execution, national projects)
 export const getCountyEconomy = (code) => api.get(`/county-economy/${encodeURIComponent(code)}`)
@@ -45,3 +41,4 @@ export const getFinanceArchiveOverview = (year) => api.get(`/finance-archive/${e
 export const getFinanceArchiveDatasets = (year) => api.get(`/finance-archive/${encodeURIComponent(year)}/datasets`)
 export const getFinanceArchiveDataset = (year, datasetKey, params = {}) => api.get(`/finance-archive/${encodeURIComponent(year)}/datasets/${encodeURIComponent(datasetKey)}`, { params })
 export const getFinanceArchiveSources = (year) => api.get(`/finance-archive/${encodeURIComponent(year)}/sources`)
+export const getCountyBudgetDrilldown = (countyCode, fiscalYear) => api.get(`/county-budget/${encodeURIComponent(countyCode)}/${encodeURIComponent(fiscalYear)}`)

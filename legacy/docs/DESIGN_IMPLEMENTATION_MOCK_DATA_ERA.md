@@ -1,3 +1,5 @@
+> **QUARANTINED / SUPERSEDED.** Describes the FY2024/25-era or mock-data build and contradicts the current project rules (see `CLAUDE.md`). Kept for provenance only. Do not follow its instructions.
+
 # Design implementation pass — what changed, what was found, what is deferred
 
 Verified on a clean database through to a headless-browser run (see `verification/`). Everything

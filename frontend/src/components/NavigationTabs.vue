@@ -5,8 +5,8 @@ import { useDisplay } from 'vuetify'
 import { useUiStore } from '../stores/uiStore.js'
 import { useCountyStore } from '../stores/countyStore.js'
 import { NAV_TABS } from '../constants/navigation.js'
+import SystemStatus from './SystemStatus.vue'
 const ui = useUiStore(); const display = useDisplay(); const fiscal = useFiscalStore(); const county = useCountyStore()
-const fiscalYearCount = computed(() => fiscal.fiscalYears.length || 0)
 const drawer = computed({ get: () => display.mdAndUp.value || ui.mobileNav, set: v => { if (!display.mdAndUp.value) ui.mobileNav = v } })
 const tabs = NAV_TABS
 function selectTab(label) {
@@ -28,12 +28,7 @@ function selectTab(label) {
       </li>
     </ul>
     <div class="drawer-spacer"/>
-    <div class="drawer-status">
-      <div class="system-state"><span class="status-dot"/> SYSTEMS NOMINAL</div>
-      <div class="drawer-status-row"><span>API LINK</span><strong>CONNECTED</strong></div>
-      <div class="drawer-status-row"><span>POSTGIS</span><strong>ONLINE</strong></div>
-      <div class="drawer-status-row"><span>DATASET</span><strong>{{ fiscalYearCount || 14 }} YEARS</strong></div>
-    </div>
+    <SystemStatus />
   </nav>
 
   <v-navigation-drawer v-else v-model="drawer" temporary width="222" class="command-drawer" elevation="0">
@@ -48,11 +43,6 @@ function selectTab(label) {
       </v-list-item>
     </v-list>
     <div class="drawer-spacer"/>
-    <div class="drawer-status">
-      <div class="system-state"><span class="status-dot"/> SYSTEMS NOMINAL</div>
-      <div class="drawer-status-row"><span>API LINK</span><strong>CONNECTED</strong></div>
-      <div class="drawer-status-row"><span>POSTGIS</span><strong>ONLINE</strong></div>
-      <div class="drawer-status-row"><span>DATASET</span><strong>{{ fiscalYearCount || 14 }} YEARS</strong></div>
-    </div>
+    <SystemStatus />
   </v-navigation-drawer>
 </template>

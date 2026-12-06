@@ -13,6 +13,12 @@ export default defineConfig({
       },
     },
   },
+  test: {
+    environment: 'jsdom',
+    include: ['tests/**/*.test.js'],
+    server: { deps: { inline: ['vuetify'] } },
+    css: false,
+  },
   build: {
     target: 'es2022',
     sourcemap: false,

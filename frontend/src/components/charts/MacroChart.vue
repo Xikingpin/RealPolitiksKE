@@ -1,4 +1,5 @@
 <script setup>
+import { toNumber } from '../../utils/valueState.js'
 import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { Chart, BarController, CategoryScale, LinearScale, BarElement, Tooltip } from 'chart.js'
 Chart.register(BarController, CategoryScale, LinearScale, BarElement, Tooltip)
@@ -21,7 +22,7 @@ const render = async () => {
   chart?.destroy()
   chart = new Chart(canvas.value, {
     type: 'bar',
-    data: { labels: props.history.map(chartLabel), datasets: [{ label: props.label, data: props.history.map((h) => Number(h.value || 0)), backgroundColor: 'rgba(255,209,102,.78)', borderColor: '#FFD166', borderWidth: 1, borderRadius: 4 }] },
+    data: { labels: props.history.map(chartLabel), datasets: [{ label: props.label, data: props.history.map((h) => toNumber(h.value)), backgroundColor: 'rgba(255,209,102,.78)', borderColor: '#FFD166', borderWidth: 1, borderRadius: 4 }] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { mode: 'index', intersect: false } }, scales: { x: { ticks: { color: '#7F8FA4', maxRotation: 0 }, grid: { display: false } }, y: { ticks: { color: '#7F8FA4' }, grid: { color: 'rgba(42,59,76,.55)' } } } },
   })
 }

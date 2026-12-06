@@ -29,10 +29,18 @@ DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5432/realpoliticske_d
 PORT=5000
 NODE_ENV=development
 CORS_ORIGIN=http://localhost:5173
-ALLOW_DATABASE_RESET=YES
+ALLOW_DATABASE_RESET=NO
 ```
 
-**Important:** `npm run seed` is destructive. It drops and recreates the target database's `public` schema and the ETL schemas `source`, `raw_ingest`, `finance`, `oversight` and `qa`; it also removes/recreates PostGIS and pg_trgm extensions. Extension removal uses `CASCADE`, so dependent objects in the target database may also be removed. Use only a disposable development database.
+**Important — database safety (approved decision A1).** `ALLOW_DATABASE_RESET` stays `NO`. Nothing in normal development ever resets a database. Use these read-only/safe commands first:
+
+```bash
+npm run db:inspect   # READ ONLY: lists extensions, schemas, tables and row counts
+npm run db:backup    # pg_dump + verification (pg_restore --list + SHA-256 sidecar) into backend/backups/
+npm run verify:db    # READ ONLY: checks an already-seeded database against expected totals
+```
+
+The destructive rebuild (`npm run seed`) is only for a **disposable** `*_dev`/`*_test` database on localhost and needs all of: `ALLOW_DATABASE_RESET=YES` (set temporarily), `--confirm-reset=<exact db name>`, and `--backup-verified=<dump from db:backup, < 24 h old>`. It aborts if schemas it does not own (`source`, `raw_ingest`, `finance`, `oversight`, `qa`) exist. See `backend/src/config/dbSafety.js`. Authorisation from the product owner is required before running it against any database that holds data worth keeping.
 
 ## 3. Validate the supplied CSV data first
 
@@ -49,10 +57,11 @@ Expected summary:
 - Combined: 141 datasets / 78,291 rows
 - Source register: 41 records
 
-## 4. Rebuild and seed both years
+## 4. Rebuild and seed both years (disposable database only)
 
 ```bash
-npm run seed
+cd backend
+node seeds/run.js --confirm-reset=realpoliticske_dev --backup-verified=backups/<verified>.dump
 ```
 
 The script runs only `backend/clean_migrations`, then loads both years and verifies the database. It does not run the legacy sample seed or continuity/filler seed scripts.
@@ -67,6 +76,16 @@ The seed inserts curated summary data only where there is a defensible source ma
 - All extracted CSV records are also stored in the Finance Archive as JSONB source rows; none of the 141 datasets is automatically promoted to curated tables.
 
 Expected post-load checks include 47 counties, 3 arms, 2 fiscal years, 2 national budget records, 12 macro summary observations, 141 county-population rows, 141 county-maize rows, 94 county-finance snapshots, 41 sources and 78,291 archived CSV rows. The database report must show `promoted_datasets = 0`.
+
+## 4b. Load county boundaries (required after every seed)
+
+The seed recreates the PostGIS extension, which removes county boundary geometries. Load them again with:
+
+```bash
+npm run load:geojson     # reads the per-county GeoJSON files in etl/data/reference/counties/ into counties.boundary
+```
+
+Without this step the map has no county shapes. This step is non-destructive for fiscal data (it only updates `counties.boundary`).
 
 ## 5. Start the application
 
@@ -117,4 +136,4 @@ Open `http://localhost:5173`. The backend health endpoint is `http://localhost:5
 - Combined manifest and source register: `backend/seeds/data/COMBINED_DATA_MANIFEST.csv` and `COMBINED_SOURCE_REGISTER.csv`
 - Finance Archive API: `backend/src/repositories/financeArchiveRepository.js`
 
-The older migration and seed files remain in the repository for reference but are not invoked by the root `npm run seed` command.
+Obsolete migrations, seeds, seed data and documents are quarantined in `legacy/` (see `legacy/README.md`); nothing there is invoked by any script.

@@ -64,7 +64,10 @@ This is an existing local application, not a greenfield rewrite. **Inspect the r
 8. Preserve backward compatibility and the working app unless a change is necessary. Make incremental, reviewable commits/branches. Do not push directly to `main` without the user's approval.
 9. Never request, print, commit or store secrets. Do not commit `.env`, access tokens, passwords, private keys, production data dumps or sensitive personal/health data. Use `.env.example` with placeholders where appropriate.
 
-## First task for Claude after repository access
+## Approved baseline (supersedes open questions)
+The product owner closed the outstanding decisions on 4 December 2026. They are recorded in `docs/DECISIONS.md` and are binding: database safety (`ALLOW_DATABASE_RESET=NO`), controlled evidence classes + separate verification status, Defence removed from the product, neutral variance observations (no risk scores), quarantine (not deletion) of legacy material, no ambiguous Treasury balance, Education/Health navigation with availability states, priority on the most recent three completed fiscal years, and local read-only development only. Backlog: `docs/backlog/`. Traceability: `docs/product/TRACEABILITY.md`.
+
+## First task for Claude after repository access (historical — completed; see docs/DECISIONS.md)
 Do **not** start coding immediately. First:
 - verify the PRD files are present and read them;
 - inspect the actual repository and current working state;

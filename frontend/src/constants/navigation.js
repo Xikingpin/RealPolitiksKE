@@ -4,10 +4,10 @@ export const NAV_TABS = [
   ['National Budget', 'mdi-finance'],
   ['Finance Archive', 'mdi-database-search-outline'],
   ['Government', 'mdi-domain'],
-  ['Parliament', 'mdi-gavel'],
   ['Counties', 'mdi-map-marker-multiple-outline'],
+  ['Education', 'mdi-school-outline'],
+  ['Health', 'mdi-hospital-box-outline'],
   ['Agriculture', 'mdi-sprout-outline'],
   ['Mining & Energy', 'mdi-pickaxe'],
   ['National Projects', 'mdi-bridge'],
-  ['Gazette', 'mdi-newspaper-variant-outline'],
 ]

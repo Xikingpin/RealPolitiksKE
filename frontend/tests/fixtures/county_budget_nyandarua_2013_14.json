@@ -1,0 +1,965 @@
+{
+  "success": true,
+  "data": {
+    "county": {
+      "code": "018",
+      "name": "Nyandarua"
+    },
+    "fiscal_year": "2013/14",
+    "period": {
+      "start": "2013-07-01",
+      "end": "2014-06-30"
+    },
+    "data_status": "HISTORICAL_RECORD_NOT_CURRENT_STATISTICS",
+    "review_notice": "Values are staged transcriptions from Controller of Budget reports and await independent review.",
+    "availability": "available",
+    "sections": [
+      {
+        "id": "budget",
+        "title": "Approved budget",
+        "nodes": [
+          {
+            "id": "budget.total",
+            "label": "Approved county budget (total)",
+            "amount": 3387000000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+              "evidence_class": null,
+              "verification_status": "PENDING_REVIEW",
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": true
+              }
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "45",
+              "printed_page": "28",
+              "table": "CoB County BIRR Table 4 – Budget and expenditure",
+              "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+            },
+            "children": [
+              {
+                "id": "budget.assembly",
+                "label": "County Assembly budget",
+                "amount": 591900000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "45",
+                  "printed_page": "28",
+                  "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                  "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                },
+                "children": []
+              },
+              {
+                "id": "budget.executive",
+                "label": "County Executive budget",
+                "amount": 2795100000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "45",
+                  "printed_page": "28",
+                  "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                  "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expenditure",
+        "title": "Recurrent and development expenditure",
+        "nodes": [
+          {
+            "id": "exp.total",
+            "label": "Total county expenditure (Assembly + Executive)",
+            "amount": 2889800000,
+            "unit": "KES",
+            "state": "value",
+            "derived": true,
+            "formula": "county_assembly_total_expenditure + county_executive_total_expenditure",
+            "evidence": {
+              "evidence_class": "DERIVED",
+              "verification_status": "PENDING_REVIEW",
+              "formula": "county_assembly_total_expenditure + county_executive_total_expenditure",
+              "inputs": {
+                "county_assembly_total_expenditure": 498600000,
+                "county_executive_total_expenditure": 2391200000
+              },
+              "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed"
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "45",
+              "printed_page": "28",
+              "table": "CoB County BIRR Table 4 – Budget and expenditure",
+              "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+            },
+            "children": [
+              {
+                "id": "exp.assembly",
+                "label": "County Assembly expenditure (as reported)",
+                "amount": 498600000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "45",
+                  "printed_page": "28",
+                  "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                  "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                },
+                "children": [
+                  {
+                    "id": "exp.assembly.recurrent",
+                    "label": "Recurrent",
+                    "amount": 346700000,
+                    "unit": "KES",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  },
+                  {
+                    "id": "exp.assembly.development",
+                    "label": "Development",
+                    "amount": 20900000,
+                    "unit": "KES",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  },
+                  {
+                    "id": "exp.assembly.mca_loans",
+                    "label": "MCA car loan and mortgage (as reported)",
+                    "amount": 131000000,
+                    "unit": "KES",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  },
+                  {
+                    "id": "exp.assembly.absorption",
+                    "label": "Absorption rate (as reported)",
+                    "amount": 84.2,
+                    "unit": "percent",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "exp.executive",
+                "label": "County Executive expenditure (as reported)",
+                "amount": 2391200000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "45",
+                  "printed_page": "28",
+                  "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                  "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                },
+                "children": [
+                  {
+                    "id": "exp.executive.recurrent",
+                    "label": "Recurrent",
+                    "amount": 1842300000,
+                    "unit": "KES",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  },
+                  {
+                    "id": "exp.executive.development",
+                    "label": "Development",
+                    "amount": 548900000,
+                    "unit": "KES",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  },
+                  {
+                    "id": "exp.executive.absorption",
+                    "label": "Absorption rate (as reported)",
+                    "amount": 85.5,
+                    "unit": "percent",
+                    "state": "value",
+                    "derived": false,
+                    "evidence": {
+                      "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed",
+                      "evidence_class": null,
+                      "verification_status": "PENDING_REVIEW",
+                      "mapped": {
+                        "evidence_class": false,
+                        "verification_status": true
+                      }
+                    },
+                    "source": {
+                      "document": "cbirr-annual-2013-2014-1.pdf",
+                      "pdf_page": "45",
+                      "printed_page": "28",
+                      "table": "CoB County BIRR Table 4 – Budget and expenditure",
+                      "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+                      "row_number": 35,
+                      "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exp.absorption",
+            "label": "Overall absorption (total expenditure ÷ total budget)",
+            "amount": 85.32034248597579,
+            "unit": "percent",
+            "state": "value",
+            "derived": true,
+            "formula": "derived_total_expenditure ÷ county_total_budget × 100",
+            "evidence": {
+              "evidence_class": "DERIVED",
+              "verification_status": "PENDING_REVIEW",
+              "formula": "derived_total_expenditure ÷ county_total_budget × 100",
+              "inputs": {
+                "derived_total_expenditure": 2889800000,
+                "county_total_budget": 3387000000
+              },
+              "source_status": "staging_source_transcribed_derived_fields_not_independently_reviewed"
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "45",
+              "printed_page": "28",
+              "table": "CoB County BIRR Table 4 – Budget and expenditure",
+              "dataset_file": "FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Budget_And_Expenditure_By_County_Table_4_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua       3,387.0     591.9         2,795.1       346.7           20.9          131.0         498.6        1,842.3          548.9          2,391.2       84.2        85.5"
+            },
+            "children": [],
+            "comparability": "Platform-derived measure for FY2013/14; FY2014/15 uses a different reported measure (expenditure as % of released funds). Do not compare across years."
+          }
+        ]
+      },
+      {
+        "id": "economic",
+        "title": "Economic classification (Table 1)",
+        "nodes": [
+          {
+            "id": "econ.total",
+            "label": "Total expenditure by economic classification (as printed)",
+            "amount": 2889765287,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "staging_transcribed_from_source_text_pending_independent_visual_review",
+              "evidence_class": null,
+              "verification_status": "PENDING_REVIEW",
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": true
+              }
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "29",
+              "printed_page": "12",
+              "table": "CoB County BIRR Table 1 – Expenditure by economic classification",
+              "dataset_file": "FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua                    1,290,632,088      1,029,272,345         569,860,854                                2,889,765,287"
+            },
+            "children": [
+              {
+                "id": "econ.personnel",
+                "label": "Personnel emoluments",
+                "amount": 1290632088,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_transcribed_from_source_text_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "29",
+                  "printed_page": "12",
+                  "table": "CoB County BIRR Table 1 – Expenditure by economic classification",
+                  "dataset_file": "FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua                    1,290,632,088      1,029,272,345         569,860,854                                2,889,765,287"
+                },
+                "children": []
+              },
+              {
+                "id": "econ.om",
+                "label": "Operations and maintenance",
+                "amount": 1029272345,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_transcribed_from_source_text_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "29",
+                  "printed_page": "12",
+                  "table": "CoB County BIRR Table 1 – Expenditure by economic classification",
+                  "dataset_file": "FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua                    1,290,632,088      1,029,272,345         569,860,854                                2,889,765,287"
+                },
+                "children": []
+              },
+              {
+                "id": "econ.development",
+                "label": "Development expenditure",
+                "amount": 569860854,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_transcribed_from_source_text_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "29",
+                  "printed_page": "12",
+                  "table": "CoB County BIRR Table 1 – Expenditure by economic classification",
+                  "dataset_file": "FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua                    1,290,632,088      1,029,272,345         569,860,854                                2,889,765,287"
+                },
+                "children": []
+              },
+              {
+                "id": "econ.debt_pending",
+                "label": "Debt repayment and pending bills",
+                "amount": null,
+                "unit": "KES",
+                "state": "missing",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_transcribed_from_source_text_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "29",
+                  "printed_page": "12",
+                  "table": "CoB County BIRR Table 1 – Expenditure by economic classification",
+                  "dataset_file": "FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Expenditure_By_Economic_Classification_Table_1_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua                    1,290,632,088      1,029,272,345         569,860,854                                2,889,765,287"
+                },
+                "children": [],
+                "missing_reason": "Not stated in the loaded source data for this county and year."
+              }
+            ],
+            "arithmetic_check": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Selected operations and maintenance lines (Table 3)",
+        "nodes": [
+          {
+            "id": "om.travel",
+            "label": "Travel (expenditure)",
+            "amount": 153000000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "staging_parsed_pending_independent_visual_review",
+              "evidence_class": null,
+              "verification_status": "PENDING_REVIEW",
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": true
+              }
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "35-38",
+              "printed_page": "18-21",
+              "table": "CoB County BIRR Table 3 – Operations and maintenance",
+              "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+            },
+            "children": [
+              {
+                "id": "om.travel.budget",
+                "label": "Budget",
+                "amount": 162200000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              },
+              {
+                "id": "om.travel.absorption",
+                "label": "Absorption rate (as reported)",
+                "amount": 94.3,
+                "unit": "percent",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "om.vehicle_purchase",
+            "label": "Vehicle purchase (expenditure)",
+            "amount": 72600000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "staging_parsed_pending_independent_visual_review",
+              "evidence_class": null,
+              "verification_status": "PENDING_REVIEW",
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": true
+              }
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "35-38",
+              "printed_page": "18-21",
+              "table": "CoB County BIRR Table 3 – Operations and maintenance",
+              "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+            },
+            "children": [
+              {
+                "id": "om.vehicle_purchase.budget",
+                "label": "Budget",
+                "amount": 88500000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              },
+              {
+                "id": "om.vehicle_purchase.absorption",
+                "label": "Absorption rate (as reported)",
+                "amount": 82,
+                "unit": "percent",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "om.mca_sitting_allowance",
+            "label": "MCA sitting allowances (expenditure)",
+            "amount": 47000000,
+            "unit": "KES",
+            "state": "value",
+            "derived": false,
+            "evidence": {
+              "source_status": "staging_parsed_pending_independent_visual_review",
+              "evidence_class": null,
+              "verification_status": "PENDING_REVIEW",
+              "mapped": {
+                "evidence_class": false,
+                "verification_status": true
+              }
+            },
+            "source": {
+              "document": "cbirr-annual-2013-2014-1.pdf",
+              "pdf_page": "35-38",
+              "printed_page": "18-21",
+              "table": "CoB County BIRR Table 3 – Operations and maintenance",
+              "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+              "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+              "row_number": 35,
+              "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+            },
+            "children": [
+              {
+                "id": "om.mca_sitting_allowance.budget",
+                "label": "Budget",
+                "amount": 62000000,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              },
+              {
+                "id": "om.mca_sitting_allowance.absorption",
+                "label": "Absorption rate (as reported)",
+                "amount": 75.9,
+                "unit": "percent",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              },
+              {
+                "id": "om.mca_sitting_allowance.count",
+                "label": "Number of MCAs (as reported)",
+                "amount": 42,
+                "unit": "count",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              },
+              {
+                "id": "om.mca_sitting_allowance.avg",
+                "label": "Average monthly allowance per MCA (as reported)",
+                "amount": 93346,
+                "unit": "KES",
+                "state": "value",
+                "derived": false,
+                "evidence": {
+                  "source_status": "staging_parsed_pending_independent_visual_review",
+                  "evidence_class": null,
+                  "verification_status": "PENDING_REVIEW",
+                  "mapped": {
+                    "evidence_class": false,
+                    "verification_status": true
+                  }
+                },
+                "source": {
+                  "document": "cbirr-annual-2013-2014-1.pdf",
+                  "pdf_page": "35-38",
+                  "printed_page": "18-21",
+                  "table": "CoB County BIRR Table 3 – Operations and maintenance",
+                  "dataset_file": "FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "dataset_key": "fixture:FY2013_14_CoB_County_Operations_And_Maintenance_Detail_Table_3_STAGING.csv",
+                  "row_number": 35,
+                  "excerpt": "Nyandarua         162.2                                       88.5           72.6         82.0             62.0           47.0      75.9       42             93,346"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "id": "budget_split",
+        "label": "Assembly + Executive budget vs total budget",
+        "difference_kes": 0,
+        "status": "consistent_within_rounding",
+        "detail": "Assembly KES 591,900,000 + Executive KES 2,795,100,000 compared with total KES 3,387,000,000. Source figures are rounded to KES 0.1 million.",
+        "evidence": {
+          "evidence_class": "DERIVED",
+          "verification_status": "PENDING_REVIEW",
+          "formula": "assembly_budget + executive_budget − county_total_budget",
+          "inputs": {
+            "assembly_budget": 591900000,
+            "executive_budget": 2795100000,
+            "county_total_budget": 3387000000
+          }
+        }
+      },
+      {
+        "id": "table1_vs_table4",
+        "label": "Table 1 total vs Table 4 (Assembly + Executive) expenditure",
+        "table1_total_kes": 2889765287,
+        "table4_total_kes": 2889800000,
+        "difference_kes": 34713,
+        "recorded_status": "WITHIN_0_1_MILLION",
+        "detail": "Table 1 total KES 2,889,765,287; Table 4 Assembly + Executive KES 2,889,800,000; difference KES 34,713. Recorded status: WITHIN_0_1_MILLION. Table 4 amounts are published in KES million with one decimal.",
+        "evidence": {
+          "evidence_class": "DERIVED",
+          "verification_status": "PENDING_REVIEW",
+          "formula": "table4_assembly_plus_executive − table1_total",
+          "inputs": {
+            "table1_total": 2889765287,
+            "table4_assembly_plus_executive": 2889800000
+          },
+          "source_status": null
+        },
+        "source": {
+          "document": null,
+          "pdf_page": null,
+          "printed_page": null,
+          "table": "Table 1 vs Table 4 reconciliation (staging QA)",
+          "dataset_file": "FY2013_14_CoB_County_Table1_vs_Table4_Reconciliation_STAGING.csv",
+          "dataset_key": "fixture:FY2013_14_CoB_County_Table1_vs_Table4_Reconciliation_STAGING.csv",
+          "row_number": 35,
+          "excerpt": null
+        }
+      }
+    ],
+    "notes": [],
+    "classification_availability": {
+      "economic": "available",
+      "programme": "not_available",
+      "note": "Programme-based classifications are not present in the loaded FY2013/14 county sources and are not estimated."
+    },
+    "source_documents": [
+      "cbirr-annual-2013-2014-1.pdf"
+    ],
+    "sources": [
+      {
+        "file": "cbirr-annual-2013-2014-1.pdf",
+        "institution": "Office of Controller of Budget",
+        "title": "County Governments Annual BIRR FY2013/14",
+        "url": "",
+        "sha256": "ef8e9a7812f4e15a17b0f5680111e5c8440109e9765f809a009e3e4462ba46d8",
+        "retrieval_status": "LOCAL_SOURCE_FILE_HASH_VERIFIED"
+      }
+    ]
+  }
+}

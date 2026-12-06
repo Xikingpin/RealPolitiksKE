@@ -4,7 +4,8 @@ import { useFiscalStore } from '../../stores/fiscalStore.js'
 import { useCountyStore } from '../../stores/countyStore.js'
 import { useUiStore } from '../../stores/uiStore.js'
 import { useEnrichmentStore } from '../../stores/enrichmentStore.js'
-import { formatCompactKES, formatCompactNumber, formatPercent, numberOrZero } from '../../utils/formatters.js'
+import { formatCompactKES, formatCompactNumber, formatPercent } from '../../utils/formatters.js'
+import { toNumber, maxKnown } from '../../utils/valueState.js'
 
 const fiscal = useFiscalStore()
 const county = useCountyStore()
@@ -22,17 +23,18 @@ const layerLabel = computed(() => LABELS[ui.mapLayer] || 'Allocation')
 
 function valueOf(c) {
   const layer = ui.mapLayer
-  if (layer === 'allocation') return { value: c.allocation_records > 0 ? numberOrZero(c.total_allocation) : null, estimated: false }
-  if (layer === 'disbursed') return { value: c.allocation_records > 0 ? numberOrZero(c.total_disbursed) : null, estimated: false }
+  if (layer === 'allocation') return { value: c.allocation_records > 0 ? toNumber(c.total_allocation) : null, estimated: false }
+  if (layer === 'disbursed') return { value: c.allocation_records > 0 ? toNumber(c.total_disbursed) : null, estimated: false }
   if (layer === 'execution') {
-    const a = numberOrZero(c.total_allocation)
-    return { value: c.allocation_records > 0 && a > 0 ? (numberOrZero(c.total_disbursed) / a) * 100 : null, estimated: false }
+    const a = toNumber(c.total_allocation)
+    const d = toNumber(c.total_disbursed)
+    return { value: c.allocation_records > 0 && a !== null && d !== null && a > 0 ? (d / a) * 100 : null, estimated: false }
   }
   const e = enrichment.mapMetricValues?.[c.county_code]
-  return e ? { value: e.value, estimated: !!e.is_estimated } : { value: null, estimated: false }
+  return e ? { value: toNumber(e.value), estimated: !!e.is_estimated } : { value: null, estimated: false }
 }
 function fmt(v) {
-  if (v == null) return '—'
+  if (toNumber(v) === null) return '—'
   const layer = ui.mapLayer
   if (['allocation', 'disbursed', 'gdp_per_capita'].includes(layer)) return formatCompactKES(v)
   if (['execution', 'poverty', 'cgbirr_execution'].includes(layer)) return formatPercent(v, 1)
@@ -49,7 +51,7 @@ const rows = computed(() => county.counties
     return !q || String(c.county_name).toLowerCase().includes(q) || String(c.county_code).includes(q)
   })
   .sort((a, b) => (b.value ?? -1) - (a.value ?? -1)))
-const maxValue = computed(() => Math.max(1, ...rows.value.map((r) => r.value || 0)))
+const maxValue = computed(() => Math.max(1, maxKnown(rows.value.map((r) => r.value)) ?? 1))
 
 function select(c) { county.fetchCounty(c.county_code, fiscal.currentYear) }
 </script>

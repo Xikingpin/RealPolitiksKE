@@ -1,3 +1,5 @@
+> **QUARANTINED / SUPERSEDED.** Describes the FY2024/25-era or mock-data build and contradicts the current project rules (see `CLAUDE.md`). Kept for provenance only. Do not follow its instructions.
+
 # Data layer — FY2024/25 enrichment (added)
 
 Five new domains extracted from real government PDFs and loaded into Postgres.

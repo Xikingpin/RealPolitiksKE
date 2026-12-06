@@ -11,7 +11,11 @@
     "migrate:down": "node-pg-migrate down --migrations-dir clean_migrations",
     "seed": "node seeds/run.js",
     "validate:data": "node seeds/run.js --validate-only",
-    "load:geojson": "node scripts/load_geojson.js"
+    "load:geojson": "node scripts/load_geojson.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "db:inspect": "node scripts/db_inspect.js",
+    "db:backup": "node scripts/db_backup.js",
+    "verify:db": "node seeds/run.js --verify-only"
   },
   "dependencies": {
     "cors": "^2.8.5",
